@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_gray" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_maintenance_create_motor_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="维保预约" />
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.qianjiang.baselib.customview.CustomRelativeLayout android:id="@id/ac_maintenance_create_motor_rl" android:padding="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="12.0dp" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                <ImageView android:id="@id/ac_maintenance_create_motor_image" android:layout_width="54.0dp" android:layout_height="49.0dp" android:src="@drawable/ic_market_motor" android:scaleType="centerInside" />
+                <TextView android:textStyle="bold" android:id="@id/ac_maintenance_create_motor_name" android:layout_marginStart="@dimen/common_marginHorizontal" android:layout_toEndOf="@id/ac_maintenance_create_motor_image" style="@style/font_color_bold_big" />
+                <TextView android:id="@id/ac_maintenance_create_motor_license" android:layout_marginTop="4.0dp" android:layout_below="@id/ac_maintenance_create_motor_name" android:layout_marginStart="@dimen/common_marginHorizontal" android:layout_toEndOf="@id/ac_maintenance_create_motor_image" style="@style/font_color_medium_small" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_gray_arrow_right" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </com.qianjiang.baselib.customview.CustomRelativeLayout>
+            <include layout="@layout/com_line_margin" />
+            <com.qianjiang.baselib.customview.CustomLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="56.0dp" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="12.0dp" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                <TextView android:textStyle="bold" android:text="维保项目" android:layout_marginStart="@dimen/common_marginHorizontal" style="@style/font_color_bold_big" />
+                <TextView android:textColor="@color/font_light" android:ellipsize="end" android:gravity="right" android:id="@id/ac_maintenance_create_motor_content" android:padding="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="请选择服务项目" android:maxLines="1" android:drawableRight="@drawable/ic_gray_arrow_right" />
+            </com.qianjiang.baselib.customview.CustomLinearLayout>
+            <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="12.0dp" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                <TextView android:textStyle="bold" android:layout_marginTop="@dimen/common_marginVertical" android:text="预约时间" android:layout_marginStart="@dimen/common_marginHorizontal" style="@style/font_color_bold_big" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/ac_maintenance_create_motor_date" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginVertical="@dimen/common_marginVertical" />
+            </com.qianjiang.baselib.customview.CustomLinearLayout>
+            <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="12.0dp" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginTop="@dimen/common_marginVertical">
+                    <TextView android:text="预约门店" android:layout_weight="1.0" android:layout_marginStart="@dimen/common_marginHorizontal" style="@style/font_color_bold_big" />
+                    <com.qianjiang.baselib.customview.CustomTextView android:textColor="@color/font_bold" android:gravity="center" android:id="@id/ac_maintenance_create_motor_location" android:layout_width="wrap_content" android:layout_height="30.0dp" android:minWidth="60.0dp" android:text="杭州" android:drawablePadding="2.0dp" android:drawableEnd="@drawable/ic_arrow_down_back" android:paddingStart="12.0dp" android:paddingEnd="8.0dp" android:layout_marginEnd="@dimen/common_marginHorizontal" app:bgColor="@color/weight_bg_gray" app:cornerRadius="15.0dp" app:cornerType="rounderAll" app:drawableTint="@color/font_light" />
+                </LinearLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/ac_maintenance_create_motor_recycler" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="50.0dp" />
+            </com.qianjiang.baselib.customview.CustomLinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <Button android:enabled="false" android:id="@id/ac_maintenance_create_motor_next" android:layout_marginTop="8.0dp" android:layout_marginBottom="20.0dp" android:text="下一步" android:layout_marginHorizontal="@dimen/common_marginHorizontal" style="@style/form_btn" />
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_gray" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="深色模式" />
+    <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginHorizontal="12.0dp" android:paddingHorizontal="12.0dp" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+        <RadioGroup android:orientation="vertical" android:id="@id/radioGroup_delay" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:theme="@style/ChessTheme" android:textColor="@color/font_bold" android:gravity="center_vertical" android:id="@id/radioBtn_delay_1" android:layout_width="match_parent" android:layout_height="56.0dp" android:button="@null" android:text="浅色模式" android:layout_weight="1.0" android:drawableEnd="@drawable/selector_radiobtn_green" />
+            <RadioButton android:theme="@style/ChessTheme" android:textColor="@color/font_bold" android:gravity="center_vertical" android:id="@id/radioBtn_delay_2" android:layout_width="match_parent" android:layout_height="56.0dp" android:button="@null" android:text="深色模式" android:layout_weight="1.0" android:drawableEnd="@drawable/selector_radiobtn_green" />
+            <RadioButton android:theme="@style/ChessTheme" android:textColor="@color/font_bold" android:gravity="center_vertical" android:id="@id/radioBtn_delay_3" android:layout_width="match_parent" android:layout_height="56.0dp" android:button="@null" android:text="跟随系统" android:layout_weight="1.0" android:drawableEnd="@drawable/selector_radiobtn_green" />
+        </RadioGroup>
+    </com.qianjiang.baselib.customview.CustomLinearLayout>
+</LinearLayout>

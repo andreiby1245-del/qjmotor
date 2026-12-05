@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/ll_root" android:layout_width="@dimen/dialog_width" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/font_size_x48" android:textColor="@color/dialog_main_text_color" android:gravity="center" android:id="@id/tv_title" android:background="@drawable/dialog_user_top_bg" android:layout_width="match_parent" android:layout_height="@dimen/x144" android:text="@string/member_manage" />
+    <View android:id="@id/v_line_1" style="@style/general_land_line_1px" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_delete" android:background="@drawable/dialog_friend_action_middle_bg" android:paddingLeft="@dimen/x48" android:paddingRight="@dimen/x48" android:layout_width="match_parent" android:layout_height="@dimen/x192">
+        <ImageView android:layout_width="@dimen/x90" android:layout_height="@dimen/x90" android:layout_marginRight="@dimen/x48" android:src="@drawable/im_member_manage_icon_delete" />
+        <TextView android:textSize="@dimen/font_size_x48" android:textColor="@color/dialog_main_text_color" android:id="@id/tv_delete_member" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/delete_member" />
+    </LinearLayout>
+    <View android:id="@id/v_line_2" style="@style/general_land_line_1px" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_add" android:background="@drawable/dialog_friend_only_action_bg" android:paddingLeft="@dimen/x48" android:paddingRight="@dimen/x48" android:layout_width="match_parent" android:layout_height="@dimen/x192">
+        <ImageView android:layout_width="@dimen/x90" android:layout_height="@dimen/x90" android:layout_marginRight="@dimen/x48" android:src="@drawable/im_member_manage_icon_add" />
+        <TextView android:textSize="@dimen/font_size_x48" android:textColor="@color/dialog_main_text_color" android:id="@id/tv_add_member" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/add_member" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hjq.shape.layout.ShapeLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" app:shape_solidColor="?recorderSdkdialogSdkBg" app:shape_topLeftRadius="@dimen/dp_24" app:shape_topRightRadius="@dimen/dp_24"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/dp_56" android:paddingHorizontal="@dimen/dp_16">
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/sp_16" android:textColor="?recorderSdkaddDeviceColor" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="连接记录仪" android:layout_weight="1.0" />
+        <LinearLayout android:gravity="end|center" android:id="@id/ll_close" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:src="?recorderSdkIconClose" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_next" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_60">
+            <ImageView android:layout_gravity="center_horizontal" android:layout_width="@dimen/dp_140" android:layout_height="@dimen/dp_140" android:src="@drawable/recorder_sdk_icon_recorder_bg" />
+            <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkdialogBtnLayoutTextColor" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_24" android:text="将记录仪接通电源，然后点击下一步" />
+        </LinearLayout>
+        <com.hjq.shape.view.ShapeTextView android:textSize="@dimen/sp_16" android:textColor="?recorderSdkdialogBtnLayoutNextTextColor" android:gravity="center" android:id="@id/tv_next" android:layout_width="match_parent" android:layout_height="@dimen/dp_52" android:layout_marginTop="@dimen/dp_144" android:layout_marginBottom="@dimen/dp_40" android:text="下一步" android:layout_marginHorizontal="@dimen/dp_16" app:shape_radius="@dimen/dp_26" app:shape_solidColor="?recorderSdkdialogBtnLayoutNextBgColor" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_connect" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="@dimen/dp_60" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center_horizontal" android:layout_width="@dimen/dp_275" android:layout_height="@dimen/dp_276" android:src="@drawable/recorder_sdk_icon_connect" />
+            <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkaddDeviceColor" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_24" android:text="选择记录仪Wi-Fi并连接" />
+            <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkdialogBtnLayoutTextColor" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_24" android:text="在手机系统 设置>Wi-Fi>选择记录仪Wi-Fi 名称并输入密码，连接成功后返回APP" />
+            <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkdialogBtnLayoutDefaultTextColor" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_24" android:text="默认Wi-Fi密码:12345678" />
+        </LinearLayout>
+        <com.hjq.shape.view.ShapeTextView android:textSize="@dimen/sp_16" android:textColor="?recorderSdkdialogBtnLayoutNextTextColor" android:gravity="center" android:id="@id/tv_connect" android:layout_width="match_parent" android:layout_height="@dimen/dp_52" android:layout_marginBottom="@dimen/dp_40" android:text="去连接WiFi" android:layout_marginHorizontal="@dimen/dp_16" app:shape_radius="@dimen/dp_26" app:shape_solidColor="?recorderSdkdialogBtnLayoutNextBgColor" />
+    </LinearLayout>
+</com.hjq.shape.layout.ShapeLinearLayout>

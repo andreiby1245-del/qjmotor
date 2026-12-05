@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="@dimen/dp_58" android:paddingHorizontal="@dimen/common_marginHorizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/item_choose_navigate_point_icon" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_location" android:layout_centerVertical="true" />
+    <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_light" android:id="@id/item_choose_navigate_point_distance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/item_choose_navigate_point_distance" android:layout_toRightOf="@id/item_choose_navigate_point_icon" android:layout_centerVertical="true" android:layout_marginStart="8.0dp">
+        <TextView android:textStyle="bold" android:ellipsize="end" android:id="@id/item_choose_navigate_point_title" android:maxLines="1" style="@style/font_color_bold" />
+        <TextView android:ellipsize="end" android:id="@id/item_choose_navigate_point_content" android:layout_marginTop="@dimen/dp_4" android:maxLines="1" style="@style/font_color_regular_small" />
+    </LinearLayout>
+    <View android:id="@id/item_choose_navigate_point_line" android:background="@color/line" android:visibility="visible" android:layout_width="match_parent" android:layout_height="@dimen/dp_1" android:layout_alignParentBottom="true" />
+</RelativeLayout>

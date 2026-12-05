@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:background="@drawable/shape_region_bg_radius_12" android:layout_width="match_parent" android:layout_height="66.0dp" android:layout_marginTop="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/image" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_nearby_blue" android:layout_centerVertical="true" android:layout_marginStart="@dimen/common_marginHorizontal" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="8.0dp" android:layout_toEndOf="@id/image">
+        <TextView android:textColor="@color/font_bold" android:id="@id/text_name" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_light" android:id="@id/text_connecting" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="正在连接" />
+    </LinearLayout>
+    <TextView android:textColor="@color/font_light" android:id="@id/text_connect_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="8.0dp" android:layout_marginEnd="@dimen/common_marginHorizontal" android:layout_alignParentEnd="true" />
+</RelativeLayout>

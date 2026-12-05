@@ -1,0 +1,15 @@
+{
+  "supportAutoAimless": false,
+  "supportConnect": 512,
+  "supportFunction": 128,
+  "supportHUD": false,
+  "supportNaviMode": 3,
+  "supportOpenDebugLayer": true,
+  "supportOtaUpdateAllOnly": false,
+  "supportThirdKeyConfig": false,
+  "supportVerifyFlavor": true,
+  "supportWeather": false,
+  "providerAmapKey": true,
+  "supportTrueBle": true,
+  "projectType": 8
+}

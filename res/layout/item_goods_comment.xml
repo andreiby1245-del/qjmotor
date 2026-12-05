@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="32.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/item_goods_comment_head" android:layout_width="32.0dp" android:layout_height="32.0dp" android:scaleType="centerCrop" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="10.0dp">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textColor="@color/font_regular" android:id="@id/item_goods_comment_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_medium" android:ellipsize="end" android:id="@id/item_goods_comment_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:maxLines="1" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp">
+            <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_medium" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="满意度" />
+            <per.wsj.library.AndRatingBar android:id="@id/item_goods_comment_rating" android:layout_width="wrap_content" android:layout_height="12.0dp" android:numStars="5" android:stepSize="1.0" android:isIndicator="true" android:layout_marginStart="8.0dp" app:bgDrawable="@drawable/ic_market_rating_star_gray" app:starColor="@color/_d7000f" app:starDrawable="@drawable/ic_market_rating_star" app:starSpacing="6.0dp" />
+            <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_medium" android:id="@id/item_goods_comment_sku" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8.0dp" />
+        </LinearLayout>
+        <TextView android:textColor="@color/font_bold" android:id="@id/item_goods_comment_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:lineSpacingMultiplier="1.2" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/item_goods_comment_recycler" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" />
+        <com.qianjiang.baselib.customview.CustomTextView android:textSize="@dimen/font_small" android:textColor="@color/font_regular" android:id="@id/item_goods_comment_reply" android:padding="8.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:bgColor="@color/region_bg_gray" app:cornerRadius="8.0dp" app:cornerType="rounderAll" />
+    </LinearLayout>
+</LinearLayout>

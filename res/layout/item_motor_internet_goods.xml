@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/item_motor_internet_goods_rl" android:layout_width="100.0dp" android:layout_height="130.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/item_motor_internet_goods_bg" android:background="@drawable/shape_solid_f2f2f2_radius_6" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="10.0dp">
+        <TextView android:textSize="@dimen/font_big" android:textColor="@color/_808080" android:gravity="center" android:id="@id/item_motor_internet_goods_title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="44.0dp" android:layout_marginTop="6.0dp">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/font_big" android:textStyle="bold" android:textColor="@color/font_regular" android:id="@id/item_motor_internet_goods_now_price_cell" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="￥" />
+                <TextView android:textSize="@dimen/font_max" android:textStyle="bold" android:textColor="@color/font_regular" android:id="@id/item_motor_internet_goods_now_price" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_regular" android:id="@id/item_motor_internet_goods_org_price" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textSize="@dimen/font_small" android:textColor="@color/com_white" android:gravity="center" android:id="@id/item_motor_internet_goods_coupon" android:background="@drawable/shape_bg_internet_goods_tip_bg" android:visibility="gone" android:layout_width="54.0dp" android:layout_height="18.0dp" android:text="特惠" />
+</RelativeLayout>

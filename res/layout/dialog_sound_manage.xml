@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="622.0dp" android:paddingHorizontal="@dimen/activity_horizontal_margin" app:bgColor="@color/dialog_bg_white" app:cornerRadius="24.0dp" app:cornerType="rounderTopAll"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+        <TextView android:textStyle="bold" android:textColor="@color/font_bold" android:gravity="center" android:id="@id/dialog_sound_manage_title" android:layout_width="wrap_content" android:layout_height="24.0dp" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/dialog_sound_manage_close" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_near_close" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+        <TextView android:textStyle="bold" android:textColor="@color/font_bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="开关" android:layout_weight="1.0" android:lineHeight="24.0dp" />
+        <androidx.appcompat.widget.SwitchCompat android:id="@id/dialog_sound_manage_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:thumb="@drawable/selector_switch_thumb" app:track="@drawable/selector_switch_truck" />
+    </LinearLayout>
+    <TextView android:textStyle="bold" android:textColor="@color/font_bold" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/activity_vertical_margin" android:text="音效" android:lineHeight="24.0dp" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/dialog_sound_manage_recycler_system" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:textStyle="bold" android:textColor="@color/font_bold" android:id="@id/dialog_sound_manage_recycler_custom_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/activity_vertical_margin" android:text="自定义音效" android:lineHeight="24.0dp" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/dialog_sound_manage_recycler_custom" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <Button android:id="@id/dialog_sound_manage_sure" android:text="立即设置" android:layout_marginVertical="8.0dp" style="@style/form_btn" />
+</com.qianjiang.baselib.customview.CustomLinearLayout>

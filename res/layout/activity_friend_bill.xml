@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:banner="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ac_friend_bill_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+    <LinearLayout android:orientation="vertical" android:id="@id/ac_friend_bill_ll" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.youth.banner.Banner android:id="@id/ac_friend_bill_banner" android:layout_width="match_parent" android:layout_height="554.0dp" android:layout_marginTop="104.0dp" banner:banner_auto_loop="false" />
+        <com.qianjiang.ranyoumotorcycle.widget.OvalIndicator android:layout_gravity="center_horizontal" android:id="@id/ac_friend_bill_indicator" android:layout_width="wrap_content" android:layout_height="6.0dp" android:layout_marginTop="16.0dp" />
+        <com.qianjiang.baselib.customview.CustomTextView android:textSize="@dimen/font_big" android:textStyle="bold" android:textColor="@color/_333333" android:gravity="center" android:id="@id/ac_friend_bill_share_text" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginTop="40.0dp" android:text="分享" android:layout_marginHorizontal="@dimen/common_marginHorizontal" banner:bgColor="@color/_f5f6fa" banner:cornerRadius="26.0dp" banner:cornerType="rounderAll" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:id="@id/ac_friend_bill_status_bar" android:background="@color/transparent_moto" android:layout_width="match_parent" android:layout_height="@dimen/dp_0" />
+        <RelativeLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="?actionBarSize">
+            <ImageView android:id="@id/ac_friend_bill_back" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_title_back" android:scaleType="centerInside" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+        </RelativeLayout>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/ll_display_parent" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/general_map_poi_display_height" android:layout_alignParentBottom="true">
+        <ImageView android:id="@id/iv_favorite" android:layout_width="@dimen/x186" android:layout_height="match_parent" android:src="@drawable/general_icon_map_poi_layer_no_favorite" android:scaleType="center" android:contentDescription="@string/favorite" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/font_size_x56" android:textStyle="bold" android:textColor="#4b4b4b" android:ellipsize="end" android:id="@id/tv_address_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:lineSpacingExtra="@dimen/x8" />
+            <TextView android:textSize="@dimen/font_size_x36" android:textColor="#8f8f8f" android:ellipsize="end" android:id="@id/tv_district" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" />
+        </LinearLayout>
+        <View android:layout_gravity="center" android:id="@id/v_line" android:layout_height="@dimen/x160" style="@style/general_port_line_1px" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_navigation" android:layout_width="@dimen/x300" android:layout_height="match_parent">
+            <TextView android:textSize="@dimen/font_size_x56" android:textColor="#4b4b4b" android:ellipsize="end" android:gravity="center" android:id="@id/tv_action" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/navigation" android:maxLines="2" android:drawableLeft="@drawable/ic_map_poi_navi_checked" android:drawablePadding="@dimen/x12" />
+            <TextView android:textSize="@dimen/font_size_x36" android:textColor="#8f8f8f" android:ellipsize="end" android:gravity="center" android:id="@id/tv_distance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x8" android:maxLines="1" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:id="@id/v_top_line" android:layout_width="match_parent" android:layout_height="@dimen/x2" android:layout_above="@id/ll_display_parent" />
+</merge>

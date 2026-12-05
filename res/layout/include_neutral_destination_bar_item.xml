@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/x42" android:textColor="@color/white_0_6" android:id="@id/tv_name" android:paddingLeft="@dimen/x28" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/iv_icon" android:layout_width="@dimen/x54" android:layout_height="@dimen/y54" android:layout_toLeftOf="@id/tv_name" android:layout_centerVertical="true" />
+</RelativeLayout>

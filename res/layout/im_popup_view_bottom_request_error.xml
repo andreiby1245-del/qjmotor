@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/im_popup_bottom_style_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/font_size_48" android:textColor="#ff2222" android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/im_request_error_bottom" android:layout_centerInParent="true" />
+</RelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/item_service_info_icon" android:layout_width="88.0dp" android:layout_height="88.0dp" android:scaleType="centerCrop" android:layout_marginEnd="10.0dp" />
+    <TextView android:textStyle="bold" android:ellipsize="end" android:id="@id/item_service_info_title" android:maxLines="2" android:layout_toEndOf="@id/item_service_info_icon" style="@style/font_color_bold_big" />
+    <TextView android:id="@id/item_service_info_desc" android:layout_marginTop="6.0dp" android:layout_below="@id/item_service_info_title" android:layout_toEndOf="@id/item_service_info_icon" style="@style/font_color_regular" />
+</RelativeLayout>

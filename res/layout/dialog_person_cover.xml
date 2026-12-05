@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" app:bgColor="@color/page_bg_white" app:cornerRadius="@dimen/dp_8" app:cornerType="rounderTopAll"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.qianjiang.baselib.customview.CustomTextView android:textColor="@color/font_bold" android:gravity="center" android:id="@id/dialog_person_cover_first" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" android:text="首图展示" app:bgColor="@color/page_bg_white" app:cornerRadius="@dimen/dp_8" app:cornerType="rounderTopAll" />
+        <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="@dimen/dp_1" />
+        <TextView android:textColor="@color/font_bold" android:gravity="center" android:id="@id/dialog_person_cover_header" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" android:text="设为头像" />
+        <View android:background="@color/page_bg_gray" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <TextView android:textColor="@color/font_bold" android:gravity="center" android:id="@id/dialog_person_cover_remove" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" android:text="删除" />
+        <View android:background="@color/page_bg_gray" android:layout_width="match_parent" android:layout_height="@dimen/dp_8" />
+        <TextView android:textColor="@color/font_bold" android:gravity="center" android:id="@id/dialog_person_cover_cancel" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" android:text="@string/upload_cancel" />
+    </LinearLayout>
+</com.qianjiang.baselib.customview.CustomLinearLayout>

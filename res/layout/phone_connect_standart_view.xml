@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ViewAnimator android:id="@id/view_animator_container" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="@dimen/T_1" android:textColor="@color/phone_connect_nc_text" android:gravity="center" android:id="@id/tv_connect" android:background="@drawable/phone_connect_nc_bg" android:layout_width="120.0dp" android:layout_height="36.0dp" android:text="@string/connected_car" android:layout_marginStart="@dimen/S_4" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <ImageView android:id="@id/iv_scan" android:layout_width="64.0dp" android:layout_height="match_parent" android:src="@drawable/home_nav_icon_scan" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <TextView android:textSize="@dimen/T_6" android:textStyle="bold" android:textColor="@color/P_Text_main" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="216.0dp" android:singleLine="true" android:layout_marginStart="@dimen/S_4" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <TextView android:textSize="@dimen/T_3" android:textColor="@color/phone_connect_success_text" android:gravity="center" android:id="@id/tv_disconnect" android:background="@drawable/phone_connect_success_bg" android:visibility="gone" android:layout_width="84.0dp" android:layout_height="30.0dp" android:text="@string/easy_conn_disconnect" android:layout_marginEnd="20.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/tv_title" />
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="@id/tv_title" app:layout_constraintTop_toBottomOf="@id/tv_title">
+                <ImageView android:id="@id/tv_label_icon" android:layout_width="10.0dp" android:layout_height="10.0dp" android:src="@drawable/home_title_img_con_sgd" />
+                <TextView android:textSize="@dimen/T_4" android:textColor="@color/P_Text_scend" android:id="@id/tv_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="车辆已连接" android:layout_marginStart="4.0dp" />
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ViewAnimator>

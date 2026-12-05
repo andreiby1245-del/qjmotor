@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/layer_xmly_daily_listen_item_cl" android:background="@drawable/selector_mirror_music_item" android:layout_width="match_parent" android:layout_height="@dimen/L_2"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.music.widget.RoundImageView android:id="@id/layer_xmly_daily_listen_item_iv" android:layout_width="48.0dp" android:layout_height="48.0dp" android:layout_marginStart="20.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" app:left_bottom_radius="4.0dp" app:left_top_radius="4.0dp" app:right_bottom_radius="4.0dp" app:right_top_radius="4.0dp" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginStart="10.0dp" android:layout_marginEnd="20.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/layer_xmly_daily_listen_item_iv" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="@dimen/t_2" android:textColor="@color/selector_music_playing_item" android:ellipsize="end" android:id="@id/layer_xmly_daily_listen_item_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" />
+        <TextView android:textSize="@dimen/t_3" android:textColor="@color/color_999999" android:ellipsize="end" android:id="@id/layer_xmly_daily_listen_item_intro" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/t_spacing1" android:maxLines="1" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

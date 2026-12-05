@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/profile_picture" android:layout_width="88.0dp" android:layout_height="88.0dp" android:layout_marginStart="@dimen/common_marginHorizontal_new" />
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="15.0dp">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/font_max" android:textColor="@color/font_bold" android:layout_gravity="center_vertical" android:id="@id/name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+                <ImageView android:id="@id/real_tag" android:visibility="gone" android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/ic_person_real" android:layout_marginStart="5.0dp" />
+            </LinearLayout>
+            <com.qianjiang.ranyoumotorcycle.widget.RecyclerViewAtViewPager2 android:layout_gravity="center_vertical" android:id="@id/recycler_motor" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" />
+            <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_regular" android:id="@id/signature" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginEnd="15.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginHorizontal_new" android:layout_marginHorizontal="@dimen/common_marginHorizontal_new">
+        <com.qianjiang.baselib.customview.CustomLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/gender_ll" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="18.0dp" android:layout_centerVertical="true" app:bgColor="#e7faf1" app:cornerRadius="9.0dp" app:cornerType="rounderAll">
+            <ImageView android:id="@id/gender_ic" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_gender_unknow" android:layout_marginStart="7.0dp" />
+            <TextView android:textSize="@dimen/font_min" android:textColor="#42a674" android:id="@id/age" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dp" android:layout_marginEnd="8.0dp" />
+        </com.qianjiang.baselib.customview.CustomLinearLayout>
+        <TextView android:textColor="@color/font_regular" android:id="@id/height" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="5.0dp" android:layout_toEndOf="@id/gender_ll" />
+    </RelativeLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_tag" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal_new" />
+    <TextView android:textColor="@color/font_regular" android:id="@id/more_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginStart="@dimen/common_marginHorizontal_new" />
+    <View android:id="@id/recycler_photo_line" android:background="@color/line" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_margin="@dimen/common_marginHorizontal_new" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/recycler_photo_ll" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/common_marginHorizontal_new">
+        <TextView android:text="相册" android:layout_weight="1.0" style="@style/font_color_bold_big" />
+        <TextView android:textColor="@color/font_medium" android:id="@id/photo_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="查看全部" android:drawableEnd="@drawable/ic_gray_arrow_right" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_photo" android:layout_width="match_parent" android:layout_height="80.0dp" android:layout_marginTop="10.0dp" android:layout_marginStart="@dimen/common_marginHorizontal_new" />
+    <View android:id="@id/dynamic_line" android:background="@color/line" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_margin="@dimen/common_marginHorizontal_new" />
+    <TextView android:id="@id/dynamic_text" android:visibility="gone" android:layout_marginBottom="@dimen/activity_vertical_margin" android:text="发布的动态" android:layout_marginStart="@dimen/common_marginHorizontal_new" style="@style/font_color_bold_big" />
+</LinearLayout>

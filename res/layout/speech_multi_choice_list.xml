@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/all_layout_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_top" android:layout_width="match_parent" android:layout_height="@dimen/x200">
+        <ImageView android:id="@id/speech_multi_choice_iv_back" android:background="@drawable/common_back_selector" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:layout_marginLeft="@dimen/y20" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/speech_multi_choice_iv_speech" android:background="@drawable/dialog_speech_normal" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:layout_marginRight="@dimen/y20" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <net.easyconn.carman.speech.view.VoiceView android:id="@id/speech_voice" android:visibility="gone" android:layout_width="@dimen/x380" android:layout_height="@dimen/x120" android:layout_marginRight="@dimen/x42" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/speech_multi_choice_iv_speech" android:layout_toRightOf="@id/speech_multi_choice_iv_back" android:layout_centerInParent="true">
+            <TextView android:textSize="@dimen/x54" android:textStyle="bold" android:textColor="@color/white" android:id="@id/speech_multi_choice_tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            <TextView android:textSize="@dimen/x36" android:textColor="#9b9b9b" android:id="@id/speech_multi_choice_tv_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x10" />
+        </LinearLayout>
+    </RelativeLayout>
+    <ListView android:scrollbarThumbVertical="@drawable/speech_multi_scroll_bg" android:scrollbarTrackVertical="@drawable/speech_multi_scroll_total_bg" android:scrollbarStyle="insideInset" android:id="@id/speech_multi_choice_listview" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="#00ffffff" android:dividerHeight="@dimen/x24" android:layout_below="@id/rl_top" android:scrollbarFadeDuration="0" android:fadeScrollbars="false" />
+</RelativeLayout>

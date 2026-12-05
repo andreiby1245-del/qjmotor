@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/amap_navi_white" android:paddingTop="@dimen/amap_navi_guide_filling" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center|top" android:id="@id/navi_sdk_iv_groupIcon" android:background="@drawable/amap_navi_action2" android:layout_width="@dimen/amap_navi_guide_group_icon_size" android:layout_height="@dimen/amap_navi_guide_group_icon_size" android:layout_marginLeft="@dimen/amap_navi_guide_filling" android:layout_marginTop="4.0dp" android:layout_marginRight="@dimen/amap_navi_guide_filling" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/amap_navi_guide_group_icon_size">
+            <TextView android:textSize="@dimen/amap_navi_guide_detail_text_size" android:textColor="@color/amap_navi_soft_black" android:id="@id/navi_sdk_tv_before" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="2.0dp" android:text="从" android:layout_centerVertical="true" />
+            <TextView android:textSize="@dimen/amap_navi_guide_group_name_text_size" android:textStyle="bold" android:textColor="@color/amap_navi_soft_black" android:id="@id/navi_sdk_tv_groupName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="开始位置" android:layout_toRightOf="@id/navi_sdk_tv_before" android:layout_centerVertical="true" />
+            <TextView android:textSize="@dimen/amap_navi_guide_detail_text_size" android:textColor="@color/amap_navi_soft_black" android:id="@id/navi_sdk_tv_after" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" android:text="出发" android:layout_toRightOf="@id/navi_sdk_tv_groupName" android:layout_centerVertical="true" />
+            <ImageView android:id="@id/navi_sdk_iv_action" android:background="@drawable/amap_navi_up" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:layout_alignTop="@id/navi_sdk_tv_groupName" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <TextView android:textSize="@dimen/amap_navi_guide_detail_text_size" android:textColor="@color/amap_navi_soft_black" android:id="@id/navi_sdk_tv_groupDetail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="红落定" />
+        <View android:id="@id/navi_sdk_line" android:background="#ffe2e2e2" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginTop="@dimen/amap_navi_guide_filling" android:baselineAlignBottom="true" />
+    </LinearLayout>
+</LinearLayout>

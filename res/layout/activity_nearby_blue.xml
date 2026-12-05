@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/main" android:background="@color/page_bg_gray" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="设备空间" />
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/common_marginHorizontal">
+            <TextView android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" android:text="我的设备" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_history" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+                <TextView android:textColor="@color/font_bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="可用设备" android:layout_weight="1.0" />
+                <TextView android:textColor="@color/_fa8919" android:id="@id/text_refresh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="刷新" />
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_nearby" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

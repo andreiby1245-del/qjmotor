@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/theme_phone_dialog_base_bg" android:layout_width="338.0dp" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0dp" android:textColor="#4f4f4f" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_content" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="10.0dp" android:text="我是正文" android:layout_weight="1.0" />
+    <LinearLayout android:id="@id/ll_checkbox" android:layout_width="match_parent" android:layout_height="26.0dp" android:layout_marginLeft="29.0dp" android:layout_marginBottom="22.0dp">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_check" android:layout_width="13.0dp" android:layout_height="13.0dp" android:src="@drawable/all_checkbox_button_selector" />
+        <TextView android:textSize="12.0dp" android:textColor="@color/black_0_8" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:text="不再提示" />
+    </LinearLayout>
+    <View android:background="@color/one_pixel_divider" android:layout_width="match_parent" android:layout_height="1.0dp" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="50.0dp">
+        <TextView android:gravity="center" android:id="@id/tv_cancel" android:background="@drawable/theme_phone_dialog_base_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/dialog_enter" android:layout_weight="1.0" style="@style/dialog_ble_base_action" />
+        <View android:id="@id/v_line" android:background="@color/one_pixel_divider" android:visibility="gone" android:layout_width="1.0px" android:layout_height="match_parent" />
+        <TextView android:gravity="center" android:id="@id/tv_ok" android:background="@drawable/one_button_sure_selector" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/dialog_enter" android:layout_weight="1.0" style="@style/dialog_ble_base_action" />
+    </LinearLayout>
+</LinearLayout>

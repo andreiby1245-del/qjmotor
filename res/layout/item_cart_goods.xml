@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qianjiang.baselib.customview.SwipeMenuLayout android:id="@id/item_cart_goods_swipe_layout" android:layout_width="match_parent" android:layout_height="112.0dp" android:layout_marginBottom="8.0dp" app:isClickMenuAndClose="false" app:isEnableLeftMenu="false" app:isEnableSwipe="true" app:isOpenChoke="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="12.0dp">
+        <RelativeLayout android:background="@drawable/shape_bg_ffffff_radius_12" android:layout_width="match_parent" android:layout_height="112.0dp" android:layout_marginHorizontal="12.0dp">
+            <ImageView android:id="@id/item_cart_goods_choose" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_unchoose_gray" android:scaleType="centerInside" android:layout_centerVertical="true" android:layout_marginStart="12.0dp" />
+            <ImageView android:id="@id/item_cart_goods_covert" android:layout_width="88.0dp" android:layout_height="88.0dp" android:scaleType="centerCrop" android:layout_centerVertical="true" android:layout_marginStart="8.0dp" android:layout_toEndOf="@id/item_cart_goods_choose" />
+            <TextView android:textStyle="bold" android:textColor="@color/font_bold" android:ellipsize="end" android:id="@id/item_cart_goods_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_alignTop="@id/item_cart_goods_covert" android:layout_marginStart="12.0dp" android:layout_toEndOf="@id/item_cart_goods_covert" />
+            <TextView android:ellipsize="end" android:id="@id/item_cart_goods_desc" android:layout_marginTop="4.0dp" android:maxLines="2" android:layout_below="@id/item_cart_goods_title" android:layout_marginStart="12.0dp" android:layout_toEndOf="@id/item_cart_goods_covert" style="@style/font_color_light_small" />
+            <TextView android:textColor="@color/font_bold" android:id="@id/item_cart_goods_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignBottom="@id/item_cart_goods_covert" android:layout_marginStart="12.0dp" android:layout_toEndOf="@id/item_cart_goods_covert" />
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignBottom="@id/item_cart_goods_price" android:layout_alignParentEnd="true">
+                <com.qianjiang.baselib.customview.CustomTextView android:textSize="@dimen/font_small" android:textColor="@color/com_white" android:layout_gravity="end" android:id="@id/item_cart_goods_status" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="12.0dp" android:paddingHorizontal="8.0dp" app:bgColor="@color/font_regular" app:cornerRadius="4.0dp" app:cornerType="rounderAll" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item_cart_goods_number_ll" android:background="@drawable/shape_border_dcdde5_radius_12" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="24.0dp" android:layout_marginTop="8.0dp" android:layout_marginEnd="12.0dp">
+                    <ImageView android:id="@id/item_cart_goods_number_cut" android:layout_width="24.0dp" android:layout_height="match_parent" android:src="@drawable/ic_cut_able" android:scaleType="centerInside" />
+                    <View android:background="@color/_dcdde5" android:layout_width="1.0dp" android:layout_height="match_parent" />
+                    <TextView android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/item_cart_goods_choose_number" android:layout_width="24.0dp" style="@style/font_color_bold" />
+                    <View android:background="@color/_dcdde5" android:layout_width="1.0dp" android:layout_height="match_parent" />
+                    <ImageView android:id="@id/item_cart_goods_number_add" android:layout_width="24.0dp" android:layout_height="match_parent" android:src="@drawable/ic_add_able" android:scaleType="centerInside" />
+                </LinearLayout>
+            </LinearLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+    <com.qianjiang.baselib.customview.CustomTextView android:textColor="@color/always_white" android:gravity="center" android:id="@id/item_cart_goods_menu" android:background="@color/_d7000f" android:layout_width="62.0dp" android:layout_height="match_parent" android:text="删除" android:layout_marginStart="12.0dp" app:bgColor="@color/_d7000f" app:cornerRadius="12.0dp" app:cornerType="rounderAll" />
+</com.qianjiang.baselib.customview.SwipeMenuLayout>

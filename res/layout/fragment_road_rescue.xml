@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <net.easyconn.carman.common.view.CommonTitleView android:id="@id/ctv_title" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="#242529" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+            <RelativeLayout android:id="@id/rl_add_info" android:background="@drawable/road_info" android:visibility="visible" android:layout_width="@dimen/y580" android:layout_height="@dimen/x190" android:layout_centerInParent="true">
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                    <ImageView android:background="@drawable/road_add" android:layout_width="@dimen/x60" android:layout_height="@dimen/x60" />
+                    <TextView android:textSize="@dimen/text_size_middle58" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/y40" android:text="@string/road_rescue_add_info" />
+                </LinearLayout>
+            </RelativeLayout>
+            <TextView android:textSize="@dimen/x34" android:textColor="#9b9b9b" android:id="@id/tv_add_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/y30" android:layout_marginTop="@dimen/x50" android:layout_marginRight="@dimen/y30" android:text="@string/road_info_desc1" android:layout_below="@id/rl_add_info" android:layout_alignLeft="@id/rl_add_info" android:layout_alignRight="@id/rl_add_info" />
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_info_detail" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/y200" android:layout_marginTop="@dimen/x270">
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/text_size_middle58" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/road_info_name" />
+                    <TextView android:textSize="@dimen/text_size_middle54" android:textColor="@color/gps_color_nor" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/y50" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x50">
+                    <TextView android:textSize="@dimen/text_size_middle58" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/road_info_number" />
+                    <TextView android:textSize="@dimen/text_size_middle54" android:textColor="@color/gps_color_nor" android:id="@id/tv_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/y50" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x50">
+                    <TextView android:textSize="@dimen/text_size_middle58" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/road_info_license" />
+                    <TextView android:textSize="@dimen/text_size_middle54" android:textColor="@color/gps_color_nor" android:id="@id/tv_license" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/y50" />
+                </LinearLayout>
+            </LinearLayout>
+        </RelativeLayout>
+        <View android:background="#2d2e30" android:layout_width="@dimen/x1" android:layout_height="@dimen/x668" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+            <RelativeLayout android:id="@id/rl_rescue" android:background="@drawable/road_rescue" android:layout_width="@dimen/y580" android:layout_height="@dimen/x190" android:layout_centerInParent="true">
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                    <ImageView android:background="@drawable/road_sos" android:layout_width="@dimen/x60" android:layout_height="@dimen/x60" />
+                    <TextView android:textSize="@dimen/text_size_middle58" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/y40" android:text="@string/road_rescue_quick_rescue" />
+                </LinearLayout>
+            </RelativeLayout>
+            <TextView android:textSize="@dimen/x34" android:textColor="#9b9b9b" android:id="@id/tv_rescue_protocol" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/y30" android:layout_marginTop="@dimen/x50" android:layout_marginRight="@dimen/y30" android:layout_below="@id/rl_rescue" android:layout_alignLeft="@id/rl_rescue" android:layout_alignRight="@id/rl_rescue" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

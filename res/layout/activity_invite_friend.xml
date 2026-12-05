@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/page_bg_gray" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:id="@id/ac_invite_friend_scroll" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/ac_invite_friend_background" android:layout_width="match_parent" android:layout_height="375.0dp" android:src="@drawable/ic_invite_friend_background" android:scaleType="centerCrop" />
+            <LinearLayout android:orientation="vertical" android:paddingTop="104.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="邀请好友" android:layout_marginStart="@dimen/common_marginHorizontal" />
+                <TextView android:textColor="@color/font_regular" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="邀请好友体验摩托车\n在清风中感受自然" android:layout_marginStart="@dimen/common_marginHorizontal" />
+                <com.qianjiang.baselib.customview.CustomTextView android:textSize="@dimen/font_small" android:textColor="@color/com_white" android:gravity="center" android:id="@id/ac_invite_friend_rule" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginTop="34.0dp" android:text="了解邀请规则" android:layout_marginStart="@dimen/common_marginHorizontal" android:paddingHorizontal="@dimen/common_marginHorizontal" android:paddingVertical="5.0dp" app:bgColor="@color/main_btn_enable" app:cornerRadius="15.0dp" app:cornerType="rounderAll" />
+                <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:paddingTop="12.0dp" android:paddingBottom="16.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="42.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                    <TextView android:textStyle="bold" android:text="积分奖励" android:layout_marginStart="12.0dp" style="@style/font_color_bold_big" />
+                    <ImageView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:src="@drawable/icon_invite_friend_progress" android:scaleType="centerInside" />
+                </com.qianjiang.baselib.customview.CustomLinearLayout>
+                <com.qianjiang.baselib.customview.CustomLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="110.0dp" android:layout_marginTop="70.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/invite_friend_region_bg" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ac_invite_friend_bill" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <ImageView android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_invite_friend_bill" />
+                        <TextView android:layout_marginTop="10.0dp" android:text="邀请海报" style="@style/font_color_bold_small" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ac_invite_friend_link" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <ImageView android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_invite_friend_link" />
+                        <TextView android:layout_marginTop="10.0dp" android:text="发送链接" style="@style/font_color_bold_small" />
+                    </LinearLayout>
+                </com.qianjiang.baselib.customview.CustomLinearLayout>
+                <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/common_marginVertical" app:bgColor="@color/invite_friend_region_bg" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                    <TextView android:layout_marginTop="@dimen/common_marginVertical" android:text="我的邀请" android:layout_marginStart="@dimen/common_marginHorizontal" style="@style/font_color_bold_big" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/ac_invite_friend_recycler" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                    <TextView android:layout_gravity="center_horizontal" android:id="@id/ac_invite_friend_recycler_empty" android:visibility="gone" android:text="这里还没有进度哦，请继续邀请吧～" android:layout_marginVertical="32.0dp" style="@style/font_color_medium_small" />
+                </com.qianjiang.baselib.customview.CustomLinearLayout>
+            </LinearLayout>
+        </RelativeLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:id="@id/ac_invite_friend_status_bar" android:background="@color/page_bg_white" android:layout_width="match_parent" android:layout_height="@dimen/dp_0" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="?actionBarSize">
+            <View android:id="@id/ac_invite_friend_head_bg" android:background="@color/page_bg_white" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <ImageView android:id="@id/ac_invite_friend_return" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_title_back" android:scaleType="centerInside" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dp_10" />
+            <TextView android:textSize="@dimen/sp_17" android:textStyle="bold" android:textColor="@color/font_bold" android:id="@id/ac_invite_friend_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="邀请好友" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </LinearLayout>
+</RelativeLayout>

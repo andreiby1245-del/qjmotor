@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/navi_sdk_route_select_top" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="150.0dp">
+        <RelativeLayout android:id="@id/navi_sdk_mapContainer" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.amap.api.maps.TextureMapView android:id="@id/navi_sdk_map" android:background="#fff" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </RelativeLayout>
+        <com.amap.api.navi.view.PoiInputSearchWidget android:id="@id/navi_sdk_lbs_route_header" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" />
+        <ImageButton android:id="@id/navi_sdk_lbs_route_lbs_btn" android:background="@drawable/amap_navi_bg_button" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_marginLeft="8.0dp" android:layout_marginBottom="8.0dp" android:src="@drawable/amap_navi_amap_lbs" android:layout_alignParentBottom="true" />
+        <ImageButton android:id="@id/navi_sdk_lbs_route_strategy_btn" android:background="@drawable/amap_navi_bg_button" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_marginLeft="8.0dp" android:layout_marginBottom="8.0dp" android:src="@drawable/amap_navi_route_strategy" android:layout_above="@id/navi_sdk_lbs_route_lbs_btn" />
+        <ImageButton android:id="@id/navi_sdk_lbs_route__recalculate" android:background="@drawable/amap_navi_bg_button" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_marginLeft="8.0dp" android:layout_marginBottom="8.0dp" android:src="@drawable/amap_navi_route_recalculate" android:layout_above="@id/navi_sdk_lbs_route_strategy_btn" />
+        <ImageButton android:id="@id/navi_sdk_lbs_route_traffic_btn" android:background="@drawable/amap_navi_bg_button" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="8.0dp" android:src="@drawable/amap_navi_traffic_off" android:layout_below="@id/navi_sdk_lbs_route_header" android:layout_alignParentRight="true" />
+        <ImageView android:id="@id/navi_sdk_lbs_route_iv_forbidden_pop" android:background="@drawable/amap_navi_lbs_navi_circle_bg" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_marginLeft="8.0dp" android:layout_marginTop="8.0dp" android:src="@drawable/amap_navi_default_icon_c27_normal" android:scaleType="centerInside" android:layout_below="@id/navi_sdk_lbs_route_header" />
+        <com.amap.api.navi.view.ForbiddenTipView android:id="@id/navi_sdk_forbidden_head" android:visibility="gone" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginLeft="8.0dp" android:layout_marginTop="8.0dp" android:layout_marginRight="8.0dp" android:layout_below="@id/navi_sdk_lbs_route_header" />
+        <RelativeLayout android:id="@id/navi_sdk_autonavi_zoom_and_preview_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:layout_marginBottom="5.0dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true">
+            <ImageButton android:id="@id/navi_sdk_lbs_navi_zoomout" android:background="@drawable/amap_navi_lbs_navi_map_zoomin_selector" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+            <ImageButton android:id="@id/navi_sdk_lbs_navi_zoomin" android:background="@drawable/amap_navi_lbs_navi_map_zoomout_selector" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_below="@id/navi_sdk_lbs_navi_zoomout" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <com.amap.api.navi.view.SlidingUpPanelLayout android:gravity="bottom" android:id="@id/navi_sdk_sliding_layout" android:layout_width="match_parent" android:layout_height="match_parent" sothree:umanoDragView="@id/navi_sdk_dragView" sothree:umanoParallaxOffset="300.0dp" sothree:umanoScrollableView="@id/navi_sdk_route_select_guidelist"
+      xmlns:sothree="http://schemas.android.com/apk/res-auto">
+        <FrameLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <RelativeLayout android:id="@id/navi_sdk_dragView" android:focusable="false" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="100.0dp">
+            <com.amap.api.navi.view.SlidingTabLayout android:id="@id/navi_sdk_route_sliding_info" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </RelativeLayout>
+    </com.amap.api.navi.view.SlidingUpPanelLayout>
+</FrameLayout>

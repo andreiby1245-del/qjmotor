@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.view.ChannelDisplayImageView android:id="@id/iv_channel_avator" android:background="@drawable/channel_display_default" android:layout_width="match_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" app:channelRoundCorner="@dimen/x12" />
+    <ImageView android:id="@id/iv_anchor_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/channel_anchor_state_offline" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textSize="@dimen/font_size_36" android:textColor="@color/color_1EA0FF" android:gravity="left" android:id="@id/tv_hot" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/y22" android:text="@string/hot_degree" android:layout_marginEnd="@dimen/x25" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/iv_self_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/y24" android:layout_marginRight="@dimen/x25" android:src="@drawable/ic_talking" app:layout_constraintRight_toLeftOf="@id/tv_hot" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

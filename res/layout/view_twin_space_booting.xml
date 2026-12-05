@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_root" android:background="@drawable/theme_ivi_virhome_img_horizontalbg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.airbnb.lottie.LottieAnimationView android:id="@id/animation_loading" android:layout_width="200.0dp" android:layout_height="200.0dp" app:lottie_autoPlay="true" app:lottie_enableMergePathsForKitKatAndAbove="true" app:lottie_loop="true" />
+        <TextView android:textSize="@dimen/t_2" android:textColor="@color/c_t1" android:gravity="center" android:id="@id/tv_loading" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="正在启动运行环境，请稍候..." android:layout_marginHorizontal="24.0dp" />
+    </LinearLayout>
+    <net.easyconn.carman.common.base.mirror.LayerTextTitleView android:id="@id/title_view" android:layout_width="0.0dp" android:layout_height="60.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textSize="@dimen/t_4" android:textColor="@color/c_t5" android:id="@id/tv_tips" android:background="@color/c_transcard" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:text="@string/vm_tips" android:paddingHorizontal="12.0dp" android:paddingVertical="3.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

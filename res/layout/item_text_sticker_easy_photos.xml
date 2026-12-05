@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="52.0dp" android:minWidth="52.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@color/easy_photos_fg_primary" android:gravity="center" android:id="@id/puzzle" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

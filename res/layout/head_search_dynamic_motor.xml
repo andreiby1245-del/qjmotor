@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="498.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <ImageView android:id="@id/head_search_dynamic_motor_image" android:layout_width="match_parent" android:layout_height="498.0dp" android:scaleType="centerCrop" />
+        <TextView android:textSize="@dimen/font_max" android:textColor="@color/always_white" android:id="@id/head_search_dynamic_motor_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/common_marginHorizontal" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/head_search_dynamic_motor_book_ll" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:layout_alignParentBottom="true" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+            <Button android:textSize="@dimen/font_big" android:textColor="@color/always_white" android:id="@id/head_search_dynamic_motor_understand" android:background="@drawable/shape_border_ffffff_radius_18" android:layout_width="0.0dp" android:layout_height="36.0dp" android:text="了解更多" android:layout_weight="1.0" />
+            <com.qianjiang.baselib.customview.CustomTextView android:textColor="@color/_141414" android:gravity="center" android:id="@id/head_search_dynamic_motor_book" android:layout_width="0.0dp" android:layout_height="36.0dp" android:layout_marginLeft="12.0dp" android:layout_weight="1.0" app:bgColor="@color/always_white" app:cornerRadius="18.0dp" app:cornerType="rounderAll" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

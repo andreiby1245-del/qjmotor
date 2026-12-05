@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:id="@id/pb_progress" android:layout_width="match_parent" android:layout_height="match_parent" android:max="100" android:progress="0" style="@android:style/Widget.ProgressBar.Horizontal" />
+    <TextView android:textSize="@dimen/t_3" android:textColor="@color/c_t3" android:gravity="center" android:id="@id/tv_status" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/ota_status_download" />
+</merge>

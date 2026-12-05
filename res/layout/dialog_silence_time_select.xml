@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/v_root" android:background="@drawable/theme_phone_dialog_base_bg" android:layout_width="@dimen/x970" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/x48" android:textColor="@color/black" android:gravity="center" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="@dimen/x144" android:text="禁言时长" />
+    <View android:id="@id/v_line_1" android:background="@color/black_0_2" android:layout_width="match_parent" android:layout_height="1.0px" />
+    <net.easyconn.carman.common.view.SilenceTimeSelectRadioGroup android:orientation="vertical" android:id="@id/rg_time_select" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <net.easyconn.carman.common.view.SilenceTimeSelectRadioButton android:textSize="@dimen/x48" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/rb_15_minute" android:background="@drawable/dialog_silence_item_center_bg" android:paddingLeft="@dimen/x48" android:paddingRight="@dimen/x48" android:layout_width="match_parent" android:layout_height="@dimen/x190" android:button="@drawable/drawable_silence_check_button" android:text="15分钟" />
+        <View android:id="@id/v_line2" android:background="@color/black_0_15" android:layout_width="match_parent" android:layout_height="1.0px" />
+        <net.easyconn.carman.common.view.SilenceTimeSelectRadioButton android:textSize="@dimen/x48" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/rb_1_hour" android:background="@drawable/dialog_silence_item_center_bg" android:paddingLeft="@dimen/x48" android:paddingRight="@dimen/x48" android:layout_width="match_parent" android:layout_height="@dimen/x190" android:button="@drawable/drawable_silence_check_button" android:text="1小时" />
+        <View android:id="@id/v_line3" android:background="@color/black_0_15" android:layout_width="match_parent" android:layout_height="1.0px" />
+        <net.easyconn.carman.common.view.SilenceTimeSelectRadioButton android:textSize="@dimen/x48" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/rb_24_hour" android:background="@drawable/dialog_silence_item_bottom_bg" android:paddingLeft="@dimen/x48" android:paddingRight="@dimen/x48" android:layout_width="match_parent" android:layout_height="@dimen/x190" android:button="@drawable/drawable_silence_check_button" android:text="24小时" />
+    </net.easyconn.carman.common.view.SilenceTimeSelectRadioGroup>
+</LinearLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textStyle="bold" android:id="@id/item_motor_catalog_series" android:layout_marginTop="16.0dp" style="@style/font_color_bold_big" />
+    <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="horizontal" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" app:bgColor="@color/region_bg_gray" app:cornerRadius="8.0dp" app:cornerType="rounderAll">
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/font_pro" android:id="@id/item_motor_catalog_name" style="@style/font_color_bold_big" />
+            <TextView android:id="@id/item_motor_catalog_desc" android:layout_below="@id/item_motor_catalog_name" style="@style/font_color_medium_small" />
+            <TextView android:id="@id/item_motor_catalog_price" android:layout_marginTop="12.0dp" style="@style/font_color_bold" />
+        </LinearLayout>
+        <ImageView android:id="@id/item_motor_catalog_cover" android:layout_width="120.0dp" android:layout_height="80.0dp" />
+    </com.qianjiang.baselib.customview.CustomLinearLayout>
+</LinearLayout>

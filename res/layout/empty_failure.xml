@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_dynamic_empty" />
+    <TextView android:id="@id/empty_failure_tip" android:text="抱歉，内容不见了" style="@style/font_color_medium" />
+</LinearLayout>

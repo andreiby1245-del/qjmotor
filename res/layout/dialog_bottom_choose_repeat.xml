@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" app:bgColor="@color/dialog_bg_white" app:cornerRadius="24.0dp" app:cornerType="rounderTopAll"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <ImageView android:id="@id/close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_dialog_close" android:scaleType="centerInside" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+        <TextView android:layout_gravity="center_horizontal" android:id="@id/title" android:text="重复" android:layout_centerInParent="true" style="@style/font_color_bold_big" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="54.0dp" android:layout_marginTop="@dimen/common_marginVertical" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <TextView android:text="仅一次" android:layout_weight="1.0" style="@style/font_color_bold" />
+        <androidx.appcompat.widget.SwitchCompat android:id="@id/once_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:thumb="@drawable/selector_switch_thumb" android:switchMinWidth="@dimen/dp_50" app:track="@drawable/selector_switch_truck" />
+    </LinearLayout>
+    <include layout="@layout/com_line_margin" />
+    <LinearLayout android:gravity="center_vertical" android:id="@id/ll_monday" android:layout_width="match_parent" android:layout_height="54.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <TextView android:text="每周一" android:layout_weight="1.0" style="@style/font_color_bold" />
+        <ImageView android:id="@id/image_monday" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_line_choose" />
+    </LinearLayout>
+    <include layout="@layout/com_line_margin" />
+    <LinearLayout android:gravity="center_vertical" android:id="@id/ll_tuesday" android:layout_width="match_parent" android:layout_height="54.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <TextView android:text="每周二" android:layout_weight="1.0" style="@style/font_color_bold" />
+        <ImageView android:id="@id/image_tuesday" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_line_choose" />
+    </LinearLayout>
+    <include layout="@layout/com_line_margin" />
+    <LinearLayout android:gravity="center_vertical" android:id="@id/ll_wednesday" android:layout_width="match_parent" android:layout_height="54.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <TextView android:text="每周三" android:layout_weight="1.0" style="@style/font_color_bold" />
+        <ImageView android:id="@id/image_wednesday" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_line_choose" />
+    </LinearLayout>
+    <include layout="@layout/com_line_margin" />
+    <LinearLayout android:gravity="center_vertical" android:id="@id/ll_thursday" android:layout_width="match_parent" android:layout_height="54.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <TextView android:text="每周四" android:layout_weight="1.0" style="@style/font_color_bold" />
+        <ImageView android:id="@id/image_thursday" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_line_choose" />
+    </LinearLayout>
+    <include layout="@layout/com_line_margin" />
+    <LinearLayout android:gravity="center_vertical" android:id="@id/ll_friday" android:layout_width="match_parent" android:layout_height="54.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <TextView android:text="每周五" android:layout_weight="1.0" style="@style/font_color_bold" />
+        <ImageView android:id="@id/image_friday" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_line_choose" />
+    </LinearLayout>
+    <include layout="@layout/com_line_margin" />
+    <LinearLayout android:gravity="center_vertical" android:id="@id/ll_saturday" android:layout_width="match_parent" android:layout_height="54.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <TextView android:text="每周六" android:layout_weight="1.0" style="@style/font_color_bold" />
+        <ImageView android:id="@id/image_saturday" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_line_choose" />
+    </LinearLayout>
+    <include layout="@layout/com_line_margin" />
+    <LinearLayout android:gravity="center_vertical" android:id="@id/ll_sunday" android:layout_width="match_parent" android:layout_height="54.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <TextView android:text="每周日" android:layout_weight="1.0" style="@style/font_color_bold" />
+        <ImageView android:id="@id/image_sunday" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_line_choose" />
+    </LinearLayout>
+    <Button android:id="@id/sure" android:text="确定" android:layout_marginHorizontal="@dimen/common_marginHorizontal" android:layout_marginVertical="@dimen/common_marginVertical" style="@style/form_btn" />
+</com.qianjiang.baselib.customview.CustomLinearLayout>

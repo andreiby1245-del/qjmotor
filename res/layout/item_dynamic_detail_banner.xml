@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/item_dynamic_detail_banner_image" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginEnd="10.0dp">
+        <TextView android:textSize="@dimen/font_default" android:textColor="@color/always_white" android:gravity="center" android:id="@id/item_dynamic_detail_banner_number" android:background="@drawable/shape_banner_number" android:layout_width="40.0dp" android:layout_height="24.0dp" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</FrameLayout>

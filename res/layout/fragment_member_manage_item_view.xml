@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:paddingTop="@dimen/common_view_middle_margin" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="@dimen/list_item_setting_icon_size" android:layout_height="@dimen/list_item_setting_icon_size">
+        <net.easyconn.carman.im.view.MemberIconImageView android:id="@id/iv_icon" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:id="@id/iv_silence" android:visibility="gone" android:layout_width="@dimen/x72" android:layout_height="@dimen/x72" android:src="@drawable/im_member_manager_item_silenced" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+        <ImageView android:id="@id/iv_delete" android:visibility="gone" android:layout_width="@dimen/x90" android:layout_height="@dimen/x90" android:src="@drawable/im_member_manage_action_delete" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <TextView android:textSize="@dimen/font_size_x40" android:textColor="#90ffffff" android:gravity="center_horizontal" android:id="@id/tv_name" android:layout_width="@dimen/list_item_setting_icon_size" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_view_min_margin" android:singleLine="true" />
+</LinearLayout>

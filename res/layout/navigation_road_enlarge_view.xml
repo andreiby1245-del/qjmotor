@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@color/navigation_left_info_view_bg" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:paddingTop="@dimen/x100" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/y34" android:layout_weight="1.0">
+                <TextView android:id="@id/tv_next_road_distance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/x30" />
+                <TextView android:textSize="@dimen/x74" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/tv_current_road" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            </LinearLayout>
+            <ImageView android:id="@id/iv_action_icon" android:layout_width="@dimen/x192" android:layout_height="@dimen/x192" android:layout_marginRight="@dimen/y26" />
+        </LinearLayout>
+    </RelativeLayout>
+    <ImageView android:id="@id/iv_enlarge" android:layout_width="match_parent" android:layout_height="@dimen/x684" android:scaleType="fitXY" />
+</LinearLayout>

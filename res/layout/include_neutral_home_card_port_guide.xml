@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/line_port_begin" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintGuide_begin="14.0dp" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/line_port_title_begin" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintGuide_begin="100.0dp" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/line_port_title_end" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintGuide_end="134.0dp" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/line_port_end" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintGuide_end="14.0dp" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/line_land_end" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintGuide_end="10.0dp" />
+    <View android:id="@id/view_card_bg" android:layout_width="0.0dp" android:layout_height="100.0dp" app:layout_constraintBottom_toTopOf="@id/line_land_end" app:layout_constraintLeft_toRightOf="@id/line_port_begin" app:layout_constraintRight_toLeftOf="@id/line_port_end" app:layout_constraintTop_toTopOf="parent" style="@style/bg_style_home_card" />
+</merge>

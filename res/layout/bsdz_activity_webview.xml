@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/bsdz_layout_include_head" />
+    <ProgressBar android:id="@id/progressbar" android:layout_width="match_parent" android:layout_height="2.0dp" android:max="100" android:progress="2" android:progressDrawable="@drawable/bsdz_bg_prgress_drawble" style="?android:progressBarStyleHorizontal" />
+    <WebView android:id="@id/webview" android:layout_width="match_parent" android:layout_height="match_parent" android:layerType="hardware" />
+</LinearLayout>

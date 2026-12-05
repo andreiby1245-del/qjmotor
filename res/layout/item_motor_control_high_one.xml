@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qianjiang.baselib.customview.CustomRelativeLayout android:layout_width="match_parent" android:layout_height="72.0dp" android:layout_marginBottom="12.0dp" android:layout_marginEnd="11.0dp" app:bgColor="@color/com_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+        <TextView android:id="@id/item_motor_control_high_one_title" android:layout_weight="1.0" android:layout_marginStart="15.0dp" style="@style/font_color_bold" />
+        <ImageView android:id="@id/item_motor_control_common_image" android:layout_width="24.0dp" android:layout_height="24.0dp" android:scaleType="centerCrop" android:layout_marginEnd="@dimen/common_marginHorizontal_new" />
+    </LinearLayout>
+    <com.qianjiang.baselib.customview.CustomRelativeLayout android:id="@id/item_motor_control_common_disable" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:bgColor="@color/control_disable" app:cornerRadius="12.0dp" app:cornerType="rounderAll" />
+</com.qianjiang.baselib.customview.CustomRelativeLayout>

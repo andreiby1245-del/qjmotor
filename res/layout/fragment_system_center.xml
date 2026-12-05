@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_root" android:background="@color/all_layout_bg" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/system_title" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height">
+        <ImageView android:id="@id/iv_system_back" android:background="@drawable/common_back_selector" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/text_size_middle54" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/system_title" android:layout_centerInParent="true" />
+        <FrameLayout android:id="@id/fl_presenal_message" android:layout_width="@dimen/x144" android:layout_height="match_parent" android:layout_marginRight="@dimen/x30" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <ImageView android:layout_gravity="center" android:id="@id/iv_presenal_message" android:background="@drawable/fragment_personal_message_show_selector" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <TextView android:textSize="@dimen/text_size_30" android:textColor="@color/text_chat_input_text_color" android:gravity="center" android:layout_gravity="right|top" android:id="@id/tv_presenal_message" android:background="@drawable/round_text_message" android:visibility="gone" android:layout_width="@dimen/x50" android:layout_height="@dimen/x50" android:layout_marginTop="@dimen/y10" android:layout_marginRight="@dimen/x10" />
+        </FrameLayout>
+    </RelativeLayout>
+    <ScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:id="@id/rl_header_top" android:background="@drawable/system_card_nocorner_bg_selector" android:layout_width="match_parent" android:layout_height="@dimen/x300">
+                <ImageView android:id="@id/ci_user_icon" android:background="@drawable/system_personalcenter_not_login_normal" android:layout_width="@dimen/x210" android:layout_height="@dimen/x210" android:layout_marginLeft="@dimen/card_left_right_margin_54" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                <ImageView android:id="@id/level_img" android:layout_width="@dimen/x210" android:layout_height="@dimen/x210" android:src="@drawable/lv_bg" android:layout_alignLeft="@id/ci_user_icon" android:layout_alignBottom="@id/ci_user_icon" />
+                <TextView android:textSize="@dimen/x35" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_level" android:layout_width="@dimen/x210" android:layout_height="@dimen/x40" android:layout_marginBottom="@dimen/x15" android:layout_alignLeft="@id/ci_user_icon" android:layout_alignBottom="@id/ci_user_icon" android:layout_centerVertical="true" />
+                <LinearLayout android:layout_gravity="top" android:orientation="horizontal" android:id="@id/rl_jifen" android:layout_width="match_parent" android:layout_height="@dimen/x120" android:layout_marginLeft="@dimen/x48" android:layout_marginRight="@dimen/x54" android:layout_toRightOf="@id/ci_user_icon" android:layout_alignParentBottom="true">
+                    <RelativeLayout android:id="@id/rl_sign_in" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/x24" android:layout_centerVertical="true">
+                        <ImageView android:id="@id/iv_sign_in" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/sign" android:scaleType="center" android:layout_centerVertical="true" />
+                        <TextView android:textSize="@dimen/x40" android:textColor="@color/color_9b9b9b" android:id="@id/tv_sign_in_des" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/y10" android:maxLines="1" android:layout_toRightOf="@id/iv_sign_in" android:layout_centerVertical="true" />
+                        <TextView android:textSize="@dimen/x40" android:textColor="@color/color_f5a823" android:id="@id/tv_sign_in_credit" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/y10" android:layout_marginTop="@dimen/x20" android:layout_toRightOf="@id/tv_sign_in_des" />
+                    </RelativeLayout>
+                    <TextView android:textSize="@dimen/font_size_42" android:textColor="@color/alpha_white" android:gravity="top" android:id="@id/tv_integral_des" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginTop="@dimen/x4" android:maxLines="1" />
+                </LinearLayout>
+                <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/rl_name" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/x48" android:layout_marginRight="@dimen/x54" android:layout_toRightOf="@id/ci_user_icon" android:layout_above="@id/rl_jifen" android:layout_alignParentTop="true">
+                    <TextView android:textSize="@dimen/text_size_middle54" android:textColor="@color/white" android:gravity="left|center" android:id="@id/tv_nick_name" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/system_user_login_text_login" android:maxLines="1" android:maxLength="11" android:layout_below="@id/ci_user_icon" />
+                    <TextView android:textSize="@dimen/text_size_middle54" android:textColor="@color/C_Text_Scend" android:gravity="left|center" android:id="@id/tv_id" android:layout_width="wrap_content" android:layout_height="match_parent" android:maxLines="1" />
+                </LinearLayout>
+                <ImageView android:id="@id/iv_user_more" style="@style/system_item_img" />
+            </RelativeLayout>
+            <net.easyconn.carman.system.view.NoScrollGridView android:gravity="center" android:id="@id/gv_system" android:paddingTop="@dimen/x2" android:paddingBottom="@dimen/x24" android:layout_width="match_parent" android:layout_height="wrap_content" android:listSelector="@android:color/transparent" android:drawSelectorOnTop="true" android:cacheColorHint="@android:color/transparent" android:horizontalSpacing="@dimen/x2" android:verticalSpacing="@dimen/x2" />
+            <RelativeLayout android:id="@id/rl_use_help" style="@style/system_item_layout">
+                <TextView android:id="@id/tv_use_help_title" android:text="@string/use_help" style="@style/system_item_tv" />
+                <ImageView android:id="@id/iv_use_help_more" style="@style/system_item_img" />
+                <View android:layout_marginLeft="@dimen/card_left_right_margin_54" android:layout_marginRight="@dimen/card_left_right_margin_54" android:layout_alignParentBottom="true" style="@style/general_land_line_1px" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rl_system_settings" style="@style/system_item_layout">
+                <TextView android:id="@id/tv_system_settings" android:text="@string/common_settings" style="@style/system_item_tv" />
+                <ImageView android:id="@id/img_system_settings_more" style="@style/system_item_img" />
+                <View android:layout_marginLeft="@dimen/card_left_right_margin_54" android:layout_marginRight="@dimen/card_left_right_margin_54" android:layout_alignParentBottom="true" style="@style/general_land_line_1px" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rl_system_update" style="@style/system_item_layout">
+                <TextView android:textColor="@color/selector_custom_text" android:id="@id/tv_system_update" android:text="@string/about_check_update" style="@style/system_item_tv" />
+                <ImageView android:id="@id/img_system_update_more" style="@style/system_item_img" />
+                <TextView android:textSize="@dimen/text_size_small" android:textColor="@color/selector_custom_detail_text" android:id="@id/tv_system_update_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/current_version_text" android:maxLines="1" android:layout_toLeftOf="@id/img_system_update_more" android:layout_centerVertical="true" />
+                <View android:layout_marginLeft="@dimen/card_left_right_margin_54" android:layout_marginRight="@dimen/card_left_right_margin_54" android:layout_alignParentBottom="true" style="@style/general_land_line_1px" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rl_system_feedback" style="@style/system_item_layout">
+                <TextView android:textColor="@color/selector_custom_text" android:id="@id/tv_system_feedback" android:text="@string/system_feed_back_text" style="@style/system_item_tv" />
+                <ImageView android:id="@id/img_system_feedback_more" style="@style/system_item_img" />
+                <View android:layout_marginLeft="@dimen/card_left_right_margin_54" android:layout_marginRight="@dimen/card_left_right_margin_54" android:layout_alignParentBottom="true" style="@style/general_land_line_1px" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rl_contact_us" style="@style/system_item_layout">
+                <TextView android:textColor="@color/selector_custom_text" android:id="@id/tv_contact_us" android:text="@string/system_contact_us" style="@style/system_item_tv" />
+                <ImageView android:id="@id/img_contact_us_more" style="@style/system_item_img" />
+                <View android:layout_marginLeft="@dimen/card_left_right_margin_54" android:layout_marginRight="@dimen/card_left_right_margin_54" android:layout_alignParentBottom="true" style="@style/general_land_line_1px" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rl_system_about" style="@style/system_item_layout">
+                <TextView android:id="@id/tv_system_about" android:text="@string/about" style="@style/system_item_tv" />
+                <ImageView android:id="@id/img_system_about_more" style="@style/system_item_img" />
+                <View android:layout_marginLeft="@dimen/card_left_right_margin_54" android:layout_marginRight="@dimen/card_left_right_margin_54" android:layout_alignParentBottom="true" style="@style/general_land_line_1px" />
+            </RelativeLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

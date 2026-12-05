@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/item_calculate_route_rl" android:layout_width="125.0dp" android:layout_height="108.0dp" android:layout_weight="1.0" android:paddingStart="@dimen/common_marginHorizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_regular" android:id="@id/item_calculate_route_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" />
+    <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_bold" android:id="@id/item_calculate_route_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:layout_below="@id/item_calculate_route_title" />
+    <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_regular" android:id="@id/item_calculate_route_distance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_below="@id/item_calculate_route_time" />
+    <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_regular" android:id="@id/item_calculate_route_traffic_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:drawableLeft="@drawable/ic_route_traffic_light_unchoose" android:drawablePadding="2.0dp" android:layout_toRightOf="@id/item_calculate_route_distance" android:layout_below="@id/item_calculate_route_time" />
+</RelativeLayout>

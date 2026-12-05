@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="72.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.baselib.customview.CustomTextView android:textSize="@dimen/font_default" android:textColor="@color/font_bold" android:gravity="center" android:id="@id/item_goods_sku_text" android:layout_width="wrap_content" android:layout_height="28.0dp" android:minWidth="72.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/region_bg_gray" app:cornerRadius="6.0dp" app:cornerType="rounderAll" />
+</LinearLayout>

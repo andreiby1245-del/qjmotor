@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="60.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/rl_back" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <ImageView android:id="@id/iv_back" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginLeft="8.0dp" android:src="@drawable/selector_tittle_style1_back" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <TextView android:textSize="@dimen/t_1" android:textColor="@color/white" android:gravity="left|center" android:id="@id/tv_title" android:paddingLeft="2.0dp" android:paddingRight="2.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_right" android:layout_width="48.0dp" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <View android:id="@id/v_tittle_line" android:background="@color/c_l" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" android:layout_alignParentBottom="true" />
+</RelativeLayout>

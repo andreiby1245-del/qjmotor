@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_main" android:background="#161616" android:layout_width="@dimen/driver_navigation_end_map_land_margin_left" android:layout_height="match_parent" android:layout_alignParentBottom="true">
+        <TextView android:textSize="@dimen/font_size_x72" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:layout_width="match_parent" android:layout_height="@dimen/x120" android:text="@string/navi_arrived_destination" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                <TextView android:id="@id/tv_distance" style="@style/navigation_end_data_view_item_tv_01" />
+                <TextView android:text="@string/end_navi_total_distance" style="@style/navigation_end_data_view_item_tv_02" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                <TextView android:id="@id/tv_time" style="@style/navigation_end_data_view_item_tv_01" />
+                <TextView android:text="@string/end_navi_average_spend" style="@style/navigation_end_data_view_item_tv_02" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                <TextView android:id="@id/tv_avg_speed" style="@style/navigation_end_data_view_item_tv_01" />
+                <TextView android:text="@string/end_navi_average_speed" style="@style/navigation_end_data_view_item_tv_02" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                <TextView android:id="@id/tv_max_speed" style="@style/navigation_end_data_view_item_tv_01" />
+                <TextView android:text="@string/end_navi_max_speed" style="@style/navigation_end_data_view_item_tv_02" />
+            </LinearLayout>
+        </LinearLayout>
+        <ImageView android:id="@id/iv_exit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/common_view_min_margin" android:src="@drawable/driver_navigation_end_icon_exit" />
+    </LinearLayout>
+    <ImageView android:id="@id/iv_park" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/common_view_min_margin" android:src="@drawable/driver_navigation_end_icon_park" android:layout_toRightOf="@id/ll_main" android:layout_alignParentBottom="true" />
+</RelativeLayout>

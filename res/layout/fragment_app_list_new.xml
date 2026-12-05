@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/all_layout_bg" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.common.view.CommonTittleStyle1View android:id="@id/title_view" android:layout_width="match_parent" android:layout_height="48.0dp" app:style1_gravity="left" app:style1_tittle="@string/phone_app_manager" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rcv_app" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <include android:visibility="gone" layout="@layout/layout_empty_view_landscape" />
+</LinearLayout>

@@ -1,0 +1,87 @@
+.class public Lcom/huawei/hms/scankit/p/c6;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Comparable;
+
+
+# instance fields
+.field public a:Lcom/huawei/hms/scankit/p/j2;
+
+.field public b:I
+
+
+# direct methods
+.method public constructor <init>(Lcom/huawei/hms/scankit/p/j2;I)V
+    .locals 0
+
+    .line 10
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 11
+    iput-object p1, p0, Lcom/huawei/hms/scankit/p/c6;->a:Lcom/huawei/hms/scankit/p/j2;
+
+    .line 12
+    iput p2, p0, Lcom/huawei/hms/scankit/p/c6;->b:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lcom/huawei/hms/scankit/p/c6;)I
+    .locals 2
+
+    .line 17
+    iget-object v0, p1, Lcom/huawei/hms/scankit/p/c6;->a:Lcom/huawei/hms/scankit/p/j2;
+
+    invoke-virtual {v0}, Lcom/huawei/hms/scankit/p/j2;->g()F
+
+    move-result v0
+
+    neg-float v0, v0
+
+    iget-object p1, p1, Lcom/huawei/hms/scankit/p/c6;->a:Lcom/huawei/hms/scankit/p/j2;
+
+    invoke-virtual {p1}, Lcom/huawei/hms/scankit/p/j2;->h()F
+
+    move-result p1
+
+    add-float/2addr v0, p1
+
+    iget-object p1, p0, Lcom/huawei/hms/scankit/p/c6;->a:Lcom/huawei/hms/scankit/p/j2;
+
+    invoke-virtual {p1}, Lcom/huawei/hms/scankit/p/j2;->g()F
+
+    move-result p1
+
+    neg-float p1, p1
+
+    iget-object v1, p0, Lcom/huawei/hms/scankit/p/c6;->a:Lcom/huawei/hms/scankit/p/j2;
+
+    invoke-virtual {v1}, Lcom/huawei/hms/scankit/p/j2;->h()F
+
+    move-result v1
+
+    add-float/2addr p1, v1
+
+    invoke-static {v0, p1}, Ljava/lang/Float;->compare(FF)I
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public bridge synthetic compareTo(Ljava/lang/Object;)I
+    .locals 0
+
+    .line 6
+    check-cast p1, Lcom/huawei/hms/scankit/p/c6;
+
+    invoke-virtual {p0, p1}, Lcom/huawei/hms/scankit/p/c6;->a(Lcom/huawei/hms/scankit/p/c6;)I
+
+    move-result p1
+
+    return p1
+.end method

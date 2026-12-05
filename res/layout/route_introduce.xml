@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@drawable/route_introduce" android:layout_width="wrap_content" android:layout_height="20.0dp">
+        <TextView android:textSize="@dimen/small_size_10" android:textColor="@color/white" android:id="@id/tv_description" android:paddingLeft="7.0dp" android:paddingRight="7.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="快9分钟  少7公里" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</RelativeLayout>

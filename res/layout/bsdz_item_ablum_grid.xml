@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="1.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/white" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="100.0dp" android:layout_marginTop="2.0dp">
+        <ImageView android:id="@id/iv" android:background="@drawable/bsdz_default_image_holder" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+        <ImageView android:id="@id/iv_icon" android:background="@drawable/bsdz_bg_video_transport" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_alignParentBottom="true" />
+        <ImageView android:id="@id/down_lock" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginLeft="4.0dp" android:layout_marginTop="4.0dp" android:src="@drawable/bsdz_password" />
+        <RelativeLayout android:id="@id/rl_bottom" android:background="#80000000" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <TextView android:textSize="16.0sp" android:textColor="@color/white" android:id="@id/tv_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <TextView android:textSize="12.0sp" android:textColor="@color/gray" android:id="@id/tv_num" android:background="@color/bg_gray_lite" android:padding="2.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20" android:layout_alignParentRight="true" android:layout_alignParentEnd="true" />
+        <com.boshi.gkdnavi.view.ProgressCircleView android:id="@id/item_btn_download" android:visibility="visible" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+        <ProgressBar android:id="@id/progressBar" android:visibility="gone" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_centerInParent="true" />
+        <RelativeLayout android:gravity="center" android:id="@id/rl_select_mark" android:background="#44ffffff" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/bsdz_selected" />
+        </RelativeLayout>
+    </RelativeLayout>
+</LinearLayout>

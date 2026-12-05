@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/white" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.eryanet.ite.navi.view.TitleBar android:id="@id/title_bar" android:layout_width="match_parent" android:layout_height="45.0dp" />
+    <com.amap.api.maps.MapView android:id="@id/mapview" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/travel_view" android:layout_below="@id/title_bar" />
+    <ImageButton android:id="@id/btn_returnmylocation" android:background="@drawable/myposition_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dp" android:layout_marginBottom="10.0dp" android:layout_above="@id/iv_logo" />
+    <ImageView android:id="@id/iv_logo" android:background="@mipmap/icon_gaode" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginBottom="15.0dp" android:layout_above="@id/travel_view" />
+    <com.eryanet.ite.navi.view.TravelView android:id="@id/travel_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="272.0dp" android:layout_alignParentBottom="true" />
+</RelativeLayout>

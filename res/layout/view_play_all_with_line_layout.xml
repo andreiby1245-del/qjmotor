@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/L_1"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/L_1">
+        <ImageView android:id="@id/img_play_select" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/theme_ivi_music_title_ic_playall" android:layout_marginStart="8.0dp" />
+        <TextView android:textSize="@dimen/phone_text_title_size" android:textColor="@color/text_bright" android:id="@id/tv_play_select" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/play_all" android:layout_weight="1.0" />
+        <ImageView android:id="@id/img_play_more" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/local_more_selector" android:scaleType="centerInside" android:layout_marginEnd="20.0dp" />
+    </LinearLayout>
+    <View android:layout_gravity="bottom" android:id="@id/view_divide" android:background="@color/C_List_Line" android:layout_alignParentBottom="true" style="@style/common_line" />
+</FrameLayout>

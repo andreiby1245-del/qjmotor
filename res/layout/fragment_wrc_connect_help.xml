@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/all_layout_bg" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <net.easyconn.carman.common.view.TitleView android:id="@id/tv_title_view" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height" />
+    <net.easyconn.carman.system.view.TopProgressBarWebView android:id="@id/pw_web_view" android:background="@color/all_card_bg" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+</LinearLayout>

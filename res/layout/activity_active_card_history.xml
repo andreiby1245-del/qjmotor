@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_gray" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_active_card_history_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="激活记录" />
+    <com.scwang.smart.refresh.layout.SmartRefreshLayout android:id="@id/refresh" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/ac_active_card_history_recycler" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginHorizontal="12.0dp" />
+    </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_empty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="200.0dp" android:src="@drawable/ic_history_empty" />
+        <TextView android:textColor="@color/font_medium" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_24" android:text="暂无更多记录" />
+    </LinearLayout>
+</LinearLayout>

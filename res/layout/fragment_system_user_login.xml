@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_root" android:background="@color/C_Main_BG" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_title" style="@style/title_view_style">
+        <ImageView android:id="@id/iv_back" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:src="@drawable/common_back_selector" android:layout_centerVertical="true" />
+        <TextView android:id="@id/tv_title" android:text="@string/setting_navigation_car" style="@style/title_text_view_style" />
+    </RelativeLayout>
+    <View android:id="@id/v_title_line" android:layout_below="@id/rl_title" style="@style/general_land_line_1px" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_login_container" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_phone_login" android:padding="8.0dp" android:focusable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <EditText android:textSize="@dimen/T_2" android:textColor="@color/C_Text_Main" android:textColorHint="@color/color_9b9b9b" android:id="@id/et_phone" android:background="@drawable/login_input_bg" android:paddingLeft="18.0dp" android:longClickable="false" android:layout_width="match_parent" android:layout_height="48.0dp" android:hint="@string/system_user_login_hint_text_input_phone" android:maxLength="11" android:inputType="number" android:imeOptions="flagNoExtractUi" android:importantForAutofill="no" />
+                <LinearLayout android:orientation="horizontal" android:id="@id/ll_verification_code" android:background="@drawable/login_input_bg" android:focusable="false" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginTop="8.0dp">
+                    <EditText android:textSize="@dimen/T_2" android:textColor="@color/C_Text_Main" android:textColorHint="@color/color_9b9b9b" android:id="@id/et_verification_code" android:background="@color/transparent" android:paddingLeft="18.0dp" android:longClickable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:hint="@string/system_user_login_hint_text_verification_code" android:maxLength="6" android:layout_weight="1.0" android:inputType="number" android:imeOptions="flagNoExtractUi" android:importantForAutofill="no" />
+                    <View android:background="#55ffffff" android:layout_width="@dimen/x1" android:layout_height="match_parent" android:layout_marginTop="7.0dp" android:layout_marginBottom="7.0dp" />
+                    <Button android:textSize="@dimen/T_2" android:textColor="@color/C_Text_Focus" android:id="@id/btn_get" android:background="@null" android:layout_width="70.0dp" android:layout_height="match_parent" android:text="@string/system_user_login_text_get" android:layout_weight="0.0" android:textAllCaps="false" />
+                </LinearLayout>
+                <Button android:textSize="@dimen/T_2" android:textColor="@color/white" android:id="@id/btn_login" android:background="@drawable/theme_bg_radius_button" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginTop="29.0dp" android:layout_marginBottom="16.0dp" android:text="@string/system_user_login_text" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <CheckBox android:textSize="@dimen/t_3" android:textColor="@color/C_Text_Main" android:id="@id/cb_agree" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@drawable/select_check_box" />
+                    <TextView android:textSize="@dimen/t_3" android:textColor="@color/C_Text_Main" android:id="@id/tv_agree" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dp" />
+                </LinearLayout>
+                <RelativeLayout android:id="@id/rl_third_login" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="14.0dp" android:textColor="@color/C_Text_Focus" android:id="@id/tv_qq" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="QQ登录" />
+                    <TextView android:textSize="14.0dp" android:textColor="@color/C_Text_Focus" android:id="@id/tv_360" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="360登录" android:layout_centerInParent="true" />
+                    <TextView android:textSize="14.0dp" android:textColor="@color/C_Text_Focus" android:id="@id/tv_wechat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="微信登录" android:layout_alignParentRight="true" />
+                </RelativeLayout>
+            </LinearLayout>
+            <net.easyconn.carman.view.NumberKeyboardView android:id="@id/number_keyboard" android:padding="8.0dp" android:layout_width="272.0dp" android:layout_height="232.0dp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

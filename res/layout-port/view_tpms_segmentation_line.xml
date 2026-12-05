@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_gravity="center_horizontal" android:id="@id/top" android:background="@color/title_text_color" android:layout_width="@dimen/x1" android:layout_height="@dimen/x360" android:layout_marginTop="@dimen/x160" />
+    <View android:layout_gravity="center_vertical" android:id="@id/left" android:background="@color/title_text_color" android:layout_width="@dimen/x300" android:layout_height="@dimen/x1" android:layout_marginLeft="@dimen/x54" />
+    <View android:layout_gravity="right|center" android:id="@id/right" android:background="@color/title_text_color" android:layout_width="@dimen/x300" android:layout_height="@dimen/x1" android:layout_marginRight="@dimen/x54" />
+    <View android:layout_gravity="center|bottom" android:id="@id/bottom" android:background="@color/title_text_color" android:layout_width="@dimen/x1" android:layout_height="@dimen/x360" android:layout_marginBottom="@dimen/x160" />
+</merge>

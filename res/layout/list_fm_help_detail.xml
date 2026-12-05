@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/system_card_nocorner_bg_selector" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/text_chat_input_text_color" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x40" android:layout_marginTop="@dimen/y40" android:layout_marginRight="@dimen/x40" />
+    <TextView android:textSize="@dimen/font_size_36" android:textColor="@color/text_chat_input_text_color" android:id="@id/tv_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x60" android:layout_marginTop="@dimen/y30" android:layout_marginRight="@dimen/x60" />
+    <View android:layout_width="match_parent" android:layout_height="@dimen/x2" android:layout_marginLeft="@dimen/x40" android:layout_marginTop="@dimen/y30" android:layout_marginRight="@dimen/x40" style="@style/general_land_line_1px" />
+</LinearLayout>

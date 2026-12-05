@@ -1,0 +1,178 @@
+.class public final Lcom/boshi/camera/novatek/settting/subsetting/bsdzfor;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/boshi/camera/novatek/util/CameraUtils$CmdListener;
+
+
+# instance fields
+.field public final synthetic bsdzdo:Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;
+
+
+# direct methods
+.method public constructor <init>(Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/boshi/camera/novatek/settting/subsetting/bsdzfor;->bsdzdo:Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onErrorResponse(Ljava/lang/Exception;)V
+    .locals 1
+
+    .line 1
+    iget-object p1, p0, Lcom/boshi/camera/novatek/settting/subsetting/bsdzfor;->bsdzdo:Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;
+
+    invoke-static {p1}, Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;->access$600(Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;)V
+
+    .line 2
+    iget-object p1, p0, Lcom/boshi/camera/novatek/settting/subsetting/bsdzfor;->bsdzdo:Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;
+
+    sget v0, Lcom/ligo/resource/R$string;->set_failure:I
+
+    invoke-static {p1, v0}, Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;->access$700(Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;I)V
+
+    return-void
+.end method
+
+.method public final onResponse(Ljava/lang/String;)V
+    .locals 2
+
+    .line 1
+    :try_start_0
+    new-instance v0, Ljava/io/ByteArrayInputStream;
+
+    const-string/jumbo v1, "utf-8"
+
+    invoke-virtual {p1, v1}, Ljava/lang/String;->getBytes(Ljava/lang/String;)[B
+
+    move-result-object p1
+
+    invoke-direct {v0, p1}, Ljava/io/ByteArrayInputStream;-><init>([B)V
+
+    .line 2
+    new-instance p1, Lorg/videolan/vlc/util/DomParseUtils;
+
+    invoke-direct {p1}, Lorg/videolan/vlc/util/DomParseUtils;-><init>()V
+
+    .line 3
+    invoke-virtual {p1, v0}, Lorg/videolan/vlc/util/DomParseUtils;->getParserXml(Ljava/io/InputStream;)Lcom/example/ipcamera/domain/MovieRecord;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_1
+
+    .line 4
+    const-string v0, "0"
+
+    invoke-virtual {p1}, Lcom/example/ipcamera/domain/MovieRecord;->getStatus()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    .line 5
+    invoke-virtual {p1}, Lcom/example/ipcamera/domain/MovieRecord;->getCmd()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(Ljava/lang/String;)Ljava/lang/Integer;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    move-result p1
+
+    const/16 v0, 0xbbc
+
+    if-eq p1, v0, :cond_0
+
+    return-void
+
+    .line 8
+    :cond_0
+    iget-object p1, p0, Lcom/boshi/camera/novatek/settting/subsetting/bsdzfor;->bsdzdo:Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;
+
+    invoke-static {p1}, Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;->-$$Nest$mregisterWifiReceiver(Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;)V
+
+    .line 9
+    iget-object p1, p0, Lcom/boshi/camera/novatek/settting/subsetting/bsdzfor;->bsdzdo:Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;
+
+    const-string v0, "pwd"
+
+    invoke-static {p1}, Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;->-$$Nest$fgetmEtPassword(Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;)Landroid/widget/EditText;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Landroid/widget/EditText;->getText()Landroid/text/Editable;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {p1, v0, v1}, Lcom/boshi/gkdnavi/utils/SpUtils;->putString(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 11
+    const-string p1, "1"
+
+    new-instance v0, Lcom/boshi/camera/novatek/settting/subsetting/bsdzif;
+
+    invoke-direct {v0}, Lcom/boshi/camera/novatek/settting/subsetting/bsdzif;-><init>()V
+
+    const/16 v1, 0x7df
+
+    invoke-static {v1, p1, v0}, Lcom/boshi/camera/novatek/util/CameraUtils;->sendCmd(ILjava/lang/String;Lcom/boshi/camera/novatek/util/CameraUtils$CmdCallback;)V
+
+    return-void
+
+    .line 27
+    :cond_1
+    iget-object p1, p0, Lcom/boshi/camera/novatek/settting/subsetting/bsdzfor;->bsdzdo:Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;
+
+    invoke-static {p1}, Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;->access$200(Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;)V
+
+    .line 28
+    iget-object p1, p0, Lcom/boshi/camera/novatek/settting/subsetting/bsdzfor;->bsdzdo:Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;
+
+    sget v0, Lcom/ligo/resource/R$string;->set_failure:I
+
+    invoke-static {p1, v0}, Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;->access$300(Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;I)V
+    :try_end_0
+    .catch Ljava/io/UnsupportedEncodingException; {:try_start_0 .. :try_end_0} :catch_0
+
+    return-void
+
+    :catch_0
+    move-exception p1
+
+    .line 31
+    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    .line 32
+    iget-object p1, p0, Lcom/boshi/camera/novatek/settting/subsetting/bsdzfor;->bsdzdo:Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;
+
+    invoke-static {p1}, Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;->access$400(Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;)V
+
+    .line 33
+    iget-object p1, p0, Lcom/boshi/camera/novatek/settting/subsetting/bsdzfor;->bsdzdo:Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;
+
+    sget v0, Lcom/ligo/resource/R$string;->set_failure:I
+
+    invoke-static {p1, v0}, Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;->access$500(Lcom/boshi/camera/novatek/settting/subsetting/NovatekPasswordSettingActivity;I)V
+
+    return-void
+.end method

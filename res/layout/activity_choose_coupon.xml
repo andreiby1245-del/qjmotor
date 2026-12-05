@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_choose_coupon_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="我的卡券" app:line_Gone="true" app:right_text="确认" />
+    <net.lucode.hackware.magicindicator.MagicIndicator android:id="@id/ac_choose_coupon_tab" android:layout_width="match_parent" android:layout_height="@dimen/dp_45" />
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/ac_choose_coupon_viewPager" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" />
+</LinearLayout>

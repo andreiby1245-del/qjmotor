@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" app:bgColor="@color/dialog_bg_white" app:cornerRadius="24.0dp" app:cornerType="rounderTopAll"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginHorizontal_new" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <TextView android:id="@id/title" android:text="您的身份标签（多选）" android:layout_centerHorizontal="true" style="@style/font_color_bold_big" />
+        <ImageView android:id="@id/ic_close" android:layout_width="22.0dp" android:layout_height="22.0dp" android:src="@drawable/ic_dialog_close" android:scaleType="centerInside" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler" android:layout_width="match_parent" android:layout_height="200.0dp" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal_new" />
+    <Button android:id="@id/sure" android:layout_margin="@dimen/common_marginHorizontal_new" android:text="确定" style="@style/form_btn" />
+</com.qianjiang.baselib.customview.CustomLinearLayout>

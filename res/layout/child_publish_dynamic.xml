@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginBottom="@dimen/common_marginHorizontal_new" android:layout_marginHorizontal="@dimen/common_marginHorizontal_new" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/common_marginHorizontal_new">
+        <TextView android:textColor="@color/font_bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="添加话题" android:layout_weight="1.0" />
+        <TextView android:textColor="@color/font_medium" android:id="@id/topic_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="查看全部话题" android:drawableRight="@drawable/ic_gray_arrow_right" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recommend_topic_recycler" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal_new" />
+    <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="@dimen/common_marginHorizontal_new" android:layout_marginHorizontal="@dimen/common_marginHorizontal_new" />
+    <TextView android:textColor="@color/font_bold" android:id="@id/tag_title" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" android:text="内容标签" android:layout_marginStart="@dimen/common_marginHorizontal_new" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/tag_recycle" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal_new" />
+    <View android:id="@id/tag_line" android:background="@color/line" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="@dimen/common_marginHorizontal_new" android:layout_marginHorizontal="@dimen/common_marginHorizontal_new" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" android:layout_marginHorizontal="@dimen/common_marginHorizontal_new">
+        <TextView android:textColor="@color/font_bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="关联圈子" android:layout_weight="1.0" />
+        <TextView android:textColor="@color/font_medium" android:id="@id/circle_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="我的圈子" app:drawableEndCompat="@drawable/ic_gray_arrow_right" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recommend_circle_recycler" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal_new" />
+    <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="@dimen/common_marginHorizontal_new" android:layout_marginHorizontal="@dimen/common_marginHorizontal_new" />
+    <com.qianjiang.ranyoumotorcycle.widget.ComOptionImageView android:id="@id/location" android:layout_width="match_parent" android:layout_height="wrap_content" app:option_left_image="@drawable/ic_location2" app:option_title_text="所在位置" />
+    <com.qianjiang.ranyoumotorcycle.widget.ComOptionImageView android:id="@id/vehicle_model" android:layout_width="match_parent" android:layout_height="wrap_content" app:option_left_image="@drawable/ic_publish_dynamic_motor" app:option_title_text="关联车型" />
+    <com.qianjiang.ranyoumotorcycle.widget.ComOptionImageView android:id="@id/trance" android:layout_width="match_parent" android:layout_height="wrap_content" app:option_left_image="@drawable/ic_trajectory" app:option_title_text="选择轨迹" />
+    <com.qianjiang.ranyoumotorcycle.widget.ComOptionImageView android:id="@id/event" android:layout_width="match_parent" android:layout_height="wrap_content" app:option_left_image="@drawable/ic_event" app:option_title_text="关联活动" />
+    <com.qianjiang.ranyoumotorcycle.widget.ComOptionImageView android:id="@id/route" android:layout_width="match_parent" android:layout_height="wrap_content" app:option_left_image="@drawable/ic_publish_dynamic_route" app:option_title_text="关联路书" />
+    <com.qianjiang.ranyoumotorcycle.widget.ComOptionImageView android:id="@id/club" android:layout_width="match_parent" android:layout_height="wrap_content" app:option_left_image="@drawable/ic_publish_dynamic_club" app:option_title_text="关联俱乐部" />
+</LinearLayout>

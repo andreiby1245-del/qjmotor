@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_white" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/font_big" android:textStyle="bold" android:textColor="@color/font_bold" android:id="@id/dialog_confirm_order_choose_motor_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="选择车辆" android:drawableRight="@drawable/ic_popup_close" android:layout_marginVertical="@dimen/common_marginHorizontal" android:paddingHorizontal="@dimen/common_marginHorizontal" />
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/dialog_confirm_order_choose_motor_recycler" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+    </androidx.core.widget.NestedScrollView>
+    <TextView android:textSize="@dimen/font_small" android:textColor="#955400" android:gravity="center_vertical" android:background="#fff3e4" android:paddingLeft="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="36.0dp" android:text="注意：选择使用车辆后，该商品仅可对该车辆使用，无法修改。" />
+    <Button android:id="@id/dialog_confirm_order_choose_motor_sure" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginTop="8.0dp" android:layout_marginBottom="10.0dp" android:text="确定" android:layout_marginHorizontal="@dimen/common_marginHorizontal" style="@style/form_btn" />
+</LinearLayout>

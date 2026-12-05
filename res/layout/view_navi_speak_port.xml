@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/navi_bg_speak_port" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ImageView android:id="@id/iv_speak" android:layout_width="@dimen/x118" android:layout_height="@dimen/x118" android:src="@drawable/navi_icon_talkie_request_speak" />
+        <TextView android:textSize="12.0dp" android:textColor="@color/white" android:gravity="center_horizontal" android:layout_width="@dimen/x93" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x24" android:text="对讲" />
+    </LinearLayout>
+</RelativeLayout>

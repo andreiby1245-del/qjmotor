@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout style="@style/list_item_bg"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_cover" android:padding="27.0dp" android:layout_width="80.0dp" android:layout_height="match_parent" android:scaleType="centerInside" />
+    <TextView android:textSize="22.0dp" android:textColor="@color/white" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/iv_cover" android:layout_centerVertical="true" />
+    <View android:id="@id/view_divide" android:layout_alignParentBottom="true" style="@style/common_line" />
+</RelativeLayout>

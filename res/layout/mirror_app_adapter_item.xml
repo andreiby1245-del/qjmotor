@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/shape_mirror_app_bg" android:layout_width="100.0dp" android:layout_height="100.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_app_icon" android:background="@drawable/mirror_app_item_bg" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginTop="20.0dp" />
+    <TextView android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/tv_app_name" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:singleLine="true" />
+</LinearLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/all_layout_bg" android:focusable="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_divider" android:layout_width="@dimen/home_divider_width" android:layout_height="match_parent" android:layout_marginLeft="@dimen/home_divider_left_margin" android:src="@drawable/home_divide" />
+    <RelativeLayout android:id="@id/rl_top_status" android:layout_width="match_parent" android:layout_height="@dimen/home_top_status_height" android:layout_marginTop="@dimen/home_top_status_top_margin" android:layout_marginBottom="@dimen/home_top_status_bottom_margin_land">
+        <RelativeLayout android:id="@id/rl_user" android:background="@drawable/home_user_bg" android:focusable="false" android:layout_width="@dimen/home_user_icon_parent_size" android:layout_height="@dimen/home_user_icon_parent_size" android:layout_marginLeft="@dimen/land_home_user_icon_left_margin">
+            <ImageView android:id="@id/iv_user_icon" android:layout_width="@dimen/home_user_icon_size" android:layout_height="@dimen/home_user_icon_size" android:scaleType="fitXY" android:layout_centerInParent="true" />
+            <ImageView android:id="@id/iv_red_point" android:visibility="visible" android:layout_width="@dimen/x24" android:layout_height="@dimen/x24" android:src="@drawable/red_point" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_content" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/rl_top_status">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_indicator" android:layout_width="match_parent" android:layout_height="@dimen/land_home_indicator_height" android:layout_marginLeft="@dimen/land_home_card_container_left_margin_land" android:layout_marginRight="@dimen/home_card_container_right_margin_land" android:layout_alignParentBottom="true" />
+        <net.easyconn.carman.view.home.MainViewPager android:id="@id/dgvp_home" android:paddingLeft="@dimen/x30" android:paddingRight="@dimen/x30" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/land_home_card_pager_left_margin_land" android:layout_marginRight="@dimen/land_home_card_pager_right_margin_land" android:layout_above="@id/ll_indicator" />
+        <View android:id="@id/view_scroll_shadow" android:background="@drawable/bg_home_pager_scroll_shadow" android:visibility="gone" android:layout_width="match_parent" android:layout_height="6.0dp" android:layout_marginLeft="@dimen/land_home_card_container_left_margin_land" android:layout_marginRight="@dimen/home_card_container_right_margin_land" />
+    </RelativeLayout>
+    <ImageView android:id="@id/iv_voice_new" android:layout_width="@dimen/land_home_voice_icon_size" android:layout_height="@dimen/land_home_voice_icon_size" android:layout_marginLeft="@dimen/land_home_voice_icon_left_margin" android:layout_marginBottom="@dimen/home_voice_icon_bottom_margin" android:src="@drawable/home_view_speech_neutral" android:layout_alignParentBottom="true" />
+    <net.easyconn.carman.view.TimeView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="center" android:layout_width="@dimen/home_divider_left_margin" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_centerVertical="true" />
+    <RelativeLayout android:id="@id/rl_conn_help" android:background="@color/black_0_8" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/iv_conn_help" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x118" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:gravity="center" android:background="@drawable/conn_help_bg" android:layout_width="@dimen/x600" android:layout_height="@dimen/x120" android:layout_marginTop="@dimen/x44" android:text="@string/person_connect_help" android:layout_below="@id/iv_conn_help" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</RelativeLayout>

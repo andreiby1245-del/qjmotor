@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/C_Main_BG" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_psc_top" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height">
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_psc_back" android:paddingLeft="@dimen/y30" android:layout_width="@dimen/y200" android:layout_height="match_parent" android:layout_alignParentLeft="true">
+            <ImageView android:id="@id/img_back" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:src="@drawable/common_back_selector" android:layout_centerVertical="true" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_centerInParent="true">
+            <TextView android:textSize="@dimen/text_size_middle54" android:textColor="@color/white" android:id="@id/tv_psc_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:shadowColor="@color/dark" android:shadowDx="0.0" android:shadowDy="2.0" android:shadowRadius="1.0" />
+            <TextView android:textSize="@dimen/text_size_small" android:textColor="#9b9b9b" android:layout_gravity="center_horizontal" android:id="@id/tv_psc_size" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/x52" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_psc_save" android:background="@color/phone_blue" android:visibility="gone" android:layout_width="@dimen/y250" android:layout_height="@dimen/x110" android:layout_marginRight="@dimen/y10" android:text="保存" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_search" android:background="@drawable/search_header_bg" android:focusable="false" android:layout_width="match_parent" android:layout_height="@dimen/x120" android:layout_marginLeft="@dimen/card_left_right_margin_54" android:layout_marginTop="@dimen/x12" android:layout_marginRight="@dimen/card_left_right_margin_54" android:layout_marginBottom="@dimen/x24" android:layout_below="@id/rl_psc_top">
+        <EditText android:textSize="@dimen/text_size_middle54" android:textColor="@color/white" android:textColorHint="@color/white_0_6" android:id="@id/et_search_contacts" android:background="@color/transparent" android:paddingLeft="@dimen/card_left_right_margin_54" android:longClickable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:hint="@string/search_hint" android:maxLines="1" android:layout_weight="1.0" android:imeOptions="flagNoExtractUi" />
+        <View android:background="#55ffffff" android:visibility="gone" android:layout_width="@dimen/x1" android:layout_height="match_parent" android:layout_marginTop="@dimen/x20" android:layout_marginBottom="@dimen/x20" />
+        <Button android:textSize="@dimen/text_size_middle54" android:textColor="@color/white" android:id="@id/btn_search_contacts" android:background="@null" android:visibility="gone" android:layout_width="@dimen/x210" android:layout_height="match_parent" android:text="@string/search" android:layout_weight="0.0" />
+    </LinearLayout>
+    <ListView android:id="@id/lv_psc_contact" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/card_left_right_margin_54" android:layout_marginRight="@dimen/x100" android:divider="@color/transparent" android:layout_below="@id/ll_search" />
+    <net.easyconn.carman.phone.view.VerPhoneContactSideView android:id="@id/view_slide" android:clickable="true" android:layout_width="@dimen/x100" android:layout_height="match_parent" android:layout_below="@id/ll_search" android:layout_alignParentRight="true" />
+    <TextView android:id="@id/tv_phone_slide_show" style="@style/phone_slide_show" />
+    <TextView android:id="@id/tv_no_contact" android:visibility="gone" android:text="@string/phone_no_contact" style="@style/phone_textview_notice" />
+    <net.easyconn.carman.phone.PhonePermissionView android:id="@id/ppv_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/rl_psc_top" />
+</RelativeLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/dialog_ble_base_bg" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/text_size_middle54" android:textColor="#303030" android:gravity="center" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="@dimen/prompt_dialog_title_height" />
+    <View android:background="@color/one_pixel_divider" android:layout_width="match_parent" android:layout_height="1.0px" />
+    <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/tv_first" android:paddingLeft="@dimen/x48" android:layout_width="match_parent" android:layout_height="@dimen/x210" />
+    <View android:background="@color/one_pixel_divider" android:layout_width="match_parent" android:layout_height="1.0px" />
+    <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/tv_second" android:paddingLeft="@dimen/x48" android:layout_width="match_parent" android:layout_height="@dimen/x210" />
+    <View android:background="@color/one_pixel_divider" android:layout_width="match_parent" android:layout_height="1.0px" />
+    <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/tv_third" android:paddingLeft="@dimen/x48" android:layout_width="match_parent" android:layout_height="@dimen/x210" />
+</LinearLayout>

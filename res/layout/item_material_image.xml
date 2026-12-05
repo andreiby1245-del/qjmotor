@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/item_material_image_time" android:layout_margin="@dimen/common_marginHorizontal" style="@style/font_color_bold_small" />
+    <RelativeLayout android:orientation="vertical" android:background="@drawable/shape_bg_ffffff_radius_4" android:paddingBottom="@dimen/common_marginVertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <TextView android:textStyle="bold" android:id="@id/item_material_image_title" android:layout_marginTop="@dimen/common_marginHorizontal" android:layout_marginBottom="@dimen/common_marginHorizontal" android:layout_marginStart="@dimen/common_marginHorizontal" android:layout_marginEnd="@dimen/common_marginHorizontal" style="@style/font_color_bold_big" />
+        <TextView android:textSize="@dimen/font_small" android:textColor="#00af98" android:id="@id/item_material_image_down" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginHorizontal" android:layout_marginBottom="@dimen/common_marginHorizontal" android:text="一键下载" android:layout_alignParentRight="true" android:layout_marginStart="@dimen/common_marginHorizontal" android:layout_marginEnd="@dimen/common_marginHorizontal" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/item_material_image_recycle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/item_material_image_title" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+    </RelativeLayout>
+</LinearLayout>

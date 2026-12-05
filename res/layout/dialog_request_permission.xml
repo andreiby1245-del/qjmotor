@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/v_root" android:background="@drawable/theme_phone_dialog_base_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <TextView android:textSize="@dimen/text_size_normal" android:textColor="#4f4f4f" android:gravity="left" android:layout_gravity="center" android:id="@id/tv_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x88" android:layout_marginRight="@dimen/x88" />
+    </ScrollView>
+    <View android:id="@id/v_line_content" android:background="@color/one_pixel_divider" android:layout_width="match_parent" android:layout_height="1.0px" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="@dimen/prompt_dialog_title_height">
+        <TextView android:id="@id/tv_center_enter" android:background="@drawable/theme_phone_dialog_base_center_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/dialog_enter" style="@style/dialog_ble_base_action" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_two_button_layout" android:layout_width="match_parent" android:layout_height="@dimen/prompt_dialog_title_height">
+            <TextView android:id="@id/tv_cancel" android:background="@drawable/theme_phone_dialog_base_cancel_bg" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/easy_conn_dialog_cancel" android:layout_weight="1.0" style="@style/dialog_ble_base_cancel_action" />
+            <View android:id="@id/v_line_button" android:background="@color/one_pixel_divider" android:layout_width="1.0px" android:layout_height="match_parent" />
+            <TextView android:id="@id/tv_enter" android:background="@drawable/theme_phone_dialog_base_ensure_bg" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/to_setting" android:layout_weight="1.0" style="@style/dialog_ble_base_action" />
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:layout_marginHorizontal="12.0dp" app:bgColor="@color/dialog_bg_white" app:cornerRadius="24.0dp" app:cornerType="rounderAll">
+        <com.qianjiang.baselib.customview.CustomTextView android:textColor="@color/font_bold" android:gravity="center" android:id="@id/text_motor" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" android:text="添加摩托车" app:bgColor="@color/dialog_bg_white" app:cornerRadius="24.0dp" app:cornerType="rounderTopAll" />
+        <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="0.8000001dp" />
+        <TextView android:textColor="@color/font_bold" android:gravity="center" android:id="@id/text_bicycle" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" android:text="添加电动自行车" />
+        <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="@dimen/dp_8" />
+        <com.qianjiang.baselib.customview.CustomTextView android:textColor="@color/font_bold" android:gravity="center" android:id="@id/text_cancel" android:layout_width="match_parent" android:layout_height="@dimen/dp_48" android:text="@string/upload_cancel" app:bgColor="@color/dialog_bg_white" app:cornerRadius="24.0dp" app:cornerType="rounderBottomAll" />
+    </com.qianjiang.baselib.customview.CustomLinearLayout>
+</LinearLayout>

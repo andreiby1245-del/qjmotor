@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/amap_navi_search_input_hint_text_size" android:textColor="?amap_navi_color_text_route_header_input" android:textColorHint="?amap_navi_color_hint_route_header_input" android:id="@id/navi_sdk_type_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:text="起" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/navi_sdk_delete_iv" android:paddingLeft="6.0dp" android:paddingRight="6.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/amap_navi_search_input_widget_height" android:src="?amap_navi_img_delete_route_header_input" android:scaleType="centerInside" android:layout_centerVertical="true" />
+    <TextView android:textSize="@dimen/amap_navi_search_input_text_size" android:textColor="?amap_navi_color_text_route_header_input" android:textColorHint="?amap_navi_color_hint_route_header_input" android:id="@id/navi_sdk_poi_name_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="26.0dp" android:text="" android:singleLine="true" android:layout_centerVertical="true" />
+</merge>

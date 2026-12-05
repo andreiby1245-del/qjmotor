@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.baselib.customview.CustomRelativeLayout android:layout_width="match_parent" android:layout_height="90.0dp" app:bgColor="@color/com_white" app:cornerRadius="15.0dp" app:cornerType="rounderTopAll">
+        <TextView android:textStyle="bold" android:layout_marginBottom="@dimen/common_marginHorizontal_new" android:text="分享到" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:layout_marginStart="@dimen/common_marginHorizontal" style="@style/font_color_bold_big" />
+        <ImageView android:id="@id/dialog_material_share_close" android:layout_width="22.0dp" android:layout_height="22.0dp" android:layout_marginTop="@dimen/common_marginHorizontal_new" android:src="@drawable/ic_gray_circle_close" android:scaleType="centerInside" android:layout_marginEnd="@dimen/common_marginHorizontal_new" android:layout_alignParentEnd="true" />
+    </com.qianjiang.baselib.customview.CustomRelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:background="@color/page_bg_white" android:paddingBottom="@dimen/common_marginVertical" android:layout_width="match_parent" android:layout_height="112.0dp" android:paddingHorizontal="30.0dp">
+        <LinearLayout android:orientation="vertical" android:id="@id/dialog_material_share_friend" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_share_friend" />
+            <TextView android:layout_gravity="center_horizontal" android:layout_marginTop="@dimen/dp_10" android:text="微信好友" style="@style/font_color_bold_small" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/dialog_material_share_moments" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_share_moments" />
+            <TextView android:layout_gravity="center_horizontal" android:layout_marginTop="@dimen/dp_10" android:text="朋友圈" style="@style/font_color_bold_small" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/dialog_material_share_down" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_share_down" />
+            <TextView android:layout_gravity="center_horizontal" android:layout_marginTop="@dimen/dp_10" android:text="下载" style="@style/font_color_bold_small" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

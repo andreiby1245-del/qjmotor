@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dp">
+        <ImageView android:id="@id/item_invite_friend_head" android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/icon_head_default" android:layout_marginStart="@dimen/common_marginHorizontal" />
+        <TextView android:id="@id/item_invite_friend_name" android:layout_marginStart="@dimen/common_marginHorizontal" style="@style/font_color_bold" />
+    </LinearLayout>
+    <com.qianjiang.ranyoumotorcycle.widget.PointProcessBar android:id="@id/item_invite_friend_process" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginTop="@dimen/common_marginVertical" android:layout_marginBottom="32.0dp" android:layout_marginHorizontal="32.0dp" app:line_height="2.0dp" app:line_unChoose_color="@color/_d9d9d9" app:process_title="@array/invite_friend" app:title_choose_color="@color/font_bold" app:title_size="@dimen/font_small" app:title_unChoose_color="@color/font_medium" />
+    <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_regular" android:gravity="center" android:id="@id/item_invite_friend_reason" android:background="@drawable/shape_bg_f7f7f7_radius" android:visibility="gone" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginTop="@dimen/common_marginVertical" android:layout_marginBottom="32.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:layout_gravity="center_vertical" android:id="@id/btClickFloat" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="打开识别" android:layout_weight="1.0" android:textAllCaps="false" />
+        <Button android:layout_gravity="center_vertical" android:id="@id/btCloseDialog" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="结束识别" android:layout_weight="1.0" android:textAllCaps="false" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:layout_gravity="center_vertical" android:id="@id/txtStatus" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="识别状态" android:layout_weight="1.0" android:textAllCaps="false" />
+        <TextView android:layout_gravity="center_vertical" android:id="@id/txtWord" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="识别内容" android:layout_weight="1.0" android:textAllCaps="false" />
+    </LinearLayout>
+</LinearLayout>

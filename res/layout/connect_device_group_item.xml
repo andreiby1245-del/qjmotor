@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/expandable_parent_item_bg" android:paddingLeft="@dimen/card_left_right_margin_54" android:paddingRight="@dimen/card_left_right_margin_54" android:layout_width="match_parent" android:layout_height="@dimen/x190"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0dp" android:textColor="@color/white" android:id="@id/tv_connect_device_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <ProgressBar android:id="@id/pb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x20" android:layout_toRightOf="@id/tv_connect_device_status" android:layout_centerVertical="true" style="@android:style/Widget.ProgressBar.Small" />
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+        <TextView android:textSize="@dimen/text_size_small" android:textColor="@color/white" android:id="@id/tv_connect_device_action" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</RelativeLayout>

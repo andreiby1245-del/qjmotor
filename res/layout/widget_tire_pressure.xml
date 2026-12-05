@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:background="@drawable/theme_bg_split_screen_block" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/tire_pressure_image" android:layout_width="128.0dp" android:layout_height="64.0dp" android:src="@drawable/theme_ivi_pressure_components_img_carmodel" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <net.easyconn.carman.view.TirePressureTextView android:id="@id/top_left_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="8.0dp" app:layout_constraintEnd_toStartOf="@id/tire_pressure_image" app:layout_constraintTop_toTopOf="@id/tire_pressure_image" />
+    <net.easyconn.carman.view.TirePressureTextView android:id="@id/bottom_left_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="8.0dp" app:layout_constraintBottom_toBottomOf="@id/tire_pressure_image" app:layout_constraintEnd_toStartOf="@id/tire_pressure_image" />
+    <net.easyconn.carman.view.TirePressureTextView android:id="@id/top_right_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8.0dp" app:layout_constraintStart_toEndOf="@id/tire_pressure_image" app:layout_constraintTop_toTopOf="@id/tire_pressure_image" />
+    <net.easyconn.carman.view.TirePressureTextView android:id="@id/bottom_right_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8.0dp" app:layout_constraintBottom_toBottomOf="@id/tire_pressure_image" app:layout_constraintStart_toEndOf="@id/tire_pressure_image" />
+</merge>

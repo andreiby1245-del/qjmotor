@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x150"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/face" />
+    <TextView android:textSize="@dimen/text_size_normal" android:textColor="#ffe6e6e6" android:layout_gravity="center" android:id="@id/check_net_work_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x20" android:layout_marginBottom="@dimen/x30" android:text="@string/stander_network_avoid" />
+    <ImageView android:layout_gravity="center" android:id="@id/refresh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/network_not_open_refresh_selector" />
+</LinearLayout>

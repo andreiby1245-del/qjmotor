@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_root" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.common.base.mirror.LayerWebViewTitleView android:id="@id/title_view" android:layout_width="match_parent" android:layout_height="wrap_content" app:titleName="@string/statement_title" />
+    <ScrollView android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" android:paddingStart="16.0dp" android:paddingEnd="16.0dp">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/t_3" android:id="@id/statement_tip" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/statement_tip" android:lineSpacingMultiplier="1.5" />
+            <TextView android:textSize="@dimen/t_3" android:textColor="@color/statement_center_font_color" android:id="@id/statement_element" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/statement_element" android:lineSpacingMultiplier="1.5" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/im_popup_bottom_style_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/font_size_48" android:textColor="@color/white_0_5" android:gravity="center" android:id="@id/tv_content" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/im_talking_anywhere_stop" android:layout_centerInParent="true" />
+    <TextView android:textSize="@dimen/font_size_48" android:textColor="@color/color_1EA0FF" android:gravity="center" android:id="@id/tv_time" android:paddingLeft="@dimen/x24" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_toRightOf="@id/tv_content" />
+</RelativeLayout>

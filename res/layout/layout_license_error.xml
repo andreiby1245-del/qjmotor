@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.easyconn.carman.view.SafeAreaView android:id="@id/cl_license_root" android:background="@color/c_bg3" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp">
+        <TextView android:textSize="@dimen/t_1" android:textColor="@color/c_t14" android:id="@id/tv_license_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/text_license_error" />
+        <TextView android:textSize="@dimen/t_1" android:textColor="@color/c_t14" android:gravity="center" android:id="@id/tv_license_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" />
+    </LinearLayout>
+</net.easyconn.carman.view.SafeAreaView>

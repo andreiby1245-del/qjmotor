@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" app:bgColor="@color/dialog_bg_white" app:cornerRadius="24.0dp" app:cornerType="rounderTopAll"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <ImageView android:id="@id/close" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_dialog_close" android:scaleType="centerInside" android:layout_alignParentEnd="true" />
+        <TextView android:layout_gravity="center_horizontal" android:id="@id/title" android:text="请选择开始时间" android:layout_centerInParent="true" style="@style/font_color_bold_big" />
+    </RelativeLayout>
+    <TextView android:textSize="@dimen/font_pro" android:textStyle="bold" android:textColor="@color/font_bold" android:gravity="center_vertical" android:id="@id/text_year" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginTop="@dimen/activity_vertical_margin" android:paddingHorizontal="30.0dp" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="300.0dp" android:layout_marginTop="@dimen/common_marginVertical" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <com.weigan.loopview.LoopView android:id="@id/loop_month" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" app:awv_centerTextColor="0xff262626" app:awv_isLoop="false" app:awv_itemsVisibleCount="7" app:awv_outerTextColor="0xff8c8c8c" app:awv_textsize="18" />
+        <com.weigan.loopview.LoopView android:id="@id/loop_day" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" app:awv_centerTextColor="0xff262626" app:awv_isLoop="true" app:awv_itemsVisibleCount="7" app:awv_outerTextColor="0xff8c8c8c" app:awv_textsize="18" />
+        <com.weigan.loopview.LoopView android:id="@id/loop_hour" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" app:awv_centerTextColor="0xff262626" app:awv_isLoop="true" app:awv_itemsVisibleCount="7" app:awv_outerTextColor="0xff8c8c8c" app:awv_textsize="18" />
+        <com.weigan.loopview.LoopView android:id="@id/loop_minute" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" app:awv_centerTextColor="0xff262626" app:awv_isLoop="true" app:awv_itemsVisibleCount="7" app:awv_outerTextColor="0xff8c8c8c" app:awv_textsize="18" />
+    </LinearLayout>
+    <Button android:id="@id/sure" android:text="确定" android:layout_marginHorizontal="@dimen/common_marginHorizontal" android:layout_marginVertical="@dimen/common_marginVertical" style="@style/form_btn" />
+</com.qianjiang.baselib.customview.CustomLinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="54.0dp" android:layout_height="90.0dp" android:src="@drawable/im_speaking_failure" />
+    <TextView android:textSize="@dimen/t_3" android:textColor="@color/C_Text_Focus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/im_request_talking_failure" />
+</LinearLayout>

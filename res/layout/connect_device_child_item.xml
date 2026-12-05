@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/all_card_bg" android:paddingLeft="@dimen/x100" android:layout_width="match_parent" android:layout_height="@dimen/x190"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="#30ffffff" android:layout_width="match_parent" android:layout_height="@dimen/x1" android:layout_marginRight="@dimen/card_left_right_margin_54" android:layout_alignParentTop="true" />
+    <TextView android:textSize="14.0dp" android:textColor="@color/connect_device_item_enable_true" android:id="@id/tv_device_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <ProgressBar android:id="@id/pb_connect" android:paddingRight="@dimen/y40" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@android:style/Widget.ProgressBar.Small" />
+</RelativeLayout>

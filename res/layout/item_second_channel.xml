@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:id="@id/item_financing_brand_ll" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/font_big" android:textStyle="bold" android:id="@id/item_second_channel_name" android:layout_marginTop="12.0dp" android:layout_marginBottom="@dimen/activity_vertical_margin" android:drawablePadding="4.0dp" android:layout_marginStart="@dimen/common_marginHorizontal" app:drawableStartCompat="@drawable/ic_good_name" style="@style/font_color_bold_big" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/item_second_channel_recycler" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</androidx.appcompat.widget.LinearLayoutCompat>

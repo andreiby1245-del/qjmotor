@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/black_0_8" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/btn_close" android:layout_width="@dimen/x240" android:layout_height="@dimen/x240">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/shade_close" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <TextView android:textSize="@dimen/font_size_60" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/use_keyboard_on_phone" android:layout_centerInParent="true" />
+</RelativeLayout>

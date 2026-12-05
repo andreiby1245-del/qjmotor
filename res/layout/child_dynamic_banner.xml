@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.youth.banner.Banner android:id="@id/child_dynamic_detail_banner" android:layout_width="match_parent" android:layout_height="282.0dp" app:banner_auto_loop="true" app:banner_indicator_normal_color="@color/font_light" app:banner_indicator_selected_color="@color/font_bold" app:banner_infinite_loop="true" app:banner_orientation="horizontal" />
+    <com.youth.banner.indicator.CircleIndicator android:layout_gravity="center_horizontal" android:id="@id/child_dynamic_detail_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" />
+</LinearLayout>

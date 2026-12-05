@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/common_marginHorizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp" app:cardCornerRadius="8.0dp" app:cardElevation="0.0dp">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.amap.api.maps.MapView android:id="@id/child_dynamic_trance_map" android:layout_width="match_parent" android:layout_height="@dimen/dp_124" />
+            <LinearLayout android:orientation="horizontal" android:background="@color/_2b2c33" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="@dimen/dp_8">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_18" android:textColor="@color/map_text" android:id="@id/child_dynamic_trance_distance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/harmony_sans_medium" />
+                    <TextView android:textSize="@dimen/font_small" android:textColor="@color/_80ffffff" android:layout_width="wrap_content" android:layout_height="0.0dp" android:text="总里程(km)" android:layout_weight="1.0" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_18" android:textColor="@color/map_text" android:id="@id/child_dynamic_trance_speed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/harmony_sans_medium" />
+                    <TextView android:textSize="@dimen/font_small" android:textColor="@color/_80ffffff" android:layout_width="wrap_content" android:layout_height="0.0dp" android:text="均速(km/h)" android:layout_weight="1.0" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_18" android:textColor="@color/map_text" android:id="@id/child_dynamic_trance_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/harmony_sans_medium" />
+                    <TextView android:textSize="@dimen/font_small" android:textColor="@color/_80ffffff" android:layout_width="wrap_content" android:layout_height="0.0dp" android:text="骑行时长" android:layout_weight="1.0" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_18" android:textColor="@color/map_text" android:id="@id/child_dynamic_trance_max_speed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:fontFamily="@font/harmony_sans_medium" />
+                    <TextView android:textSize="@dimen/font_small" android:textColor="@color/_80ffffff" android:layout_width="wrap_content" android:layout_height="0.0dp" android:text="最高(km/h)" android:layout_weight="1.0" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+    <TextView android:id="@id/child_dynamic_trance_start_address" android:layout_marginTop="@dimen/common_marginVertical" android:drawablePadding="@dimen/dp_10" android:drawableStart="@drawable/shape_location_start" style="@style/font_color_medium_small" />
+    <com.qianjiang.baselib.customview.DividerView android:layout_width="1.0dp" android:layout_height="10.0dp" android:layout_marginStart="1.0dp" app:dashGap="1.0dp" app:dashLength="1.0dp" app:dashThickness="1.0dp" app:divider_line_color="@color/font_light" app:divider_orientation="vertical" />
+    <TextView android:id="@id/child_dynamic_trance_end_address" android:drawablePadding="@dimen/dp_10" android:drawableStart="@drawable/shape_location_end" style="@style/font_color_medium_small" />
+</LinearLayout>

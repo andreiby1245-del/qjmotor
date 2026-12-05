@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.common.base.mirror.LayerStandardTitleView android:id="@id/title_view" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:titleName="@string/common_settings" />
+    <ScrollView android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/title_view">
+        <LinearLayout android:orientation="vertical" android:id="@id/settings_view" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item_display_mode" android:background="@drawable/theme_selector_mirror_music_item" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+                <TextView android:textSize="@dimen/t_2" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/display_mode" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/setting_theme_mode" android:layout_weight="1.0" />
+                <ImageView android:layout_width="12.0dp" android:layout_height="20.0dp" android:src="@drawable/theme_ivi_common_list_ic_enter" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item_poly" android:background="@drawable/theme_selector_mirror_music_item" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+                <TextView android:textSize="@dimen/t_2" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/poly" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/setting_poly" android:layout_weight="1.0" />
+                <ImageView android:layout_width="12.0dp" android:layout_height="20.0dp" android:src="@drawable/theme_ivi_common_list_ic_enter" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item_wallpaper" android:background="@drawable/theme_selector_mirror_music_item" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+                <TextView android:textSize="@dimen/t_2" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/wallpaper" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/setting_wallpaper" android:layout_weight="1.0" />
+                <ImageView android:layout_width="12.0dp" android:layout_height="20.0dp" android:src="@drawable/theme_ivi_common_list_ic_enter" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item_common_info" android:background="@drawable/theme_selector_mirror_music_item" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+                <TextView android:textSize="@dimen/t_2" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/common_info" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/in_common_use" android:layout_weight="1.0" />
+                <ImageView android:layout_width="12.0dp" android:layout_height="20.0dp" android:src="@drawable/theme_ivi_common_list_ic_enter" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item_voice_assistant" android:background="@drawable/theme_selector_mirror_music_item" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+                <TextView android:textSize="@dimen/t_2" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/voice_assistant" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/voice_assistant" android:layout_weight="1.0" />
+                <ImageView android:layout_width="12.0dp" android:layout_height="20.0dp" android:src="@drawable/theme_ivi_common_list_ic_enter" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item_voice_package" android:background="@drawable/theme_selector_mirror_music_item" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+                <TextView android:textSize="@dimen/t_2" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/voice_package" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/voice_package" android:layout_weight="1.0" />
+                <ImageView android:layout_width="12.0dp" android:layout_height="20.0dp" android:src="@drawable/theme_ivi_common_list_ic_enter" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item_app_card_rank" android:background="@drawable/theme_selector_mirror_music_item" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+                <TextView android:textSize="@dimen/t_2" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/app_card_rank" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/setting_fix_card" android:layout_weight="1.0" />
+                <ImageView android:layout_width="12.0dp" android:layout_height="20.0dp" android:src="@drawable/theme_ivi_common_list_ic_enter" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item_check_update" android:background="@drawable/theme_selector_mirror_music_item" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+                <TextView android:textSize="@dimen/t_2" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/check_update" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/setting_check_version" android:layout_weight="1.0" />
+                <ImageView android:layout_width="12.0dp" android:layout_height="20.0dp" android:src="@drawable/theme_ivi_common_list_ic_enter" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

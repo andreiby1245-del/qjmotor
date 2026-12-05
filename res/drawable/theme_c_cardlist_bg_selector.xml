@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="false">
+        <layer-list>
+            <item android:top="@dimen/x12" android:bottom="@dimen/x12">
+                <shape android:shape="rectangle">
+                    <corners android:radius="4.0dp" />
+                    <solid android:color="@color/C_CardList_BG" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item android:state_pressed="true">
+        <layer-list>
+            <item android:top="@dimen/x12" android:bottom="@dimen/x12">
+                <shape android:shape="rectangle">
+                    <corners android:radius="4.0dp" />
+                    <solid android:color="@color/C_CardList_Down" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

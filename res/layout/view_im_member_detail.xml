@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#1a1b25" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_top" android:layout_width="@dimen/x1080" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x102" android:layout_marginRight="@dimen/x54">
+        <net.easyconn.carman.common.view.LevelIconImageView android:id="@id/iv_icon" android:layout_width="@dimen/x210" android:layout_height="@dimen/x210" android:scaleType="fitXY" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x48" android:layout_toRightOf="@id/iv_icon" android:layout_centerVertical="true">
+            <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="卡特琳啦" />
+                <TextView android:textSize="@dimen/x42" android:textColor="@color/white_0_6" android:id="@id/tv_id" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x30" android:text="(123456789)" android:layout_toRightOf="@id/tv_name" />
+                <TextView android:textSize="@dimen/x30" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_attention" android:background="@drawable/selector_member_detail_attention" android:layout_width="@dimen/x150" android:layout_height="@dimen/x60" android:text="关注" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x20">
+                <TextView android:textSize="@dimen/x42" android:textColor="@color/white_0_6" android:id="@id/tv_gender" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="(女)" />
+                <TextView android:textSize="@dimen/x42" android:textColor="@color/white_0_6" android:id="@id/tv_age" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x30" android:text="(25岁)" />
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="@dimen/x180" android:layout_marginTop="@dimen/x60" android:layout_below="@id/rl_top" android:layout_alignLeft="@id/rl_top" android:layout_alignRight="@id/rl_top">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textColor="@color/white" android:id="@id/tv_city" android:text="武汉" style="@style/dialog_im_user_tv_item_content" />
+                <TextView android:textColor="@color/white_0_6" android:text="城市" style="@style/dialog_im_user_tv_item_title" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textColor="@color/white" android:id="@id/tv_car" android:text="奥迪A6" style="@style/dialog_im_user_tv_item_content" />
+                <TextView android:textColor="@color/white_0_6" android:text="车型" style="@style/dialog_im_user_tv_item_title" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textColor="@color/white" android:id="@id/tv_distance" android:text="855.km" style="@style/dialog_im_user_tv_item_content" />
+                <TextView android:textColor="@color/white_0_6" android:text="距离" style="@style/dialog_im_user_tv_item_title" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <TextView android:textColor="@color/white" android:id="@id/tv_speed" android:text="85km/h" style="@style/dialog_im_user_tv_item_content" />
+                <TextView android:textColor="@color/white_0_6" android:text="车速" style="@style/dialog_im_user_tv_item_title" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

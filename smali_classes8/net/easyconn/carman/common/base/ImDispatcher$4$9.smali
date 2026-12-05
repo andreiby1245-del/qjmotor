@@ -1,0 +1,48 @@
+.class Lnet/easyconn/carman/common/base/ImDispatcher$4$9;
+.super Lnet/easyconn/carman/common/base/ImDispatcher$Dispatcher;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lnet/easyconn/carman/common/base/ImDispatcher$4;->onNetworkState(I)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:I
+
+
+# direct methods
+.method constructor <init>(Lnet/easyconn/carman/common/base/ImDispatcher$4;I)V
+    .locals 0
+
+    iput p2, p0, Lnet/easyconn/carman/common/base/ImDispatcher$4$9;->a:I
+
+    iget-object p1, p1, Lnet/easyconn/carman/common/base/ImDispatcher$4;->a:Lnet/easyconn/carman/common/base/ImDispatcher;
+
+    const/4 p2, 0x0
+
+    invoke-direct {p0, p1, p2}, Lnet/easyconn/carman/common/base/ImDispatcher$Dispatcher;-><init>(Lnet/easyconn/carman/common/base/ImDispatcher;Lnet/easyconn/carman/common/base/ImDispatcher$1;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method a(Lnet/easyconn/carman/im/SafeImCallback;)Z
+    .locals 1
+
+    iget v0, p0, Lnet/easyconn/carman/common/base/ImDispatcher$4$9;->a:I
+
+    invoke-virtual {p1, v0}, Lnet/easyconn/carman/im/SafeImCallback;->onNetworkState(I)V
+
+    const/4 p1, 0x0
+
+    return p1
+.end method

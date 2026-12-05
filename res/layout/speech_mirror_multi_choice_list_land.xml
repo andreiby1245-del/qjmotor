@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_root" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_page" android:layout_width="match_parent" android:layout_height="22.0dp">
+        <TextView android:textSize="@dimen/t_3" android:textColor="@color/color_999999" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/tv_search_result" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:text="搜索结果" />
+        <TextView android:textSize="@dimen/t_3" android:textColor="@color/color_999999" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_page_now" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:text="1/3页" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/rll_parent" android:layout_width="match_parent" android:layout_height="match_parent">
+        <net.easyconn.carman.speech.view.RoundLinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" app:roundCorner="12.0dp">
+            <net.easyconn.carman.speech.view.MoveRecycleView android:layout_gravity="center_vertical" android:id="@id/speech_multi_choice_listview" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </net.easyconn.carman.speech.view.RoundLinearLayout>
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="39.0dp">
+        <RelativeLayout android:id="@id/rl_delete" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <ImageView android:background="@mipmap/icon_delete_point" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="16.0dp" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <EditText android:textSize="@dimen/middle_size_16" android:textColor="@color/black_text" android:id="@id/edit_addway1" android:background="@null" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:hint="输入途径点" android:singleLine="true" android:textCursorDrawable="@drawable/edittext_cursorcolor" />
+    </LinearLayout>
+</LinearLayout>

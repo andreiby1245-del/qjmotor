@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/all_layout_bg" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/top" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height" layout="@layout/layout_system_common_title" />
+    <GridView android:id="@id/gv" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="@dimen/x50" android:listSelector="@color/transparent" android:cacheColorHint="@color/gray_pressed" android:horizontalSpacing="@dimen/y10" android:verticalSpacing="@dimen/x10" android:numColumns="4" android:layout_below="@id/top" />
+</RelativeLayout>

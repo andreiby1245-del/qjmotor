@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <net.easyconn.carman.speech.view.VoiceView android:id="@id/speech_voice" android:layout_width="@dimen/y380" android:layout_height="@dimen/x120" />
+</RelativeLayout>

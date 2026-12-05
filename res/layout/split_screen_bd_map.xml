@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:carbit="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.baidumap.view.BaiduMapView android:id="@id/fl_baidu_container" android:layout_width="match_parent" android:layout_height="match_parent" carbit:bmapType="split" carbit:layout_constraintBottom_toBottomOf="parent" carbit:layout_constraintLeft_toLeftOf="parent" carbit:layout_constraintRight_toLeftOf="parent" carbit:layout_constraintTop_toTopOf="parent" />
+    <View android:id="@id/map_click" android:layout_width="match_parent" android:layout_height="match_parent" carbit:layout_constraintBottom_toBottomOf="@id/fl_baidu_container" carbit:layout_constraintLeft_toLeftOf="@id/fl_baidu_container" carbit:layout_constraintRight_toRightOf="@id/fl_baidu_container" carbit:layout_constraintTop_toTopOf="@id/fl_baidu_container" />
+</merge>

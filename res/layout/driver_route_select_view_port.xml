@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_title_parent" android:background="@color/C_Main_BG" style="@style/title_view_style">
+        <ImageView android:id="@id/iv_back" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:src="@drawable/common_back_selector" android:scaleType="centerInside" android:layout_centerVertical="true" />
+        <TextView android:id="@id/tv_title" style="@style/title_text_view_style" />
+        <TextView android:textSize="@dimen/font_size_48" android:textColor="@color/C_Text_Focus" android:id="@id/tv_setting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/card_left_right_margin_54" android:text="@string/setting" android:singleLine="true" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <net.easyconn.carman.speech.SpeechView android:id="@id/speechView" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_main_parent" android:layout_width="match_parent" android:layout_height="@dimen/driver_route_select_map_port_margin_bottom" android:layout_alignParentBottom="true">
+        <RelativeLayout android:id="@id/rl_route_select_parent" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+            <net.easyconn.carman.navi.driver.view.child.RouteSelectItemParentLayout android:orientation="horizontal" android:id="@id/ll_item_parent" android:layout_width="match_parent" android:layout_height="@dimen/x320" />
+            <RelativeLayout android:id="@id/rl_start_navigation_parent" android:layout_width="match_parent" android:layout_height="@dimen/x180" android:layout_alignParentBottom="true">
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_start_navigation" android:background="@drawable/amos_route_show_start_navi_selector" android:clickable="true" android:layout_width="@dimen/x980" android:layout_height="@dimen/x144" android:layout_centerInParent="true">
+                    <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:id="@id/tv_navigation" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/start_navigation" />
+                    <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:id="@id/tv_count_down" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x20" android:layout_toRightOf="@id/tv_navigation" />
+                </LinearLayout>
+            </RelativeLayout>
+            <View android:background="@color/C_Sysmode_Line" android:layout_above="@id/rl_start_navigation_parent" style="@style/general_land_line_2px" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/rl_plan_hint_parent" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_pre_plan" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <ProgressBar android:layout_gravity="center" android:id="@id/navigation_navi_wait_gps_style" android:layout_width="24.0dp" android:layout_height="24.0dp" android:indeterminateDrawable="@drawable/theme_ivi_common_loading_ic_cartoon" />
+                <TextView android:textSize="16.0dp" android:textColor="@color/C_Text_Main" android:gravity="center" android:id="@id/tv_progress_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x40" android:text="@string/multiple_route_plan_ing" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_plan_failure" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x40" android:layout_centerHorizontal="true">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/general_icon_data_null" />
+                <TextView android:textSize="@dimen/font_size_x48" android:textColor="@color/C_Text_Scend" android:gravity="center" android:id="@id/tv_failure_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x20" android:lineSpacingExtra="@dimen/x8" />
+            </LinearLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_map_action_parent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_view_min_margin" android:layout_marginRight="@dimen/common_view_min_margin" android:layout_below="@id/rl_title_parent" android:layout_alignParentRight="true">
+        <net.easyconn.carman.navi.driver.view.common.MapTrafficView android:id="@id/traffic_view" android:layout_width="@dimen/map_item_icon_width" android:layout_height="@dimen/map_item_icon_height" />
+        <net.easyconn.carman.navi.driver.view.common.MapZoomControllerView android:id="@id/zoom_controller_view" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <net.easyconn.carman.navi.driver.view.common.MapSingleLocationView android:id="@id/location_view" android:layout_width="@dimen/map_item_icon_width" android:layout_height="@dimen/map_item_icon_height" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/fl_way_point_guide_container" android:layout_width="@dimen/general_map_notice_guide_width" android:layout_height="@dimen/general_map_notice_guide_height" android:layout_marginLeft="@dimen/x40" android:layout_marginTop="@dimen/common_view_min_margin" android:layout_marginRight="@dimen/x40" android:layout_below="@id/rl_title_parent" />
+</RelativeLayout>

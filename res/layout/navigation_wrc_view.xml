@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <RelativeLayout android:id="@id/rl_left_up" style="@style/navigation_wrc_view_parent">
+            <ImageView android:src="@drawable/driver_navigation_icon_wrc_re_plan" style="@style/navigation_wrc_view_iv" />
+            <TextView android:text="@string/re_plan" style="@style/navigation_wrc_view_tv" />
+        </RelativeLayout>
+        <View android:layout_width="@dimen/x2" android:layout_height="match_parent" />
+        <RelativeLayout android:id="@id/rl_right_up" style="@style/navigation_wrc_view_parent">
+            <ImageView android:id="@id/iv_right_up" android:src="@drawable/driver_navigation_icon_wrc_preview_plan" style="@style/navigation_wrc_view_iv" />
+            <TextView android:id="@id/tv_right_up" android:text="@string/preview_plan" style="@style/navigation_wrc_view_tv" />
+        </RelativeLayout>
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="@dimen/x2" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <RelativeLayout android:id="@id/rl_left_down" style="@style/navigation_wrc_view_parent">
+            <ImageView android:id="@id/iv_left_down" android:src="@drawable/driver_navigation_icon_wrc_request_speak" style="@style/navigation_wrc_view_iv" />
+            <TextView android:text="@string/talk_back" style="@style/navigation_wrc_view_tv" />
+        </RelativeLayout>
+        <View android:layout_width="@dimen/x2" android:layout_height="match_parent" />
+        <RelativeLayout android:id="@id/rl_right_down" style="@style/navigation_wrc_view_parent">
+            <ImageView android:id="@id/iv_right_down" style="@style/navigation_wrc_view_iv" />
+            <TextView android:id="@id/tv_right_down" android:text="@string/navigation_broadcast" style="@style/navigation_wrc_view_tv" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

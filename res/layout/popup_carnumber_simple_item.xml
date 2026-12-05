@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="@dimen/x54" android:gravity="center" android:id="@id/tv_name" android:layout_width="@dimen/x84" android:layout_height="@dimen/x102"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

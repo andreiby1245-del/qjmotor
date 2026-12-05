@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/all_layout_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.system.view.custom.BleDeviceTitleView android:id="@id/title" android:layout_width="match_parent" android:layout_height="@dimen/x144" app:actionText="@string/help" app:titleText="@string/tpms_setting" />
+    <View style="@style/general_land_line_1px" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:background="@color/all_card_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/general_item_space_size" android:layout_marginBottom="@dimen/general_item_space_size">
+                <FrameLayout android:paddingLeft="@dimen/general_item_padding_size" android:paddingRight="@dimen/general_item_padding_size" android:layout_width="match_parent" android:layout_height="@dimen/general_item_height">
+                    <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="报警声音" />
+                    <CheckBox android:layout_gravity="right|center" android:id="@id/cb_alarm_sound" android:background="@drawable/system_checkbox_style_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@null" />
+                </FrameLayout>
+                <View android:layout_marginLeft="@dimen/general_item_margin_size" android:layout_marginRight="@dimen/general_item_margin_size" style="@style/general_land_line_1px" />
+                <FrameLayout android:paddingLeft="@dimen/general_item_padding_size" android:paddingRight="@dimen/general_item_padding_size" android:layout_width="match_parent" android:layout_height="@dimen/general_item_height">
+                    <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="报警震动" />
+                    <CheckBox android:layout_gravity="right|center" android:id="@id/cb_alarm_vibration" android:background="@drawable/system_checkbox_style_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@null" />
+                </FrameLayout>
+                <View android:visibility="gone" android:layout_marginLeft="@dimen/general_item_margin_size" android:layout_marginRight="@dimen/general_item_margin_size" style="@style/general_land_line_1px" />
+                <FrameLayout android:paddingLeft="@dimen/general_item_padding_size" android:paddingRight="@dimen/general_item_padding_size" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/general_item_height">
+                    <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="OBD报警声音" />
+                    <CheckBox android:layout_gravity="right|center" android:id="@id/cb_obd_alarm_sound" android:background="@drawable/system_checkbox_style_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@null" />
+                </FrameLayout>
+            </LinearLayout>
+            <FrameLayout android:background="@color/all_card_bg" android:paddingLeft="@dimen/general_item_padding_size" android:paddingRight="@dimen/general_item_padding_size" android:layout_width="match_parent" android:layout_height="@dimen/general_item_height">
+                <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="胎压单位" />
+                <RadioGroup android:layout_gravity="right|center" android:orientation="horizontal" android:id="@id/rg_unit" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <RadioButton android:textSize="@dimen/x40" android:textColor="@color/check_color_selector" android:gravity="center" android:id="@id/rb_bar" android:background="@drawable/setting_map_mode_button" android:layout_width="@dimen/x225" android:layout_height="@dimen/x96" android:button="@null" android:text="Bar" />
+                    <net.easyconn.carman.common.view.Space android:layout_width="@dimen/x24" android:layout_height="match_parent" />
+                    <RadioButton android:textSize="@dimen/x40" android:textColor="@color/check_color_selector" android:gravity="center" android:id="@id/rb_kpa" android:background="@drawable/setting_map_mode_button" android:layout_width="@dimen/x225" android:layout_height="@dimen/x96" android:button="@null" android:text="Kpa" />
+                </RadioGroup>
+            </FrameLayout>
+            <LinearLayout android:orientation="vertical" android:background="@color/all_card_bg" android:paddingLeft="@dimen/general_item_padding_size" android:paddingTop="@dimen/x48" android:paddingRight="@dimen/general_item_padding_size" android:paddingBottom="@dimen/x24" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/general_item_space_size" android:layout_marginBottom="@dimen/general_item_space_size">
+                <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="胎压监测范围" android:includeFontPadding="false" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/x135">
+                    <TextView android:textSize="@dimen/x42" android:textColor="@color/white_0_6" android:gravity="center_vertical" android:layout_gravity="center" android:layout_width="@dimen/x120" android:layout_height="wrap_content" android:text="上限" />
+                    <SeekBar android:id="@id/pressure_max" android:max="7" android:progress="2" style="@style/tpms_setting_seek_bar_style" />
+                    <TextView android:textSize="@dimen/x42" android:textColor="@color/white_0_6" android:gravity="right|center" android:layout_gravity="center" android:id="@id/pressure_max_value" android:layout_width="@dimen/x120" android:layout_height="wrap_content" android:text="2.8" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/x135">
+                    <TextView android:textSize="@dimen/x42" android:textColor="@color/white_0_6" android:gravity="center_vertical" android:layout_gravity="center" android:layout_width="@dimen/x120" android:layout_height="wrap_content" android:text="下限" />
+                    <SeekBar android:id="@id/pressure_min" android:max="7" android:progress="1" style="@style/tpms_setting_seek_bar_style" />
+                    <TextView android:textSize="@dimen/x42" android:textColor="@color/white_0_6" android:gravity="right|center" android:layout_gravity="center" android:id="@id/pressure_min_value" android:layout_width="@dimen/x120" android:layout_height="wrap_content" android:text="2.0" />
+                </LinearLayout>
+                <View style="@style/general_land_line_1px" />
+                <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x48" android:text="温度监测范围" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/x135">
+                    <TextView android:textSize="@dimen/x42" android:textColor="@color/white_0_6" android:gravity="center_vertical" android:layout_gravity="center" android:layout_width="@dimen/x120" android:layout_height="wrap_content" android:text="上限" />
+                    <SeekBar android:id="@id/temperature_max" android:max="30" android:progress="2" style="@style/tpms_setting_seek_bar_style" />
+                    <TextView android:textSize="@dimen/x42" android:textColor="@color/white_0_6" android:gravity="right|center" android:layout_gravity="center" android:id="@id/temperature_max_value" android:layout_width="@dimen/x120" android:layout_height="wrap_content" android:text="70" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:background="@color/all_card_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <FrameLayout android:id="@id/fl_change_order" android:background="@drawable/ble_device_item_selector" android:paddingLeft="@dimen/general_item_padding_size" android:paddingRight="@dimen/general_item_padding_size" android:layout_width="match_parent" android:layout_height="@dimen/general_item_height">
+                    <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="调胎(交换传感器位置)" />
+                    <ImageView android:layout_gravity="right|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/system_more" />
+                </FrameLayout>
+                <View android:layout_marginLeft="@dimen/general_item_margin_size" android:layout_marginRight="@dimen/general_item_margin_size" style="@style/general_land_line_1px" />
+                <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/tv_study" android:background="@drawable/ble_device_item_selector" android:paddingLeft="@dimen/general_item_padding_size" android:paddingRight="@dimen/general_item_padding_size" android:layout_width="match_parent" android:layout_height="@dimen/general_item_height" android:text="@string/bind_tpms" />
+                <View android:layout_marginLeft="@dimen/general_item_margin_size" android:layout_marginRight="@dimen/general_item_margin_size" style="@style/general_land_line_1px" />
+                <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/tv_reset_default" android:background="@drawable/ble_device_item_selector" android:paddingLeft="@dimen/general_item_padding_size" android:paddingRight="@dimen/general_item_padding_size" android:layout_width="match_parent" android:layout_height="@dimen/general_item_height" android:text="恢复默认设置" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

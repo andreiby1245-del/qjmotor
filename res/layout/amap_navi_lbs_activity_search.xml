@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@color/amap_navi_white" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:id="@id/navi_sdk_lbs_route_header" layout="@layout/amap_navi_lbs_search_header_layout" />
+        <TextView android:textSize="@dimen/amap_navi_guide_group_name_text_size" android:layout_gravity="center_horizontal" android:id="@id/navi_sdk_tv_msg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/amap_navi_guide_filling" />
+        <com.amap.api.navi.view.LoadingView android:layout_gravity="center_horizontal" android:id="@id/navi_sdk_loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/amap_navi_guide_filling" />
+        <ListView android:id="@id/navi_sdk_resultList" android:background="@color/amap_navi_white" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@null" />
+    </LinearLayout>
+</FrameLayout>

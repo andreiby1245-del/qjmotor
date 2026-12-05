@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/all_layout_bg" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:wrc="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.navi.view.TextChatTittleBar android:layout_gravity="center|top" android:id="@id/tctb_textchat" android:fitsSystemWindows="false" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height" android:layout_below="@id/v_blank" />
+    <View android:id="@id/view_line" android:layout_below="@id/tctb_textchat" style="@style/general_land_line_1px" />
+    <net.easyconn.carman.navi.driver.view.TextChatListView android:id="@id/lv_textchat" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/view_line" />
+    <FrameLayout android:id="@id/fl_notification_parent" android:layout_width="@dimen/general_map_im_notification_width" android:layout_height="@dimen/general_map_im_notification_height" android:layout_marginRight="@dimen/x194" android:layout_alignTop="@id/ll_top" android:layout_alignParentRight="true">
+        <net.easyconn.carman.navi.driver.view.common.TextChatNotificationView android:id="@id/speaking_notification_view" android:layout_width="match_parent" android:layout_height="match_parent" wrc:notification_type="SPEAKING" />
+        <net.easyconn.carman.navi.driver.view.common.TextChatNotificationView android:id="@id/online_notification_view" android:layout_width="match_parent" android:layout_height="match_parent" wrc:notification_type="ONLINE" />
+    </FrameLayout>
+</RelativeLayout>

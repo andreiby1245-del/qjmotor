@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_gray_corner" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/title" android:layout_width="250.0dp" android:layout_height="75.0dp" android:text="您确定要删除该记录吗？" />
+    <View android:background="@color/lineBlack" android:layout_width="match_parent" android:layout_height="1.0dp" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="250.0dp" android:layout_height="50.0dp">
+        <Button android:textSize="16.0sp" android:textColor="@color/white" android:id="@id/negativeButton" android:background="@null" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="取消" android:layout_weight="1.0" />
+        <View android:background="@color/lineBlack" android:layout_width="1.0dp" android:layout_height="match_parent" />
+        <Button android:textSize="16.0sp" android:textColor="@color/red" android:id="@id/positiveButton" android:background="@null" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="确认" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

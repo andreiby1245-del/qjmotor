@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_pic" android:layout_width="110.0dp" android:layout_height="110.0dp" android:layout_marginLeft="20.0dp" android:layout_marginTop="25.0dp" android:layout_marginBottom="25.0dp" android:scaleType="centerCrop" android:layout_centerVertical="true" />
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="30.0dp" android:layout_toRightOf="@id/iv_pic" android:layout_centerVertical="true">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_below="@id/tv_name" android:layout_alignLeft="@id/tv_name">
+            <TextView android:textSize="@dimen/small_size_14" android:textColor="@color/black_text" android:id="@id/tv_dis" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="---" />
+            <TextView android:textSize="18.0sp" android:id="@id/tv_line" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginBottom="1.0dp" android:text="|" />
+            <RelativeLayout android:id="@id/rl_star" android:background="@drawable/start" android:visibility="gone" android:layout_width="82.0dp" android:layout_height="23.0dp" android:layout_marginLeft="10.0dp">
+                <TextView android:textSize="@dimen/small_size_12" android:textColor="@color/orange" android:id="@id/tv_star" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="五A景区" android:layout_centerInParent="true" />
+            </RelativeLayout>
+        </LinearLayout>
+        <TextView android:textSize="@dimen/big_size_18" android:textColor="@color/black_text" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="----" />
+        <TextView android:textSize="@dimen/small_size_14" android:textColor="@color/black_text" android:id="@id/tv_address" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:text="---" android:layout_below="@id/ll" android:layout_alignLeft="@id/ll" />
+    </RelativeLayout>
+</RelativeLayout>

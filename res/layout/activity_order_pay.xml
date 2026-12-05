@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_order_pay_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="确认支付" />
+    <TextView android:layout_gravity="center_horizontal" android:layout_marginTop="@dimen/common_marginVertical" android:text="应付款" style="@style/font_color_bold" />
+    <TextView android:textSize="36.0sp" android:textStyle="bold" android:layout_gravity="center_horizontal" android:id="@id/ac_order_pay_price" android:layout_marginTop="8.0dp" style="@style/font_color_bold" />
+    <TextView android:layout_gravity="center_horizontal" android:id="@id/ac_order_pay_time" android:layout_marginTop="@dimen/common_marginVertical" style="@style/font_color_medium" />
+    <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/ac_order_pay_wx" android:visibility="gone" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginTop="20.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal">
+        <ImageView android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_pay_wx" />
+        <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/common_marginHorizontal" android:text="微信支付" android:layout_weight="1.0" />
+        <ImageView android:id="@id/ac_order_pay_wx_radio" android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/icon_unchoose2" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:id="@id/ac_order_pay_zfb" android:visibility="gone" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginTop="20.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal">
+        <ImageView android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_pay_zfb" />
+        <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/common_marginHorizontal" android:text="支付宝支付" android:layout_weight="1.0" />
+        <ImageView android:id="@id/ac_order_pay_zfb_radio" android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/icon_unchoose2" />
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <Button android:id="@id/ac_order_pay_sure" android:visibility="gone" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginBottom="@dimen/common_marginVertical" android:text="确认支付" android:layout_marginHorizontal="@dimen/common_marginHorizontal" style="@style/form_btn" />
+</LinearLayout>

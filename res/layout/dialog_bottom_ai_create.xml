@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" app:bgColor="@color/dialog_bg_white" app:cornerRadius="24.0dp" app:cornerType="rounderTopAll"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:layout_gravity="center_horizontal" android:background="@drawable/shape_soild_weight_gray_radius_2" android:layout_width="40.0dp" android:layout_height="4.0dp" android:layout_marginTop="12.0dp" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="28.0dp" android:layout_marginTop="12.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_ai_title" android:scaleType="centerCrop" />
+        <TextView android:textSize="@dimen/font_pro" android:textStyle="bold" android:textColor="@color/font_bold" android:id="@id/text_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="AI内容创作中" android:layout_weight="1.0" android:layout_marginStart="8.0dp" />
+        <com.qianjiang.baselib.customview.CustomTextView android:textSize="@dimen/font_small" android:textColor="@color/font_bold" android:gravity="center" android:id="@id/text_deep" android:layout_width="68.0dp" android:layout_height="28.0dp" android:text="深度思考" app:bgColor="@color/weight_bg_gray" app:cornerRadius="14.0dp" app:cornerType="rounderAll" />
+    </LinearLayout>
+    <RelativeLayout android:background="@drawable/ic_ai_edit_bg" android:layout_width="match_parent" android:layout_height="290.0dp" android:paddingHorizontal="32.0dp">
+        <RelativeLayout android:id="@id/rl_think" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="35.0dp">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_think_title" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/ic_ai_edit" />
+                <TextView android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="正在思考，即将生成文案" android:layout_marginStart="8.0dp" />
+                <ImageView android:id="@id/image_loading" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/ic_ai_loading" android:layout_marginStart="8.0dp" />
+            </LinearLayout>
+            <ScrollView android:id="@id/scroll_think" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="84.0dp" android:layout_marginTop="6.0dp" android:layout_below="@id/ll_think_title">
+                <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_medium" android:id="@id/text_think" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineHeight="22.0dp" />
+            </ScrollView>
+            <View android:id="@id/edit_think_gradient" android:background="@drawable/shape_bg_think" android:visibility="visible" android:layout_width="match_parent" android:layout_height="84.0dp" android:layout_marginTop="6.0dp" android:layout_below="@id/ll_think_title" />
+        </RelativeLayout>
+        <ScrollView android:id="@id/scroll_content" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="180.0dp" android:layout_marginTop="35.0dp">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textColor="@color/font_bold" android:id="@id/text_content" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineHeight="22.0dp" />
+                <View android:id="@id/edit_content_gradient" android:background="@drawable/shape_bg_content" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+            </FrameLayout>
+        </ScrollView>
+        <TextView android:gravity="center_vertical" android:id="@id/text_ai_tip" android:visibility="gone" android:layout_marginTop="17.0dp" android:text="内容均由AI生成，仅供参考" android:layout_below="@id/scroll_content" android:layout_alignParentEnd="true" style="@style/font_color_light_small" />
+    </RelativeLayout>
+    <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:id="@id/ll_theme" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="100.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/region_bg_gray" app:cornerRadius="16.0dp" app:cornerType="rounderAll">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_theme" android:layout_width="match_parent" android:layout_height="28.0dp" android:layout_marginTop="@dimen/common_marginVertical" android:layout_marginStart="@dimen/common_marginHorizontal" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_edit_theme" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical">
+            <EditText android:textSize="@dimen/font_big" android:textColorHint="@color/font_medium" android:id="@id/edit_theme" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:hint="输入主题" android:maxLength="10" android:layout_weight="1.0" android:layout_marginHorizontal="@dimen/common_marginHorizontal" style="@style/single_input" />
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/edit_theme_clean" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/ic_edit_clean" />
+            <TextView android:textColor="@color/font_bold" android:gravity="center" android:id="@id/text_regenerate" android:background="@drawable/shape_border_999999_radius_26" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="30.0dp" android:text="重新生成" android:drawablePadding="4.0dp" android:layout_marginHorizontal="16.0dp" android:paddingHorizontal="12.0dp" app:drawableStartCompat="@drawable/ic_refresh_nickname" />
+        </LinearLayout>
+    </com.qianjiang.baselib.customview.CustomLinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:layout_marginBottom="@dimen/common_marginVertical" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <RelativeLayout android:id="@id/rl_stop" android:background="@drawable/shape_solid_f2f2f2_radius_26" android:visibility="gone" android:layout_width="match_parent" android:layout_height="52.0dp">
+            <TextView android:gravity="center" android:id="@id/text_stop" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="停止生成" android:drawablePadding="6.0dp" android:layout_centerInParent="true" android:drawableStart="@drawable/ic_ai_stop" android:drawableTint="@color/font_bold" />
+        </RelativeLayout>
+        <TextView android:textColor="@color/font_bold" android:id="@id/text_add" android:background="@drawable/shape_solid_f2f2f2_radius_26" android:visibility="gone" android:layout_width="0.0dp" android:text="补充到下方" android:layout_weight="1.0" android:layout_marginEnd="@dimen/common_marginHorizontal" style="@style/form_btn" />
+        <TextView android:id="@id/text_replace" android:visibility="gone" android:layout_width="0.0dp" android:text="替换原文" android:layout_weight="1.0" style="@style/form_btn" />
+    </LinearLayout>
+</com.qianjiang.baselib.customview.CustomLinearLayout>

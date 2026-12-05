@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <net.easyconn.carman.mirror.staggered.PhoneStatusBarSdk android:id="@id/connect_bar_sdk" android:layout_width="match_parent" android:layout_height="60.0dp" />
+    <net.easyconn.carman.mirror.staggered.PhoneConnectStatusView android:id="@id/connect_bar_standard" android:layout_width="match_parent" android:layout_height="72.0dp" />
+</FrameLayout>

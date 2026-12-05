@@ -1,0 +1,28 @@
+.class public final synthetic Lcom/boshi/camera/base/PreviewVM$$ExternalSyntheticLambda13;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Lio/reactivex/ObservableOnSubscribe;
+
+
+# direct methods
+.method public synthetic constructor <init>()V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final subscribe(Lio/reactivex/ObservableEmitter;)V
+    .locals 0
+
+    .line 0
+    invoke-static {p1}, Lcom/boshi/camera/base/PreviewVM;->bsdzcase(Lio/reactivex/ObservableEmitter;)V
+
+    return-void
+.end method

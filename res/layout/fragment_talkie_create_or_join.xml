@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/theme_home_background_4_0" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_top" style="@style/title_view_style">
+        <RelativeLayout android:id="@id/rl_back" android:layout_width="@dimen/all_layout_title_height" android:layout_height="match_parent">
+            <ImageView style="@style/title_back_key_image_view_style" />
+        </RelativeLayout>
+        <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/im_create_room_or_join" android:layout_centerInParent="true" />
+        <View android:background="#26ffffff" android:visibility="visible" android:layout_width="match_parent" android:layout_height="@dimen/x1" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_content" android:paddingLeft="@dimen/x30" android:paddingRight="@dimen/x30" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@drawable/divider_create_or_join" android:showDividers="middle">
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_input_parent" android:padding="@dimen/x24" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <EditText android:textSize="@dimen/x54" android:textColor="@color/white" android:textColorHint="@color/white_0_4" android:gravity="center_vertical" android:id="@id/et_number" android:background="@drawable/im_createorjoin_edit" android:paddingLeft="@dimen/card_left_right_margin_54" android:focusable="true" android:longClickable="false" android:layout_width="match_parent" android:layout_height="@dimen/x144" android:hint="@string/im_please_input_order" android:maxLength="6" android:inputType="number" android:imeOptions="flagNoExtractUi" />
+            <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_join" android:background="@drawable/im_createorjoin_join" android:layout_width="match_parent" android:layout_height="@dimen/x150" android:layout_marginTop="@dimen/x24" android:layout_marginBottom="@dimen/x82" android:text="@string/im_join" />
+            <TextView android:textSize="@dimen/x48" android:textColor="@color/white_0_3" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/im_createorjoin_create" />
+            <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_create" android:background="@drawable/im_createorjoin_create" android:layout_width="match_parent" android:layout_height="@dimen/x150" android:layout_marginTop="@dimen/x32" android:text="@string/im_create" />
+        </LinearLayout>
+        <net.easyconn.carman.view.NumberKeyboardView android:id="@id/number_keyboard" android:padding="@dimen/x24" android:layout_width="@dimen/x816" android:layout_height="@dimen/x696" />
+    </LinearLayout>
+</LinearLayout>

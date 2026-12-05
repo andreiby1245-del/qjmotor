@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_root" android:layout_width="match_parent" android:layout_height="74.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@drawable/system_card_bg_selector" android:paddingLeft="@dimen/x40" android:paddingRight="@dimen/x24" android:layout_width="match_parent" android:layout_height="64.0dp">
+        <TextView android:textSize="@dimen/x55" android:textColor="@color/selector_custom_text" android:id="@id/tv_item_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/iv_right_arrow" android:layout_width="@dimen/x130" android:layout_height="@dimen/x130" android:src="@drawable/uc_ic_page" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/iv_right_arrow" android:layout_centerVertical="true">
+            <ImageView android:id="@id/iv_avatar" android:background="@drawable/system_personalcenter_not_login_normal" android:layout_width="@dimen/x130" android:layout_height="@dimen/x130" />
+            <ImageView android:id="@id/image_cover" android:visibility="gone" android:layout_width="@dimen/x130" android:layout_height="@dimen/x130" android:src="@drawable/shape_image_cover" />
+        </FrameLayout>
+        <TextView android:textSize="@dimen/font_size_42" android:textColor="@color/selector_custom_grey_text" android:id="@id/tv_discrip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/iv_right_arrow" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</RelativeLayout>

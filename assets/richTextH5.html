@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>钱江智行</title>
+
+  <style>
+    /* 1. 盒模型统一 & 边距重置 */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      border-width: 0;
+      border-style: solid;
+      border-color: #e5e7eb;
+      /* 默认边框颜色 (neutral-200) */
+    }
+
+    /* 2. 文档 & 根元素 */
+    html {
+      line-height: 1.5;
+      -webkit-text-size-adjust: 100%;
+      -moz-tab-size: 4;
+      tab-size: 4;
+      font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif,
+        "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    }
+
+    body {
+      margin: 0;
+      line-height: inherit;
+    }
+
+    /* 3. 标题重置 — 取消默认字号和加粗，由工具类控制 */
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+      font-size: inherit;
+      font-weight: inherit;
+    }
+
+    /* 4. 链接重置 — 保留颜色，去除默认下划线（便于使用工具类） */
+    a {
+      color: inherit;
+      text-decoration: inherit;
+    }
+
+    /* 5. 文本元素重置 */
+    b,
+    strong {
+      font-weight: bolder;
+    }
+
+    code,
+    kbd,
+    samp,
+    pre {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+        "Liberation Mono", "Courier New", monospace;
+      font-size: 1em;
+    }
+
+    small {
+      font-size: 80%;
+    }
+
+    sub,
+    sup {
+      font-size: 75%;
+      line-height: 0;
+      position: relative;
+      vertical-align: baseline;
+    }
+
+    sub {
+      bottom: -0.25em;
+    }
+
+    sup {
+      top: -0.5em;
+    }
+
+    /* 6. 表格重置 */
+    table {
+      text-indent: 0;
+      border-color: inherit;
+      border-collapse: collapse;
+    }
+
+    /* 7. 表单元素重置 */
+    button,
+    input,
+    optgroup,
+    select,
+    textarea {
+      font-family: inherit;
+      font-size: 100%;
+      font-weight: inherit;
+      line-height: inherit;
+      color: inherit;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* 按钮 & 可点击元素 */
+    button,
+    [type='button'],
+    [type='reset'],
+    [type='submit'] {
+      -webkit-appearance: button;
+      background-color: transparent;
+      background-image: none;
+      cursor: pointer;
+    }
+
+    /* 移除 FireFox 内部 focus 边框 */
+    button::-moz-focus-inner,
+    [type='button']::-moz-focus-inner,
+    [type='reset']::-moz-focus-inner,
+    [type='submit']::-moz-focus-inner {
+      border-style: none;
+      padding: 0;
+    }
+
+    /* 修复 iOS 中 input 样式 */
+    input::placeholder,
+    textarea::placeholder {
+      opacity: 1;
+      color: #9ca3af;
+      /* neutral-400 */
+    }
+
+    /* 移除 textarea 默认垂直滚动条 (IE) */
+    textarea {
+      resize: vertical;
+    }
+
+    /* 修正 select 样式 */
+    select {
+      background-image: none;
+      text-transform: none;
+    }
+
+    /* 8. 列表重置 */
+    ol,
+    ul {
+      list-style: none;
+    }
+
+    /* 9. 媒体元素 */
+    img,
+    svg,
+    video,
+    canvas,
+    audio,
+    iframe,
+    embed,
+    object {
+      display: block;
+      vertical-align: middle;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto;
+    }
+
+    /* 10. 隐藏元素 */
+    [hidden] {
+      display: none;
+    }
+
+    /* 11. 辅助类重置 — 确保 dialog 等元素表现正常 */
+    dialog {
+      padding: 0;
+    }
+
+    /* 12. 细节: 移除 summary 默认三角 */
+    summary {
+      display: list-item;
+    }
+
+    /* 13. 确保 hr 默认样式一致 */
+    hr {
+      height: 0;
+      color: inherit;
+      border-top-width: 1px;
+    }
+
+    /* 14. abbr[title] 下划线样式 */
+    abbr[title] {
+      text-decoration: underline dotted;
+    }
+  </style>
+
+  <style>
+    @media (prefers-color-scheme: dark) {
+
+      html,
+      body {
+        color: #ffffffcc;
+        background-color: #1e1e1e;
+      }
+    }
+  </style>
+
+  <style>
+    #main img {
+      width: 100% !important;
+    }
+
+    #main ol,
+    #main ul {
+      margin-bottom: 16px;
+      padding-left: 16px;
+      font-size: 14px;
+      line-height: 22px;
+    }
+
+    #main p {
+      padding-bottom: 16px;
+      font-size: 14px;
+      line-height: 22px;
+    }
+  </style>
+</head>
+
+<body>
+  <article id="main"></article>
+</body>
+
+<script type="module">
+  const init = async () => {
+    const searchParams = new URLSearchParams(window.location.search);
+    const url = (() => {
+      const temp = searchParams.get('url') || searchParams.get('link');
+      return temp ? decodeURIComponent(temp) : void 0;
+    })()
+    const title = (() => {
+      const temp = searchParams.get('title');
+      return temp ? decodeURIComponent(temp) : '';
+    })()
+
+    /** 设置title */
+    if (title) window.document.title = title;
+
+    /** 获取富文本内容 */
+    const documentText = await fetch(url).then(res => res.text());
+
+    /** 富文本容器 */
+    const articleContainer = document.getElementById('main');
+
+    articleContainer.innerHTML = documentText;
+
+    const videoList = articleContainer.querySelectorAll('video');
+    videoList.forEach((i) => {
+      i.setAttribute(
+        'controlsList',
+        'noremoteplayback nofullscreen nodownload'
+      );
+      const srcLink = new URL(i.src);
+      srcLink.searchParams.set('x-oss-process', 'video/snapshot,t_1');
+      i.setAttribute(
+        'poster',
+        srcLink.toString()
+      )
+    });
+
+    const getLink = (
+      el,
+      boxEl
+    ) => {
+      if (el.tagName.toLowerCase() === 'a') return el;
+      if (el === boxEl) return false;
+      const parentEl = el.parentNode;
+      return getLink(parentEl, boxEl);
+    };
+
+    const action = (e) => {
+      const target = e.target;
+      const link = getLink(target, articleContainer);
+      if (link) {
+        e.preventDefault();
+        window.open(link.href);
+      }
+    };
+    articleContainer.addEventListener('click', action);
+  }
+
+  window.addEventListener('load', () => {
+    init();
+  })
+</script>
+
+</html>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ViewStub android:id="@id/stub_home_card" android:layout="@layout/view_stub_mirror_home_card_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <FrameLayout android:id="@id/mirror_full_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <net.easyconn.carman.common.base.mirror.DialogContainer android:id="@id/layer_dialog" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <net.easyconn.carman.common.base.mirror.ToastContainer android:id="@id/layer_toast" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

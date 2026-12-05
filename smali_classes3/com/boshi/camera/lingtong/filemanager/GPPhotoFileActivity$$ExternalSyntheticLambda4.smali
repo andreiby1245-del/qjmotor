@@ -1,0 +1,36 @@
+.class public final synthetic Lcom/boshi/camera/lingtong/filemanager/GPPhotoFileActivity$$ExternalSyntheticLambda4;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic f$0:Lcom/boshi/camera/lingtong/filemanager/GPPhotoFileActivity;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/boshi/camera/lingtong/filemanager/GPPhotoFileActivity;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/boshi/camera/lingtong/filemanager/GPPhotoFileActivity$$ExternalSyntheticLambda4;->f$0:Lcom/boshi/camera/lingtong/filemanager/GPPhotoFileActivity;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lcom/boshi/camera/lingtong/filemanager/GPPhotoFileActivity$$ExternalSyntheticLambda4;->f$0:Lcom/boshi/camera/lingtong/filemanager/GPPhotoFileActivity;
+
+    invoke-static {v0}, Lcom/boshi/camera/lingtong/filemanager/GPPhotoFileActivity;->$r8$lambda$voUqONbsnSrG3yd-JDn3DhQtE4g(Lcom/boshi/camera/lingtong/filemanager/GPPhotoFileActivity;)V
+
+    return-void
+.end method

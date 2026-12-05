@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_search_bg" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="@dimen/L_t">
+            <ImageView android:id="@id/iv_back" android:layout_width="40.0dp" android:layout_height="40.0dp" android:scaleType="centerInside" android:layout_marginStart="8.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <include layout="@layout/include_title_input" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/mirror_search_result_view" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:id="@id/rl_input_notice" android:layout_width="match_parent" android:layout_height="@dimen/L_t" android:layout_alignParentBottom="true">
+        <ImageView android:id="@id/iv_down" android:visibility="gone" android:layout_width="50.0dp" android:layout_height="50.0dp" android:src="@drawable/ico_input_notice_down" android:scaleType="centerInside" android:layout_marginStart="6.0dp" android:layout_marginEnd="15.0dp" />
+        <TextView android:textSize="@dimen/t_1" android:textColor="@color/white" android:gravity="center" android:id="@id/input_text" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/use_keyboard_on_phone" android:layout_weight="1.0" />
+        <ImageView android:id="@id/iv_keyboard" android:visibility="gone" android:layout_width="50.0dp" android:layout_height="50.0dp" android:src="@drawable/ico_input_keyboard" android:scaleType="centerInside" android:layout_marginStart="4.0dp" android:layout_marginEnd="12.0dp" />
+    </LinearLayout>
+    <net.easyconn.carman.view.MirrorCommonEmptyView android:id="@id/tv_empty_error" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+</RelativeLayout>

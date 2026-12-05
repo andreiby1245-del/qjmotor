@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/dark_black" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:background="@color/hui" android:layout_width="match_parent" android:layout_height="45.0dp">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/back" android:padding="5.0dp" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginLeft="8.0dp" android:layout_marginRight="16.0dp" android:src="@drawable/bsdz_bg_back_normal" />
+        <TextView android:textColor="@color/white" android:gravity="center" android:id="@id/all_select" android:visibility="gone" android:layout_width="56.0dp" android:layout_height="match_parent" android:text="全选" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/red" android:gravity="center" android:id="@id/head_title" android:layout_width="wrap_content" android:layout_height="45.0dp" android:text="@string/photo_album" android:layout_centerInParent="true" />
+        <TextView android:textColor="@color/white" android:gravity="center" android:id="@id/tv_select" android:layout_width="56.0dp" android:layout_height="45.0dp" android:text="@string/select" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <com.google.android.material.tabs.TabLayout android:layout_gravity="top" android:id="@id/tabs" android:background="@color/resolution_bg" android:layout_width="match_parent" android:layout_height="wrap_content" app:tabIndicatorColor="@color/red" app:tabSelectedTextColor="@color/red" app:tabTextAppearance="@style/MyTabLayoutTextAppearance" app:tabTextColor="@color/white" />
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/viewpager" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:background="@color/amap_navi_white" android:paddingLeft="20.0dp" android:paddingTop="24.0dp" android:paddingRight="10.0dp" android:paddingBottom="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/navi_sdk_icon_tip_desc" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/default_path_map_forbidden_4" android:scaleType="fitXY" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="4.0dp" android:layout_marginRight="6.0dp" android:layout_weight="1.0">
+            <TextView android:textSize="18.0dp" android:textStyle="bold" android:textColor="@color/amap_navi_soft_black" android:gravity="center_vertical" android:id="@id/navi_sdk_text_tip_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:text="禁止直行" />
+            <TextView android:textSize="14.0sp" android:textColor="@color/amap_navi_gray_black" android:id="@id/navi_sdk_text_tip_desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="西三环北路 交叉路口禁止右转" />
+            <LinearLayout android:orientation="vertical" android:id="@id/navi_sdk_layout_tip_detail" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <View android:background="@color/amap_navi_gray" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_marginBottom="8.0dp" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/amap_navi_alpha_black" android:id="@id/navi_sdk_tip_limit_time" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:text="禁行时间: 00:00-24:00" />
+                <TextView android:textSize="12.0sp" android:textColor="@color/amap_navi_alpha_black" android:id="@id/navi_sdk_tip_limit_detail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" android:text="车型限制：中型货车、重型货车、拖挂" />
+            </LinearLayout>
+        </LinearLayout>
+        <ImageView android:id="@id/navi_sdk_icon_tip_close" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/amap_navi_navigation_close_black" android:scaleType="fitXY" />
+    </LinearLayout>
+</FrameLayout>

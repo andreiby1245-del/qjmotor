@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" android:paddingHorizontal="@dimen/common_marginHorizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_regular" android:id="@id/item_motor_inspection_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_bold" android:id="@id/item_motor_inspection_value" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

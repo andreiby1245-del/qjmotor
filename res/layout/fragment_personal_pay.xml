@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/all_layout_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/system_title" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height">
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_personal_message_back" android:layout_width="@dimen/y200" android:layout_height="match_parent" android:paddingStart="@dimen/y30" android:layout_alignParentStart="true">
+            <ImageView android:id="@id/iv_personal_message_back" android:background="@drawable/common_back_selector" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/text_size_middle54" android:textColor="@color/white" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="购买界面" android:layout_centerInParent="true" />
+        <TextView android:textSize="15.0dp" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/tv_query_fun" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="已购买功能查询" android:layout_centerVertical="true" android:paddingEnd="18.0dp" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <TextView android:textSize="20.0dp" android:textColor="@color/blue" android:gravity="center" android:id="@id/tv_query_result" android:background="@color/white" android:layout_width="match_parent" android:layout_height="50.0dp" android:text="当前购买结果查询" />
+</LinearLayout>

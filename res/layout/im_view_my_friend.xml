@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <GridView android:id="@id/grid_view" android:padding="@dimen/x40" android:layout_width="match_parent" android:layout_height="match_parent" android:listSelector="@android:color/transparent" android:numColumns="4" />
+    <net.easyconn.carman.common.view.LoadingView android:id="@id/loading_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+</RelativeLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" banner:bgColor="@color/dialog_bg_gray" banner:cornerRadius="24.0dp" banner:cornerType="rounderTopAll"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:banner="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="40.0dp">
+        <ImageView android:id="@id/dialog_choose_motor_close" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_dialog_close" android:scaleType="centerCrop" android:layout_alignParentBottom="true" android:layout_marginEnd="@dimen/common_marginHorizontal" android:layout_alignParentEnd="true" />
+        <TextView android:textSize="@dimen/font_big" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/dialog_choose_motor_title" android:text="切换车辆" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" style="@style/font_color_bold" />
+    </RelativeLayout>
+    <com.youth.banner.Banner android:id="@id/dialog_choose_motor_banner" android:layout_width="match_parent" android:layout_height="508.0dp" banner:banner_auto_loop="false" banner:banner_infinite_loop="false" />
+    <com.qianjiang.baselib.customview.CustomTextView android:textSize="@dimen/font_default" android:textColor="@color/com_white" android:gravity="center" android:id="@id/dialog_choose_motor_add" android:visibility="visible" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginBottom="@dimen/common_marginVertical" android:text="添加车辆" android:layout_marginHorizontal="@dimen/common_marginHorizontal" banner:bgColor="@color/main_btn_enable" banner:cornerRadius="26.0dp" banner:cornerType="rounderAll" />
+</com.qianjiang.baselib.customview.CustomLinearLayout>

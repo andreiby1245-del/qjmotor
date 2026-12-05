@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/mapNaviLayout" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <RelativeLayout android:id="@id/rl_limit_speed" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="14.0px" android:layout_marginTop="21.0px" app:layout_constraintLeft_toRightOf="@id/cl_navi_container" app:layout_constraintTop_toTopOf="parent">
+        <RelativeLayout android:id="@id/rl_speed" android:background="@mipmap/bg_speed_limit" android:layout_width="72.0px" android:layout_height="72.0px">
+            <TextView android:textSize="35.0px" android:textColor="@color/black" android:id="@id/tv_speed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0px" android:text="--" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="14.0px" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="9.0px" android:text="限速" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <ImageView android:background="@mipmap/pic_monitoring" android:layout_width="72.0px" android:layout_height="72.0px" android:layout_marginTop="7.0px" android:layout_below="@id/rl_speed" />
+    </RelativeLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_navi_container" android:layout_width="342.0px" android:layout_height="wrap_content" android:layout_marginLeft="20.0px" android:layout_marginTop="20.0px" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/iv_logo" android:background="@mipmap/pic_logo" android:layout_width="92.0px" android:layout_height="28.0px" android:layout_marginRight="16.0px" android:layout_marginBottom="15.0px" app:layout_constraintBottom_toTopOf="@id/layout_phone" app:layout_constraintRight_toRightOf="parent" />
+    <com.eryanet.ite.navi.view.DriveWayLinear android:layout_gravity="center_horizontal" android:id="@id/myDriveWayView" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toTopOf="parent" app:layout_constraintLeft_toLeftOf="parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/layout_phone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="70.0px" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent">
+        <include android:id="@id/cl_phone" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/container_phone_corner_480x800" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

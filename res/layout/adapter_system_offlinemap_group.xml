@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_item" android:background="@drawable/expandable_parent_item_bg" android:layout_width="wrap_content" android:layout_height="@dimen/x190"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/group_text" android:paddingTop="@dimen/x12" android:layout_width="wrap_content" android:layout_height="@dimen/x190" android:layout_marginLeft="@dimen/card_left_right_margin_54" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/group_image" android:paddingTop="@dimen/x12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/card_left_right_margin_54" android:src="@drawable/system_folder" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:wrc="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_top" android:layout_width="match_parent" android:layout_height="@dimen/map_item_icon_height" android:layout_marginLeft="@dimen/common_view_min_margin" android:layout_marginTop="@dimen/common_view_large_margin" android:layout_marginRight="@dimen/common_view_min_margin">
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_back" android:layout_width="@dimen/x168" android:layout_height="@dimen/x168" android:layout_marginTop="@dimen/common_view_middle_margin" />
+            <RelativeLayout android:id="@id/rl_room_end" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/x48" android:textColor="@color/black_0_6" android:id="@id/tv_room_end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x24" android:text="@string/im_setting_room_end" android:layout_toRightOf="@id/iv_search" android:layout_centerVertical="true" />
+                <RelativeLayout android:id="@id/rl_navigation" android:layout_width="@dimen/map_item_icon_height" android:layout_height="@dimen/map_item_icon_height" android:layout_alignParentRight="true">
+                    <View android:background="@color/black_0_1" android:layout_width="@dimen/x2" android:layout_height="@dimen/x120" android:layout_centerVertical="true" />
+                    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_navigation" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                        <ImageView android:layout_width="@dimen/x52" android:layout_height="@dimen/x52" android:src="@drawable/navi_go" />
+                        <TextView android:textSize="@dimen/x36" android:textColor="#8f8f8f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x18" android:text="导肮" />
+                    </LinearLayout>
+                </RelativeLayout>
+            </RelativeLayout>
+            <net.easyconn.carman.common.view.Space android:visibility="gone" android:layout_width="@dimen/x8" android:layout_height="match_parent" />
+            <net.easyconn.carman.navi.driver.view.common.MapTrafficView android:id="@id/traffic_view" android:visibility="gone" android:layout_width="@dimen/map_item_icon_width" android:layout_height="match_parent" />
+        </LinearLayout>
+        <FrameLayout android:id="@id/fl_notification_parent" android:layout_width="@dimen/general_map_im_notification_width" android:layout_height="@dimen/general_map_im_notification_height" android:layout_marginRight="@dimen/x194" android:layout_alignTop="@id/ll_top" android:layout_alignParentRight="true">
+            <net.easyconn.carman.navi.driver.view.common.ImSmallNotificationView android:id="@id/speaking_notification_view" android:layout_width="match_parent" android:layout_height="match_parent" wrc:notification_type="SPEAKING" />
+            <net.easyconn.carman.navi.driver.view.common.ImSmallNotificationView android:id="@id/online_notification_view" android:layout_width="match_parent" android:layout_height="match_parent" wrc:notification_type="ONLINE" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/fl_room_notice_parent" android:layout_width="@dimen/general_map_notice_guide_width" android:layout_height="@dimen/general_map_notice_guide_height" android:layout_marginLeft="@dimen/x40" android:layout_marginTop="@dimen/common_view_min_margin" android:layout_marginRight="@dimen/x40" android:layout_below="@id/ll_top" />
+        <ImageView android:id="@id/iv_speak_view" android:visibility="gone" android:clickable="true" android:layout_width="@dimen/general_map_speak_action_size" android:layout_height="@dimen/general_map_speak_action_size" android:layout_margin="@dimen/x10" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_room_list_parent" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/common_view_min_margin" android:layout_centerVertical="true">
+            <ImageView android:id="@id/iv_offline" android:layout_width="@dimen/map_item_icon_width" android:layout_height="@dimen/map_item_icon_width" />
+            <ImageView android:id="@id/iv_mute" android:layout_width="@dimen/map_item_icon_width" android:layout_height="@dimen/map_item_icon_width" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/common_view_min_margin" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <net.easyconn.carman.navi.driver.view.common.MapZoomControllerView android:id="@id/zoom_controller_view" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <ImageView android:id="@id/iv_setting" android:visibility="gone" android:layout_width="@dimen/map_item_icon_width" android:layout_height="@dimen/map_item_icon_width" />
+            <ImageView android:id="@id/iv_see_all" android:visibility="gone" android:layout_width="@dimen/map_item_icon_width" android:layout_height="@dimen/map_item_icon_width" android:layout_marginTop="@dimen/x8" />
+            <net.easyconn.carman.navi.driver.view.common.CarModeImageView android:id="@id/iv_car_mode" android:layout_width="@dimen/map_item_icon_width" android:layout_height="@dimen/map_item_icon_width" />
+        </LinearLayout>
+        <ImageView android:id="@id/iv_voice_view" android:visibility="gone" android:layout_width="@dimen/map_item_icon_width" android:layout_height="@dimen/map_item_icon_height" android:layout_marginRight="@dimen/common_view_min_margin" android:layout_alignBottom="@id/ll_room_list_parent" android:layout_alignParentRight="true" />
+        <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:id="@id/ll_im" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+            <RelativeLayout android:id="@id/rl_channel" android:layout_width="@dimen/x198" android:layout_height="@dimen/x198">
+                <ImageView android:id="@id/iv_channel" android:layout_width="@dimen/x168" android:layout_height="@dimen/x168" android:src="@drawable/channel_detail_message_selector_night" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/x12">
+                <ImageView android:id="@id/iv_talkie" android:layout_width="@dimen/x623" android:layout_height="@dimen/x167" android:layout_marginLeft="@dimen/x5" android:layout_marginRight="@dimen/x5" android:src="@drawable/selector_general_icon_map_speaker_port" android:layout_centerInParent="true" />
+                <net.easyconn.carman.navi.driver.view.child.ImMapWrcActionView android:id="@id/wrc_action_view" android:visibility="gone" android:layout_width="@dimen/general_wrc_view_size" android:layout_height="@dimen/general_wrc_view_size" android:layout_marginLeft="@dimen/x15" android:layout_marginRight="@dimen/x15" android:layout_alignParentBottom="true" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="@dimen/x198" android:layout_height="@dimen/x198">
+                <ImageView android:id="@id/iv_message" android:layout_width="@dimen/x168" android:layout_height="@dimen/x168" android:src="@drawable/driver_follow_icon_night_text_message" android:layout_centerInParent="true" />
+                <TextView android:textColor="@color/white" android:gravity="center" android:id="@id/tv_textchat_notread_nums" android:background="@drawable/channel_detail_message_count_bg" android:visibility="gone" android:layout_width="@dimen/x60" android:layout_height="@dimen/x60" android:layout_alignParentRight="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </RelativeLayout>
+    <ViewStub android:id="@id/fl_poi_display_container" android:layout="@layout/map_layer_poi_display" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ViewStub android:id="@id/fl_im_setting_container" android:layout="@layout/map_layer_im_setting" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

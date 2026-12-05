@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_speed_bg" android:background="@drawable/driver_navigation_interval_camera_bg_normal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/rl_temp_speed" android:layout_width="@dimen/x160" android:layout_height="@dimen/x160" android:layout_centerHorizontal="true" />
+        <RelativeLayout android:id="@id/ll_interval_speed_parent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/rl_temp_speed">
+            <TextView android:textSize="18.0dp" android:textStyle="bold" android:textColor="@color/white_0_8" android:gravity="center" android:id="@id/tv_interval_speed" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x10" android:includeFontPadding="false" />
+            <TextView android:textSize="8.0dp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_interval_speed_des" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="区间车速" android:layout_below="@id/tv_interval_speed" />
+            <TextView android:textSize="18.0dp" android:textStyle="bold" android:textColor="@color/white_0_8" android:gravity="center" android:id="@id/tv_camera_remain_distance" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x16" android:includeFontPadding="false" android:layout_below="@id/tv_interval_speed_des" />
+            <TextView android:textSize="8.0dp" android:textColor="@color/white" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="剩余距离" android:layout_below="@id/tv_camera_remain_distance" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_speed_parent" android:background="@drawable/driver_navigation_speed_bg_normal" android:layout_width="@dimen/x160" android:layout_height="@dimen/x160" android:layout_centerHorizontal="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <TextView android:textSize="20.0dp" android:textStyle="bold" android:gravity="center" android:id="@id/tv_speed" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="--" android:includeFontPadding="false" />
+            <TextView android:textSize="8.0dp" android:gravity="center" android:id="@id/tv_speed_unit" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="km/h" android:includeFontPadding="false" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/fg_car_main_dealer_ll" android:paddingBottom="@dimen/common_marginVertical" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" android:paddingHorizontal="@dimen/common_marginHorizontal_new"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/font_pro" android:textStyle="bold" android:textColor="@color/font_bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="经销商门店" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/font_small" android:textStyle="bold" android:textColor="@color/font_medium" android:id="@id/fg_car_main_dealer_all" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="全部门店 " app:drawableEndCompat="@drawable/ic_gray_arrow_right" app:drawableTint="@color/font_medium" />
+    </LinearLayout>
+    <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:id="@id/fg_car_main_dealer_subscribe_ll" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:bgColor="@color/region_bg_gray" app:cornerRadius="10.0dp" app:cornerType="rounderAll" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent">
+        <com.makeramen.roundedimageview.RoundedImageView android:id="@id/fg_car_main_dealer_icon" android:layout_width="match_parent" android:layout_height="188.0dp" android:scaleType="centerCrop" app:layout_constraintTop_toBottomOf="@id/fg_car_main_dealer_all" app:riv_corner_radius_top_left="10.0dp" app:riv_corner_radius_top_right="10.0dp" />
+        <LinearLayout android:orientation="vertical" android:id="@id/fg_car_main_dealer_address_ll" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="20.0dp">
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textStyle="bold" android:id="@id/fg_car_main_dealer_near_name" style="@style/font_color_bold" />
+                    <TextView android:id="@id/fg_car_main_dealer_near_address" android:layout_marginTop="4.0dp" android:lineSpacingMultiplier="1.2" style="@style/font_color_regular_small" />
+                </LinearLayout>
+                <TextView android:gravity="center" android:id="@id/fg_car_main_dealer_near_navigation" android:visibility="visible" android:text="导航" android:drawablePadding="4.0dp" android:layout_marginStart="@dimen/common_marginHorizontal" app:drawableTopCompat="@drawable/ic_near_dealer_nav" style="@style/font_color_regular_small" />
+                <TextView android:gravity="center" android:id="@id/fg_car_main_dealer_near_phone" android:visibility="gone" android:text="电话" android:drawablePadding="4.0dp" android:layout_marginStart="@dimen/common_marginHorizontal" app:drawableTopCompat="@drawable/ic_near_dealer_phone" style="@style/font_color_regular_small" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/font_default" android:id="@id/fg_car_main_dealer_subscribe" android:layout_height="36.0dp" android:layout_marginBottom="20.0dp" android:text="预约试驾" android:layout_marginHorizontal="@dimen/common_marginHorizontal_new" style="@style/form_btn" />
+        </LinearLayout>
+    </com.qianjiang.baselib.customview.CustomLinearLayout>
+</LinearLayout>

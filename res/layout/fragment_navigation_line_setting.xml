@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_title" style="@style/title_view_style">
+        <ImageView android:id="@id/iv_back" android:layout_width="@dimen/general_title_height" android:layout_height="@dimen/general_title_height" android:src="@drawable/common_back_selector" android:scaleType="centerInside" />
+        <TextView android:id="@id/tv_title" android:text="@string/setting_navigation_car" style="@style/title_text_view_style" />
+    </RelativeLayout>
+    <View android:id="@id/v_title_line" android:layout_below="@id/rl_title" style="@style/general_land_line_1px" />
+    <RelativeLayout android:orientation="horizontal" android:id="@id/rl_main_edittext" android:background="@drawable/fragment_system_user_login_input_bg" android:layout_width="match_parent" android:layout_height="@dimen/x144" android:layout_marginLeft="@dimen/card_left_right_margin_54" android:layout_marginTop="60.0dp" android:layout_marginRight="@dimen/card_left_right_margin_54" android:layout_below="@id/v_title_line">
+        <RelativeLayout android:id="@id/rl_car_number_simple" android:layout_width="wrap_content" android:layout_height="@dimen/x144">
+            <TextView android:textSize="@dimen/x54" android:textColor="@color/C_Text_Main" android:id="@id/tv_carnumber_simple" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x54" android:layout_centerVertical="true" />
+            <ImageView android:background="@drawable/ic_trigon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x18" android:layout_toRightOf="@id/tv_carnumber_simple" android:layout_centerVertical="true" />
+            <View android:background="#33ffffff" android:layout_width="@dimen/x1" android:layout_height="@dimen/x90" android:layout_marginLeft="@dimen/x210" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <EditText android:textSize="@dimen/x54" android:textColor="@color/C_Text_Main" android:textColorHint="@color/C_Text_Fade" android:id="@id/et_carnumber" android:background="@color/transparent" android:paddingLeft="@dimen/x48" android:longClickable="false" android:layout_width="match_parent" android:layout_height="@dimen/x144" android:hint="请输入车牌号" android:maxLines="1" android:singleLine="true" android:maxLength="7" android:layout_toRightOf="@id/rl_car_number_simple" android:imeOptions="actionDone|flagNoExtractUi" />
+    </RelativeLayout>
+    <TextView android:textSize="@dimen/x54" android:textColor="@color/selector_text_save" android:gravity="center" android:id="@id/tv_save" android:background="@drawable/button_bg_custom_keywords" android:layout_width="@dimen/x972" android:layout_height="@dimen/x150" android:layout_marginTop="20.0dp" android:text="@string/text_save" android:layout_below="@id/rl_main_edittext" android:layout_centerHorizontal="true" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/gv_simple" android:paddingTop="@dimen/x25" android:paddingBottom="@dimen/x25" android:visibility="gone" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerInParent="true" />
+</RelativeLayout>

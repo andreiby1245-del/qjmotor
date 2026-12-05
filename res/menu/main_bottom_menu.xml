@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/icon_tab_circle_1" android:enabled="true" android:id="@id/menu_circle" android:title="发现" app:showAsAction="always" />
+    <item android:icon="@drawable/icon_tab_service_0" android:enabled="true" android:id="@id/menu_service" android:title="服务" app:showAsAction="always" />
+    <item android:icon="@drawable/icon_tab_condition_0" android:enabled="true" android:id="@id/menu_car" android:title="车况" app:showAsAction="always" />
+    <item android:icon="@drawable/icon_tab_mall_0" android:enabled="true" android:id="@id/menu_market" android:title="商城" app:showAsAction="always" />
+    <item android:icon="@drawable/icon_tab_my_0" android:enabled="true" android:id="@id/menu_my" android:title="我的" app:showAsAction="always" />
+</menu>

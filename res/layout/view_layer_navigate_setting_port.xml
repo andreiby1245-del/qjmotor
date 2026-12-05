@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_setting" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/driver_navigation_setting_view_main_port_height" android:layout_alignParentBottom="true">
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_title" android:layout_width="match_parent" android:layout_height="@dimen/x120">
+            <CheckedTextView android:gravity="center" android:id="@id/ct_navigation_title" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="导航设置" android:layout_weight="1.0" android:textAlignment="center" />
+            <View android:id="@id/v_title_line" android:layout_width="@dimen/x2" android:layout_height="match_parent" android:layout_marginTop="@dimen/x12" android:layout_marginBottom="@dimen/x12" />
+            <CheckedTextView android:textColor="@color/color_navi_setting_layer_title" android:gravity="center" android:id="@id/ct_talkie_title" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="群设置" android:layout_weight="1.0" android:textAlignment="center" />
+        </LinearLayout>
+        <View android:id="@id/v_title_divider" android:layout_width="match_parent" android:layout_height="@dimen/x2" />
+        <FrameLayout android:id="@id/fl_layer" android:layout_width="match_parent" android:layout_height="match_parent">
+            <net.easyconn.carman.navi.fragment.navi.NavigationSettingLayer android:id="@id/layer_navigation_setting" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <net.easyconn.carman.navi.fragment.navi.TalkieSettingLayer android:id="@id/layer_talkie_setting" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </FrameLayout>
+    </LinearLayout>
+    <View android:id="@id/rl_space" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/ll_setting" />
+</merge>

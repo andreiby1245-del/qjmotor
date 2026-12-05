@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/all_layout_bg" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height">
+        <RelativeLayout android:id="@id/rl_back" android:layout_width="@dimen/all_layout_title_height" android:layout_height="match_parent">
+            <ImageView style="@style/title_back_key_image_view_style" />
+        </RelativeLayout>
+        <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/easyconn_group" android:layout_centerInParent="true" />
+        <RelativeLayout android:id="@id/rl_enter" android:visibility="gone" android:layout_width="@dimen/x180" android:layout_height="@dimen/x96" android:layout_marginRight="@dimen/x40" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <TextView android:textSize="@dimen/x42" android:textColor="@color/text_blue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/enter" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <View android:background="#26ffffff" android:visibility="visible" android:layout_width="match_parent" android:layout_height="@dimen/x1" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <RelativeLayout android:background="@drawable/card_state_normal" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <net.easyconn.carman.im.view.EasyconnGroupMemberView android:id="@id/group_member_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <net.easyconn.carman.im.view.InviteFriendView android:id="@id/invite_friend_view" android:padding="@dimen/x40" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </RelativeLayout>
+</LinearLayout>

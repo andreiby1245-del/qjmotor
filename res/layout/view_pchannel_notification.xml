@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@drawable/view_channel_notification_bg" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:gravity="center_vertical" android:id="@id/fl_icon_container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center" android:id="@id/iv_icon" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:scaleType="fitXY" />
+        <ImageView android:layout_gravity="center" android:id="@id/iv_owner" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:src="@drawable/general_icon_im_notification_state_owner_small" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/font_size_42" android:textColor="@color/white_0_8" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x30" android:maxWidth="@dimen/x460" android:singleLine="true" />
+    <TextView android:textSize="@dimen/font_size_42" android:textColor="@color/white_0_8" android:gravity="center_vertical" android:id="@id/tv_say" android:layout_width="wrap_content" android:layout_height="@dimen/im_notification_user_icon_size" android:layout_marginLeft="@dimen/x30" android:text="@string/channel_saying" />
+    <ImageView android:gravity="center_vertical" android:id="@id/iv_hint_state" android:visibility="gone" android:layout_width="@dimen/x82" android:layout_height="@dimen/x82" android:src="@drawable/general_icon_im_notification_state_online_small" android:scaleType="center" />
+</LinearLayout>

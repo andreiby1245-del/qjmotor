@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background" android:paddingTop="@dimen/x10" android:paddingBottom="@dimen/x10">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/seekbar_bg" />
+        </shape>
+    </item>
+    <item android:id="@android:id/secondaryProgress" android:paddingTop="@dimen/x10" android:paddingBottom="@dimen/x10">
+        <clip>
+            <shape android:shape="rectangle">
+                <solid android:color="@color/seekbar_secondary_progress" />
+            </shape>
+        </clip>
+    </item>
+    <item android:id="@android:id/progress" android:paddingTop="@dimen/x10" android:paddingBottom="@dimen/x10">
+        <clip>
+            <shape android:shape="rectangle">
+                <solid android:color="@color/seekbar_progress" />
+            </shape>
+        </clip>
+    </item>
+</layer-list>

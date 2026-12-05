@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_top" android:paddingLeft="@dimen/x22" android:paddingRight="@dimen/x22" android:layout_width="match_parent" android:layout_height="@dimen/x66">
+        <net.easyconn.carman.navi.driver.view.child.NavigationGpsSatelliteView android:id="@id/gps_view" android:layout_width="@dimen/x100" android:layout_height="@dimen/x48" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_cross_parent" android:paddingLeft="@dimen/x30" android:paddingRight="@dimen/x30" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/iv_next_cross_icon" android:padding="@dimen/x30" android:layout_width="@dimen/driver_navigation_info_port_height" android:layout_height="match_parent" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView android:textColor="@color/white" android:id="@id/tv_next_cross_distance" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" />
+            <TextView android:textSize="24.0dp" android:textStyle="bold" android:textColor="@android:color/white" android:id="@id/tv_next_road_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:includeFontPadding="false" />
+        </LinearLayout>
+    </LinearLayout>
+</merge>

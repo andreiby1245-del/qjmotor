@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="12.0dp" android:textColor="@color/c_t3" android:gravity="center" android:id="@id/img_dot_gosetting" android:background="@drawable/permission_tosetting" android:layout_width="106.0dp" android:layout_height="26.0dp" android:text="@string/to_setting" />
+</LinearLayout>

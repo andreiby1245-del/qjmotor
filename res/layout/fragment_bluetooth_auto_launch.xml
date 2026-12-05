@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/all_layout_bg" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <net.easyconn.carman.common.view.CommonTitleView android:id="@id/ctv_title" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height" />
+    <RelativeLayout android:layout_gravity="center" android:background="@drawable/system_card_state_normal" android:paddingLeft="@dimen/card_left_right_margin_54" android:paddingRight="@dimen/card_left_right_margin_54" android:layout_width="match_parent" android:layout_height="@dimen/x192" android:layout_marginTop="@dimen/x24">
+        <CheckBox android:id="@id/cb_auto_launch_toggle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@drawable/bluetooth_auto_launch_toggle" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/connect_car_bluetooth_auto_launch" android:layout_toLeftOf="@id/cb_auto_launch_toggle" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <RelativeLayout android:background="@color/all_card_bg" android:paddingLeft="@dimen/card_left_right_margin_54" android:paddingRight="@dimen/card_left_right_margin_54" android:layout_width="match_parent" android:layout_height="@dimen/x192" android:layout_marginTop="@dimen/x12">
+        <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bluetooth_device" android:layout_centerVertical="true" />
+        <TextView android:textColor="@color/all_text_blue" android:id="@id/tv_setting_bluetooth" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting_bluetooth" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <RelativeLayout android:background="@color/all_card_bg" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <ListView android:id="@id/list_view" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:listSelector="@color/transparent" android:divider="@color/transparent" android:dividerHeight="0.0dp" />
+        <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/white" android:gravity="center_horizontal" android:id="@id/tv_hint" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/x100" />
+    </RelativeLayout>
+</LinearLayout>

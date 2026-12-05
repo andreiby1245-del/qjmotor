@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <net.easyconn.carman.common.view.CommonTitleView android:id="@id/ctv_title" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height" />
+    <com.amap.api.maps.MapView android:id="@id/tmv_map" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/ctv_title" />
+    <RelativeLayout android:id="@id/rl_status_view" android:background="@drawable/find_car_bg" android:paddingLeft="@dimen/card_left_right_margin_54" android:paddingRight="@dimen/card_left_right_margin_54" android:layout_width="@dimen/x1080" android:layout_height="@dimen/x168" android:layout_below="@id/ctv_title" android:layout_centerHorizontal="true">
+        <TextView android:textSize="@dimen/x48" android:textColor="@color/black" android:id="@id/tv_distance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x48" android:includeFontPadding="false" />
+        <TextView android:textSize="@dimen/x54" android:textColor="@color/black" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x48" android:layout_alignParentRight="true" />
+        <TextView android:textSize="@dimen/x42" android:textColor="@color/black_0_8" android:id="@id/tv_desc" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x27" android:text="@string/find_car_no_location_desc" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_zoom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/common_view_min_margin" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+        <ImageView android:id="@id/iv_zoom_in" android:layout_width="@dimen/map_item_icon_width" android:layout_height="@dimen/map_item_icon_height" android:src="@drawable/general_icon_light_zoom_in" />
+        <ImageView android:id="@id/iv_zoom_out" android:layout_width="@dimen/map_item_icon_width" android:layout_height="@dimen/map_item_icon_height" android:layout_marginTop="@dimen/x4" android:src="@drawable/general_icon_light_zoom_out" />
+    </LinearLayout>
+    <ImageView android:id="@id/iv_location" android:layout_width="@dimen/map_item_icon_width" android:layout_height="@dimen/map_item_icon_width" android:layout_marginLeft="@dimen/common_view_min_margin" android:src="@drawable/general_icon_light_location" />
+    <RelativeLayout android:id="@id/rl_display_parent" android:background="@color/white" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/general_map_poi_display_height" android:layout_alignParentBottom="true">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginLeft="@dimen/card_left_right_margin_54" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/font_size_x56" android:textStyle="bold" android:textColor="#000000" android:ellipsize="end" android:id="@id/tv_address_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:lineSpacingExtra="@dimen/x8" />
+                <TextView android:textSize="@dimen/font_size_x36" android:textColor="#8f8f8f" android:ellipsize="end" android:id="@id/tv_district" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" />
+            </LinearLayout>
+            <View android:layout_gravity="center" android:layout_height="@dimen/x160" style="@style/general_port_line_1px" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_set_position" android:layout_width="@dimen/x300" android:layout_height="match_parent">
+                <TextView android:textSize="@dimen/x48" android:textColor="#1ea0ff" android:gravity="center" android:id="@id/tv_set_position" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/find_car_set_location" android:maxLines="2" />
+            </LinearLayout>
+        </LinearLayout>
+        <View android:background="#44000000" android:layout_width="match_parent" android:layout_height="@dimen/x2" />
+    </RelativeLayout>
+</RelativeLayout>

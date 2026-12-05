@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/page_bg_gray" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:background="@drawable/shape_light_set_bg" android:layout_width="match_parent" android:layout_height="430.0dp" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:id="@id/status_bar" android:background="@color/transparent_moto" android:layout_width="match_parent" android:layout_height="@dimen/dp_0" />
+        <RelativeLayout android:gravity="center_vertical" android:id="@id/rl_title" android:background="@color/transparent_moto" android:layout_width="match_parent" android:layout_height="?actionBarSize">
+            <ImageView android:id="@id/image_back" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_title_back" android:scaleType="centerInside" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+            <TextView android:textStyle="bold" android:id="@id/ac_motor_introduce_title_text" android:text="灯光设置" android:layout_centerInParent="true" style="@style/font_color_bold_big" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:background="@drawable/shape_region_bg_radius_12" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginHorizontal="12.0dp">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_projector_lights" android:visibility="gone" android:layout_width="match_parent" android:layout_height="56.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal">
+                <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="投影灯" android:layout_weight="1.0" />
+                <androidx.appcompat.widget.SwitchCompat android:id="@id/switch_projector_lights" android:layout_width="wrap_content" android:layout_height="wrap_content" android:thumb="@drawable/selector_switch_thumb" app:track="@drawable/selector_switch_truck" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_atmosphere_lights" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <View android:background="@color/_0c0000" android:layout_width="match_parent" android:layout_height="0.8000001dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" android:layout_marginBottom="8.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal">
+                    <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="氛围灯" android:layout_weight="1.0" />
+                    <androidx.appcompat.widget.SwitchCompat android:id="@id/switch_atmosphere_lights" android:layout_width="wrap_content" android:layout_height="wrap_content" android:thumb="@drawable/selector_switch_thumb" app:track="@drawable/selector_switch_truck" />
+                </LinearLayout>
+                <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:padding="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/common_marginVertical" android:layout_marginHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/region_bg_gray" app:cornerRadius="8.0dp" app:cornerType="rounderAll">
+                    <TextView android:text="模式" style="@style/font_color_regular" />
+                    <RadioGroup android:orientation="horizontal" android:id="@id/radioGroup" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp">
+                        <RadioButton android:theme="@style/ChessTheme" android:textColor="@color/font_bold" android:id="@id/radioBtn_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="长亮" android:layout_weight="1.0" />
+                        <RadioButton android:theme="@style/ChessTheme" android:textColor="@color/font_bold" android:id="@id/radioBtn_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="呼吸" android:layout_weight="1.0" />
+                        <RadioButton android:theme="@style/ChessTheme" android:textColor="@color/font_bold" android:id="@id/radioBtn_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="流水" android:layout_weight="1.0" />
+                        <RadioButton android:theme="@style/ChessTheme" android:textColor="@color/font_bold" android:id="@id/radioBtn_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="闪烁" android:layout_weight="1.0" />
+                    </RadioGroup>
+                    <View android:background="@color/_0c0000" android:layout_width="match_parent" android:layout_height="0.8000001dp" />
+                    <TextView android:layout_marginTop="12.0dp" android:text="亮度" style="@style/font_color_regular" />
+                    <LinearLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+                        <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_light_set_low" app:tint="@color/font_bold" />
+                        <SeekBar android:id="@id/seekBar" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxHeight="2.0dp" android:max="10" android:progress="0" android:progressDrawable="@drawable/seekbar_sense" android:minHeight="2.0dp" android:thumb="@drawable/shape_seek_point" android:layout_weight="1.0" android:splitTrack="false" android:layout_marginHorizontal="16.0dp" />
+                        <ImageView android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_light_set_height" app:tint="@color/font_bold" />
+                    </LinearLayout>
+                </com.qianjiang.baselib.customview.CustomLinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_lights_delay" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/common_marginVertical">
+                    <View android:background="@color/_0c0000" android:layout_width="match_parent" android:layout_height="0.8000001dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="56.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal">
+                        <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="大灯延时关闭" android:layout_weight="1.0" />
+                        <androidx.appcompat.widget.SwitchCompat android:id="@id/switch_lights_delay" android:layout_width="wrap_content" android:layout_height="wrap_content" android:thumb="@drawable/selector_switch_thumb" app:track="@drawable/selector_switch_truck" />
+                    </LinearLayout>
+                    <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:padding="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/region_bg_gray" app:cornerRadius="8.0dp" app:cornerType="rounderAll">
+                        <RadioGroup android:orientation="horizontal" android:id="@id/radioGroup_delay" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <RadioButton android:theme="@style/ChessTheme" android:textColor="@color/font_bold" android:id="@id/radioBtn_delay_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="10s" android:layout_weight="1.0" />
+                            <RadioButton android:theme="@style/ChessTheme" android:textColor="@color/font_bold" android:id="@id/radioBtn_delay_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20s" android:layout_weight="1.0" />
+                            <RadioButton android:theme="@style/ChessTheme" android:textColor="@color/font_bold" android:id="@id/radioBtn_delay_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="30s" android:layout_weight="1.0" />
+                        </RadioGroup>
+                    </com.qianjiang.baselib.customview.CustomLinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_light_auto" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <View android:background="@color/_0c0000" android:layout_width="match_parent" android:layout_height="0.8000001dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="56.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal">
+                        <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="自动大灯" android:layout_weight="1.0" />
+                        <androidx.appcompat.widget.SwitchCompat android:id="@id/switch_lights_auto" android:layout_width="wrap_content" android:layout_height="wrap_content" android:thumb="@drawable/selector_switch_thumb" app:track="@drawable/selector_switch_truck" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_turn_light_auto" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <View android:background="@color/_0c0000" android:layout_width="match_parent" android:layout_height="0.8000001dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="56.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal">
+                        <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="自动转向灯" android:layout_weight="1.0" />
+                        <androidx.appcompat.widget.SwitchCompat android:id="@id/switch_turn_lights_auto" android:layout_width="wrap_content" android:layout_height="wrap_content" android:thumb="@drawable/selector_switch_thumb" app:track="@drawable/selector_switch_truck" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

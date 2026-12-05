@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:background="@color/dark_black" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_list" android:paddingLeft="0.5dp" android:paddingRight="0.5dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <TextView android:textSize="20.0sp" android:gravity="center" android:id="@id/tv_empty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/no_file" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center_vertical" android:id="@id/bottom_layout" android:background="@drawable/bsdz_selector_bg_enable" android:visibility="gone" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginBottom="1.0dp">
+        <ImageButton android:id="@id/btn_download" android:background="@null" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="40.0dp" android:src="@drawable/bsdz_download" android:layout_weight="1.0" />
+        <ImageButton android:id="@id/btn_delete" android:background="@null" android:layout_width="0.0dp" android:layout_height="40.0dp" android:src="@drawable/bsdz_delete" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:background="@android:color/black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/t_4" android:textColor="@color/c_t1" android:id="@id/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.0" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textSize="@dimen/t_4" android:textColor="@color/c_t2" android:id="@id/tag_bar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/bar" android:layout_marginStart="4.0dp" app:layout_constraintBaseline_toBaselineOf="@id/text" app:layout_constraintStart_toEndOf="@id/text" />
+</merge>

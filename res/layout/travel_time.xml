@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_bottom" android:layout_width="match_parent" android:layout_height="270.0dp" android:layout_alignParentBottom="true">
+        <LinearLayout android:orientation="horizontal" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+            <RelativeLayout android:id="@id/rl_curday" android:background="@drawable/corner_blue" android:paddingLeft="7.0dp" android:paddingRight="7.0dp" android:layout_width="0.0dp" android:layout_height="30.0dp" android:layout_weight="1.0">
+                <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                    <TextView android:textSize="@dimen/small_size_14" android:textColor="@color/white" android:id="@id/tv_curdate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="11月11日" />
+                    <TextView android:textSize="@dimen/small_size_12" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="今天" android:layout_toRightOf="@id/tv_curdate" android:layout_alignBottom="@id/tv_curdate" />
+                </RelativeLayout>
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rl_nextday" android:background="@drawable/corner_gray" android:paddingLeft="7.0dp" android:paddingRight="7.0dp" android:layout_width="0.0dp" android:layout_height="30.0dp" android:layout_marginLeft="30.0dp" android:layout_weight="1.0">
+                <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                    <TextView android:textColor="@color/white" android:id="@id/tv_nextdate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="11月11日" />
+                    <TextView android:textSize="@dimen/small_size_12" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="明天" android:layout_toRightOf="@id/tv_nextdate" android:layout_alignBottom="@id/tv_nextdate" />
+                </RelativeLayout>
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rl_next_next_day" android:background="@drawable/corner_gray" android:paddingLeft="7.0dp" android:paddingRight="7.0dp" android:layout_width="0.0dp" android:layout_height="30.0dp" android:layout_marginLeft="30.0dp" android:layout_weight="1.0">
+                <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                    <TextView android:textColor="@color/white" android:id="@id/tv_next_next_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="11月11日" />
+                    <TextView android:textSize="@dimen/small_size_12" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="3.0dp" android:text="后天" android:layout_toRightOf="@id/tv_next_next_date" android:layout_alignBottom="@id/tv_next_next_date" />
+                </RelativeLayout>
+            </RelativeLayout>
+        </LinearLayout>
+        <RelativeLayout android:id="@id/rl_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="60.0dp">
+            <TextView android:textSize="@dimen/middle_size_16" android:textColor="@color/black_text" android:id="@id/tv_chufatime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="出发时间" />
+            <TextView android:textSize="@dimen/middle_size_16" android:textColor="@color/black_text" android:id="@id/tv_startoff_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:layout_below="@id/tv_chufatime" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignTop="@id/rl_1" android:layout_centerHorizontal="true">
+            <TextView android:textSize="@dimen/middle_size_16" android:textColor="@color/black_text" android:id="@id/tv_arrivetime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="到达时间" />
+            <TextView android:textSize="@dimen/big_size_24" android:textColor="@color/blue_speed_text" android:id="@id/tv_arrive_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:layout_below="@id/tv_arrivetime" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="15.0dp" android:layout_alignTop="@id/rl_1" android:layout_alignParentRight="true">
+            <TextView android:textSize="@dimen/middle_size_16" android:textColor="@color/black_text" android:id="@id/tv_alllength" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="总里程" android:layout_centerHorizontal="true" />
+            <RelativeLayout android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/tv_alllength" android:layout_centerHorizontal="true">
+                <TextView android:textSize="@dimen/middle_size_16" android:textColor="@color/black_text" android:id="@id/tv_length" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" />
+                <TextView android:textSize="@dimen/small_size_12" android:textColor="@color/black_text" android:id="@id/tv_length_danwei" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="1.0dp" android:text="公里" android:layout_toRightOf="@id/tv_length" android:layout_alignBottom="@id/tv_length" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <com.eryanet.ite.navi.view.BarChartView android:id="@id/bar_chart_View" android:layout_width="match_parent" android:layout_height="150.0dp" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</LinearLayout>

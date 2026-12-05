@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/dialog_ble_base_bg" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <TextView android:id="@id/tv_title" android:background="@drawable/dialog_ble_base_bg" android:layout_width="match_parent" android:layout_height="@dimen/x190" android:text="@string/wrc_software_ota" style="@style/dialog_ble_base_title" />
+        <View android:background="@color/one_pixel_divider" android:layout_width="match_parent" android:layout_height="@dimen/x3" />
+        <ScrollView android:id="@id/sv_content" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/music_list_name" android:id="@id/tv_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/y40" android:layout_marginTop="@dimen/x20" android:layout_marginRight="@dimen/y40" android:layout_marginBottom="@dimen/x20" />
+        </ScrollView>
+    </LinearLayout>
+    <RelativeLayout android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="@dimen/x190">
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_two" android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView android:id="@id/tv_cancel" android:background="@drawable/theme_phone_dialog_base_cancel_bg" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/wrc_action_cancel" android:layout_weight="1.0" style="@style/dialog_ble_base_action" />
+            <TextView android:id="@id/tv_enter" android:background="@drawable/theme_phone_dialog_base_ensure_bg" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/wrc_action_enter" android:layout_weight="1.0" style="@style/dialog_ble_base_action" />
+        </LinearLayout>
+        <TextView android:id="@id/tv_one" android:background="@drawable/theme_phone_dialog_base_ensure_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/wrc_action_enter" style="@style/dialog_ble_base_action" />
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/space" android:layout_width="0.0dp" android:layout_height="match_parent" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_name" android:layout_width="wrap_content" android:layout_height="match_parent">
+        <TextView android:textSize="@dimen/t_8" android:textStyle="bold" android:textColor="@color/c_t20" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+    </LinearLayout>
+    <ImageView android:id="@id/icon" android:visibility="gone" android:layout_width="80.0dp" android:layout_height="80.0dp" android:src="@drawable/icon_phone_packed_up" android:layout_alignParentTop="true" android:layout_alignParentEnd="true" />
+</merge>

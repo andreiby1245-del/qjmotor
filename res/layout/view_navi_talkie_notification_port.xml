@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/ll_root" android:padding="@dimen/x12" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="center" android:id="@id/fl_icon_container" android:layout_width="@dimen/x110" android:layout_height="@dimen/x110">
+        <ImageView android:layout_gravity="center" android:id="@id/iv_icon" android:layout_width="@dimen/x110" android:layout_height="@dimen/x110" android:scaleType="fitXY" />
+        <ImageView android:layout_gravity="center" android:id="@id/iv_owner" android:layout_width="@dimen/x110" android:layout_height="@dimen/x110" android:src="@drawable/general_icon_im_notification_state_owner_small" />
+    </FrameLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_info_container" android:paddingLeft="@dimen/x8" android:paddingRight="@dimen/x8" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="8.0dp" android:gravity="center" android:id="@id/tv_name" android:layout_width="match_parent" android:layout_height="match_parent" android:text="照妖镜" android:singleLine="true" />
+        <ImageView android:id="@id/iv_hint_state" android:visibility="gone" android:layout_width="@dimen/x82" android:layout_height="@dimen/x82" android:src="@drawable/general_icon_im_notification_state_online_small" android:scaleType="center" />
+    </LinearLayout>
+</LinearLayout>

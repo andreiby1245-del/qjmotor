@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <shape>
+            <solid android:color="@color/C_SpecialButton_Bg2" />
+            <corners android:radius="@dimen/R_1" />
+        </shape>
+    </item>
+    <item android:state_selected="false" android:state_pressed="false">
+        <shape>
+            <solid android:color="@color/P_Button_Bg" />
+            <corners android:radius="@dimen/R_1" />
+        </shape>
+    </item>
+    <item android:state_selected="false" android:state_pressed="true">
+        <shape>
+            <solid android:color="@color/P_Button_Down" />
+            <corners android:radius="@dimen/R_1" />
+        </shape>
+    </item>
+</selector>

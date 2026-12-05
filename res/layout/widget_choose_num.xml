@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/shape_border_dcdde5_radius_12" android:layout_width="match_parent" android:layout_height="24.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/widget_choose_number_cut" android:layout_width="24.0dp" android:layout_height="match_parent" android:src="@drawable/ic_cut_able" android:scaleType="centerInside" />
+    <View android:background="@color/_dcdde5" android:layout_width="1.0dp" android:layout_height="match_parent" />
+    <TextView android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/widget_choose_number_number" android:layout_width="24.0dp" style="@style/font_color_bold" />
+    <View android:background="@color/_dcdde5" android:layout_width="1.0dp" android:layout_height="match_parent" />
+    <ImageView android:id="@id/widget_choose_number_add" android:layout_width="24.0dp" android:layout_height="match_parent" android:src="@drawable/ic_add_able" android:scaleType="centerInside" />
+</LinearLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.common.base.mirror.LayerStandardTitleView android:id="@id/title_view" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:titleName="@string/setting_fps" />
+    <TextView android:textSize="@dimen/t_4" android:textColor="@color/c_navy_w" android:gravity="center_vertical" android:id="@id/tv_fps_desc" android:background="@color/c_w_bg" android:layout_width="match_parent" android:layout_height="32.0dp" android:text="@string/max_60_desc" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/title_view" />
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_function" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/tv_fps_desc">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item_fps_30" android:background="@drawable/theme_selector_mirror_music_item" android:paddingLeft="20.0dp" android:layout_width="match_parent" android:layout_height="@dimen/L_1">
+            <TextView android:textSize="@dimen/t_2" android:textColor="@color/c_t1" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_fps_30" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="30帧" android:singleLine="true" android:layout_weight="1.0" />
+            <ImageView android:id="@id/switch_fps_30" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" android:src="@drawable/theme_ivi_personal_setting_selected" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item_fps_60" android:background="@drawable/theme_selector_mirror_music_item" android:paddingLeft="20.0dp" android:layout_width="match_parent" android:layout_height="@dimen/L_1" android:layout_marginTop="10.0dp">
+            <TextView android:textSize="@dimen/t_2" android:textColor="@color/c_t1" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_fps_60" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="60帧" android:singleLine="true" android:layout_weight="1.0" />
+            <ImageView android:id="@id/switch_fps_60" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp" android:src="@drawable/theme_ivi_personal_setting_selected" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

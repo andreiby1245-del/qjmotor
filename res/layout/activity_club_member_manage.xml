@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_gray" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/title" android:background="@color/transparent_moto" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="" app:line_Gone="true" />
+    <net.lucode.hackware.magicindicator.MagicIndicator android:id="@id/indicator" android:layout_width="match_parent" android:layout_height="38.0dp" />
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/vp" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" />
+</LinearLayout>

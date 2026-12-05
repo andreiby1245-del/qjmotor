@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:background="@color/black" android:layout_width="match_parent" android:layout_height="?actionBarSize">
+        <ImageView android:id="@id/ac_material_video_detail_return" android:layout_width="50.0dp" android:layout_height="match_parent" android:src="@drawable/ic_title_back_white" android:scaleType="centerInside" />
+        <ImageView android:id="@id/ac_material_video_detail_close" android:layout_width="@dimen/dp_50" android:layout_height="match_parent" android:src="@drawable/ic_title_right_close" android:scaleType="centerInside" android:layout_centerVertical="true" android:layout_alignParentEnd="true" app:tint="@color/com_white" />
+        <ImageView android:id="@id/ac_material_video_detail_more" android:layout_width="50.0dp" android:layout_height="match_parent" android:src="@drawable/ic_title_operate" android:scaleType="centerInside" android:layout_toStartOf="@id/ac_material_video_detail_close" />
+    </RelativeLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/ac_material_video_detail_vp" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <RelativeLayout android:id="@id/ac_material_video_detail_tip_rl" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:id="@id/ac_material_video_detail_tip_rl_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_tips_scroll_play" android:layout_centerInParent="true" />
+            <TextView android:textColor="@color/always_white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" android:text="滑动切换查看视频" android:layout_below="@id/ac_material_video_detail_tip_rl_image" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+    </FrameLayout>
+</LinearLayout>

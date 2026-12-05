@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:banner="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/head_community_recommend_banner_rl" android:visibility="gone" android:layout_width="match_parent" android:layout_height="193.0dp">
+        <com.youth.banner.Banner android:id="@id/head_community_recommend_banner" android:layout_width="match_parent" android:layout_height="193.0dp" />
+        <com.youth.banner.indicator.DrawableIndicator android:id="@id/head_community_recommend_indicator" android:layout_width="16.0dp" android:layout_height="3.0dp" android:layout_marginBottom="16.0dp" android:layout_alignParentBottom="true" android:layout_marginEnd="32.0dp" android:layout_alignParentEnd="true" banner:normal_drawable="@drawable/ic_indicator_normal_2" banner:selected_drawable="@drawable/ic_indicator_selected_2" />
+    </RelativeLayout>
+    <HorizontalScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:id="@id/head_community_recommend_king" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" android:layout_marginStart="8.0dp" android:layout_marginEnd="7.0dp" />
+    </HorizontalScrollView>
+</LinearLayout>

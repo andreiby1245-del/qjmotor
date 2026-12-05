@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_white" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_electronic_fence_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="电子围栏" app:layout_constraintTop_toTopOf="parent" app:right_text="保存" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <View android:id="@id/temp" android:layout_width="wrap_content" android:layout_height="270.0dp" android:layout_alignParentBottom="true" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/temp">
+            <com.amap.api.maps.MapView android:id="@id/ac_electronic_fence_mapView" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <ImageView android:id="@id/ac_electronic_fence_location" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="50.0dp" android:src="@drawable/ic_map_motor" android:layout_alignParentBottom="true" android:layout_marginEnd="@dimen/dp_10" android:layout_alignParentEnd="true" />
+            <com.qianjiang.baselib.customview.CustomLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ac_electronic_fence_tip_ll" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" android:paddingHorizontal="@dimen/common_marginHorizontal" android:paddingVertical="8.0dp" app:bgColor="@color/_fee6e8" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_condition_project_fault" />
+                <TextView android:textSize="@dimen/font_small" android:textColor="@color/_d7000f" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="您还未设置过电子围栏，设置后保存即可创建电子围栏" android:layout_weight="1.0" android:layout_marginStart="6.0dp" />
+                <ImageView android:id="@id/ac_electronic_fence_tip_close" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/icon_edit_delete" android:scaleType="centerInside" app:tint="@color/com_white" />
+            </com.qianjiang.baselib.customview.CustomLinearLayout>
+        </RelativeLayout>
+        <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:id="@id/bottomView" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:paddingHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/page_bg_white" app:cornerRadius="24.0dp" app:cornerType="rounderTopAll">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical">
+                <TextView android:textStyle="bold" android:text="开启电子围栏" android:lines="1" android:layout_weight="1.0" style="@style/font_color_bold_big" />
+                <androidx.appcompat.widget.SwitchCompat android:id="@id/ac_electric_fence_switch" android:layout_width="wrap_content" android:layout_height="24.0dp" android:thumb="@drawable/selector_switch_thumb" android:switchMinWidth="@dimen/dp_50" app:track="@drawable/selector_switch_truck" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+                <TextView android:text="围栏半径" android:lines="1" android:layout_weight="1.0" style="@style/font_color_bold" />
+                <TextView android:id="@id/ac_electric_fence_radius" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical">
+                <TextView android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="小" />
+                <SeekBar android:id="@id/ac_electric_fence_seekBar" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxHeight="4.0dp" android:max="295" android:progress="0" android:progressDrawable="@drawable/seekbar_sense" android:minHeight="4.0dp" android:thumb="@drawable/shape_seek_point" android:layout_weight="1.0" android:splitTrack="false" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+                <TextView android:textSize="@dimen/font_pro" android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="大" />
+            </LinearLayout>
+            <com.qianjiang.baselib.customview.CustomLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ac_electric_fence_address_ll" android:layout_width="match_parent" android:layout_height="@dimen/dp_44" android:layout_marginTop="16.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/region_bg_gray" app:cornerRadius="8.0dp" app:cornerType="rounderAll">
+                <TextView android:gravity="left|center" android:text="围栏中心" style="@style/font_color_bold" />
+                <TextView android:textColorHint="@color/font_light" android:gravity="right" android:id="@id/ac_electric_fence_address" android:layout_width="0.0dp" android:hint="请选择中心" android:layout_weight="1.0" android:layout_marginStart="12.0dp" style="@style/font_color_bold_small" />
+            </com.qianjiang.baselib.customview.CustomLinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="44.0dp">
+                <TextView android:textColor="@color/font_bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="重复" android:layout_weight="1.0" />
+                <TextView android:textColor="@color/font_regular" android:id="@id/ac_electric_fence_repeat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="请选择" android:drawableEnd="@drawable/ic_gray_arrow_right" />
+            </LinearLayout>
+            <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/dp_44" android:layout_marginBottom="@dimen/dp_20" android:paddingHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/region_bg_gray" app:cornerRadius="8.0dp" app:cornerType="rounderAll">
+                <TextView android:textColorHint="@color/font_light" android:gravity="left|center" android:id="@id/ac_electric_fence_start" android:layout_width="0.0dp" android:layout_height="match_parent" android:hint="选择生效时间" android:layout_weight="1.0" style="@style/font_color_bold" />
+                <TextView android:text="至" style="@style/font_color_bold_small" />
+                <TextView android:textColorHint="@color/font_light" android:gravity="right|center" android:id="@id/ac_electric_fence_end" android:layout_width="0.0dp" android:layout_height="match_parent" android:hint="选择结束时间" android:layout_weight="1.0" android:paddingStart="@dimen/dp_20" style="@style/font_color_bold" />
+            </com.qianjiang.baselib.customview.CustomLinearLayout>
+        </com.qianjiang.baselib.customview.CustomLinearLayout>
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_com_web_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="88.0dp" />
+    <ProgressBar android:id="@id/ac_com_web_pb" android:layout_width="match_parent" android:layout_height="@dimen/dp_1" android:progressTint="@color/text_green" style="@android:style/Widget.ProgressBar.Horizontal" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.qianjiang.ranyoumotorcycle.widget.AutoSizeWebView android:id="@id/ac_com_web_webView" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" android:hardwareAccelerated="true" />
+        <ImageView android:id="@id/ac_com_web_empty" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_web_empty" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_title_parent" style="@style/title_view_style">
+        <ImageView android:id="@id/iv_back" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:src="@drawable/common_back_selector" android:scaleType="centerInside" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/general_title_font_size" android:textStyle="bold" android:textColor="@android:color/white" android:ellipsize="end" android:gravity="center" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_view_min_margin" android:layout_marginRight="@dimen/common_view_min_margin" android:layout_below="@id/rl_title_parent" android:layout_alignParentRight="true">
+        <net.easyconn.carman.navi.driver.view.common.MapZoomControllerView android:id="@id/zoom_controller_view" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <net.easyconn.carman.navi.driver.view.common.MapSingleLocationView android:id="@id/location_view" android:layout_width="@dimen/map_item_icon_width" android:layout_height="@dimen/map_item_icon_height" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/rl_animator_parent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <FrameLayout android:id="@id/fl_toggle" android:layout_width="wrap_content" android:layout_height="@dimen/x88" android:layout_centerHorizontal="true">
+            <ImageView android:layout_gravity="center" android:id="@id/iv_toggle" android:layout_width="@dimen/x88" android:layout_height="@dimen/x88" android:scaleType="center" />
+        </FrameLayout>
+        <View android:id="@id/line" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_below="@id/fl_toggle" />
+        <RelativeLayout android:id="@id/rl_result_parent" android:layout_width="match_parent" android:layout_height="@dimen/x720" android:layout_below="@id/line">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/result_view" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <net.easyconn.carman.navi.driver.view.common.MapPoiDisplayView android:id="@id/poi_display_view" android:layout_width="match_parent" android:layout_height="@dimen/general_map_poi_display_height" android:layout_alignParentBottom="true" />
+</RelativeLayout>

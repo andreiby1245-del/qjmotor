@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:background="@color/all_layout_bg" android:paddingLeft="@dimen/card_left_right_margin_54" android:paddingRight="@dimen/card_left_right_margin_54" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x100" android:layout_marginBottom="@dimen/x30" android:src="@drawable/foot_mark_trophy" />
+    <TextView android:textColor="@color/alpha_white" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:text="@string/my_trophy" style="@style/foot_mark_ranking_item_tv" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout style="@style/foot_mark_ranking_parent">
+            <ImageView android:src="@drawable/foot_mark_mileage" style="@style/foot_mark_ranking_item_iv" />
+            <TextView android:id="@id/tv_mileage" style="@style/foot_mark_ranking_item_number_tv" />
+            <TextView android:text="@string/km" style="@style/foot_mark_ranking_item_tv" />
+        </LinearLayout>
+        <LinearLayout style="@style/foot_mark_ranking_parent">
+            <ImageView android:src="@drawable/foot_mark_navigation_count" style="@style/foot_mark_ranking_item_iv" />
+            <TextView android:id="@id/tv_navigation_count" style="@style/foot_mark_ranking_item_number_tv" />
+            <TextView android:text="@string/navigation" style="@style/foot_mark_ranking_item_tv" />
+        </LinearLayout>
+        <LinearLayout style="@style/foot_mark_ranking_parent">
+            <ImageView android:src="@drawable/foot_mark_city" style="@style/foot_mark_ranking_item_iv" />
+            <TextView android:id="@id/tv_city_number" style="@style/foot_mark_ranking_item_number_tv" />
+            <TextView android:text="@string/city" style="@style/foot_mark_ranking_item_tv" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

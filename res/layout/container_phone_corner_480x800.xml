@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/container_phone_corner" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:background="@mipmap/pic_box_1" android:layout_width="match_parent" android:layout_height="78.0px" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/layout_status" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:id="@id/iv_calling" android:background="@mipmap/pic_call" android:layout_width="62.0px" android:layout_height="62.0px" android:layout_marginLeft="10.0px" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <TextView android:textSize="26.0px" android:textColor="#ffffff" android:id="@id/tv_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="15.0px" android:text="未知" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/iv_calling" app:layout_constraintRight_toLeftOf="@id/tv_status" app:layout_constraintTop_toTopOf="parent" />
+            <TextView android:textSize="24.0px" android:textColor="#52fcb8" android:id="@id/tv_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="17.0px" android:text="去电" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <ImageView android:id="@id/callTypeIV" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <TextView android:id="@id/tv_number" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_root" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@drawable/theme_phone_dialog_base_bg" android:layout_width="@dimen/x972" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+        <RelativeLayout android:id="@id/rl_textchat_copy" android:layout_width="@dimen/x972" android:layout_height="@dimen/y192">
+            <ImageView android:id="@id/iv_copy" android:layout_width="@dimen/x90" android:layout_height="@dimen/x90" android:layout_margin="@dimen/x48" android:src="@drawable/icon_popup_tick_picture" />
+            <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/tv_textchat_copy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tpl_camera" android:layout_toRightOf="@id/iv_copy" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <View android:id="@id/v_blank" android:background="@color/text_chat_pop_window_devider" android:layout_width="@dimen/x972" android:layout_height="@dimen/y1" android:layout_below="@id/rl_textchat_copy" />
+        <RelativeLayout android:id="@id/rl_textchat_del" android:layout_width="@dimen/x972" android:layout_height="@dimen/y192" android:layout_below="@id/v_blank">
+            <ImageView android:id="@id/iv_pop_window_del" android:layout_width="@dimen/x90" android:layout_height="@dimen/x90" android:layout_margin="@dimen/x48" android:src="@drawable/icon_popup_select_picture" />
+            <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/tv_textchat_del" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tpl_picture" android:layout_toRightOf="@id/iv_pop_window_del" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

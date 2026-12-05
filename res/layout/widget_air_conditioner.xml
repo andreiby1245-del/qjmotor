@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:background="@drawable/theme_bg_split_screen_block" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/widget_a_c" android:background="@drawable/panel_switch_but_bg" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/panel_a_c_icon" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/widget_air_power" app:layout_constraintHorizontal_chainStyle="spread" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/widget_air_power" android:background="@drawable/panel_air_power_bg" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/panel_air_power_icon" app:layout_constraintEnd_toStartOf="@id/widget_air_in_loop" app:layout_constraintStart_toEndOf="@id/widget_a_c" app:layout_constraintTop_toTopOf="@id/widget_a_c" />
+    <ImageView android:id="@id/widget_air_in_loop" android:background="@drawable/panel_switch_but_bg" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/panel_air_circulation_icon" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/widget_air_power" app:layout_constraintTop_toTopOf="@id/widget_a_c" />
+</merge>

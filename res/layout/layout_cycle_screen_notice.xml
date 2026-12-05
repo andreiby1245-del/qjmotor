@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_notice" android:layout_width="60.0dp" android:layout_height="60.0dp" />
+    <TextView android:textSize="@dimen/t_8" android:textColor="@color/c_t9" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_notice" android:background="@drawable/bg_show_notice" android:paddingLeft="12.0dp" android:paddingRight="12.0dp" android:layout_width="wrap_content" android:layout_height="60.0dp" android:minWidth="100.0dp" android:singleLine="true" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" />
+</LinearLayout>

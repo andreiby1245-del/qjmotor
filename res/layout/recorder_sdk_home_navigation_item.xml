@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@color/recorder_sdk_white" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="@dimen/dp_8"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_home_navigation_icon" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" />
+    <com.hjq.shape.view.ShapeTextView android:textSize="@dimen/sp_10" android:id="@id/tv_home_navigation_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_4_5" app:shape_textColor="@color/recorder_sdk_color_010101" />
+</LinearLayout>

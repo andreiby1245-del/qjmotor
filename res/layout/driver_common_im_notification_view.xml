@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/im_notification_shape" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="@dimen/x48" android:layout_marginRight="@dimen/x36" android:layout_centerHorizontal="true">
+        <ImageView android:id="@id/iv_icon" android:layout_width="@dimen/im_notification_user_icon_size" android:layout_height="@dimen/im_notification_user_icon_size" />
+        <RelativeLayout android:gravity="left" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/common_view_min_margin" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/x64" android:textColor="@color/color_text_whiteA" android:id="@id/tv_online" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x4" android:text="@string/on_online" android:singleLine="true" android:layout_alignParentRight="true" />
+            <TextView android:textSize="@dimen/x64" android:textColor="@color/color_text_whiteA" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_toLeftOf="@id/tv_online" />
+        </RelativeLayout>
+    </LinearLayout>
+</RelativeLayout>

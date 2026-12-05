@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_device_icon" android:layout_width="@dimen/x720" android:layout_height="@dimen/x540" android:layout_marginTop="@dimen/x300" android:src="@drawable/scan_device_01" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textColor="@color/color_1EA0FF" android:id="@id/tv_goto_market" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/x42" android:text="@string/wrc_marcket" app:layout_constraintBottom_toTopOf="@id/tv_scan_hint" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" />
+    <TextView android:textSize="@dimen/x42" android:textColor="@color/white_0_6" android:id="@id/tv_scan_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/searing_wrc_hint" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

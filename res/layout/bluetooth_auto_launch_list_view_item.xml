@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/system_card_bg_selector" android:paddingLeft="@dimen/x100" android:paddingRight="@dimen/x100" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View style="@style/general_land_line_1px" />
+    <TextView android:textSize="@dimen/x42" android:textColor="@color/white" android:id="@id/tv_device_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" />
+    <TextView android:textSize="@dimen/x40" android:textColor="@color/white" android:id="@id/tv_bind_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

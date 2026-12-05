@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:background="@drawable/general_icon_im_notification_small_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/fl_icon_container" android:layout_width="@dimen/x142" android:layout_height="match_parent" android:layout_marginLeft="@dimen/x10">
+        <ImageView android:layout_gravity="center" android:id="@id/iv_icon" android:layout_width="@dimen/x110" android:layout_height="@dimen/x110" android:scaleType="fitXY" />
+        <ImageView android:layout_gravity="center" android:id="@id/iv_owner" android:layout_width="@dimen/x110" android:layout_height="@dimen/x110" android:src="@drawable/general_icon_im_notification_state_owner_small" />
+    </FrameLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_info_container" android:layout_width="@dimen/x282" android:layout_height="match_parent" android:layout_marginRight="@dimen/x10">
+        <TextView android:textSize="@dimen/x48" android:textColor="#797c7f" android:ellipsize="none" android:gravity="center" android:id="@id/tv_name" android:layout_width="@dimen/x200" android:layout_height="match_parent" android:maxWidth="@dimen/x200" android:maxLines="2" />
+        <ImageView android:id="@id/iv_hint_state" android:layout_width="@dimen/x82" android:layout_height="@dimen/x82" android:src="@drawable/general_icon_im_notification_state_online_small" android:scaleType="center" />
+    </LinearLayout>
+</LinearLayout>

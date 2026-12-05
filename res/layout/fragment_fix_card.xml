@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/all_layout_bg" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.common.view.CommonTittleStyle1View android:id="@id/tittle_view" android:layout_width="match_parent" android:layout_height="48.0dp" app:style1_gravity="left" app:style1_tittle="@string/setting_fix_card" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="40.0dp">
+        <TextView android:textSize="12.0dp" android:textColor="@color/color_999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="14.0dp" android:text="@string/fix_card_show_order" android:layout_centerVertical="true" />
+        <TextView android:textSize="12.0dp" android:textColor="@color/color_999999" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dp" android:text="@string/drag" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <View android:background="#333333" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rcv_fix" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

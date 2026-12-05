@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/all_layout_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout style="@style/title_view_style">
+        <RelativeLayout android:id="@id/rl_back" android:layout_width="@dimen/all_layout_title_height" android:layout_height="match_parent">
+            <ImageView style="@style/title_back_key_image_view_style" />
+        </RelativeLayout>
+        <TextView android:textSize="@dimen/general_title_font_size" android:textColor="@color/white" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/im_group_notice_title" android:layout_centerInParent="true" />
+        <RelativeLayout android:layout_width="@dimen/y180" android:layout_height="@dimen/x96" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <ImageButton android:id="@id/im_group_edit_notice" android:background="@color/transparent" android:layout_width="@dimen/x64" android:layout_height="@dimen/x64" android:src="@drawable/selector_im_group_notice_edit" android:scaleType="fitXY" android:layout_centerInParent="true" />
+            <Button android:textSize="@dimen/font_size_x40" android:textColor="@color/color_text_whiteA" android:id="@id/btn_publish_notice" android:background="@drawable/im_publish_notice_selector" android:visibility="gone" android:layout_width="@dimen/y160" android:layout_height="@dimen/x96" android:text="@string/im_group_notice_publish" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <View style="@style/general_land_line_1px" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView android:textSize="@dimen/text_size_middle58" android:textColor="@color/color_text_whiteA" android:textColorHint="@color/color_9b9b9b" android:id="@id/tv_notice_content" android:paddingLeft="@dimen/card_left_right_margin_54" android:paddingTop="@dimen/x20" android:paddingRight="@dimen/card_left_right_margin_54" android:paddingBottom="@dimen/x20" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/im_group_notice_default" android:lineSpacingExtra="@dimen/x14" />
+        </ScrollView>
+        <EditText android:textSize="@dimen/text_size_middle58" android:textColor="@color/selector_custom_text" android:textColorHint="@color/color_9b9b9b" android:gravity="top" android:id="@id/et_notice_content" android:background="@drawable/im_notice_edit_background" android:paddingLeft="@dimen/y24" android:paddingTop="@dimen/x24" android:paddingRight="@dimen/y24" android:paddingBottom="@dimen/x24" android:visibility="gone" android:longClickable="false" android:layout_width="@dimen/y1800" android:layout_height="@dimen/x520" android:layout_marginTop="@dimen/x60" android:hint="@string/im_group_notice_edit_hint" android:maxLength="500" android:layout_centerHorizontal="true" android:imeOptions="flagNoExtractUi" />
+    </RelativeLayout>
+</LinearLayout>

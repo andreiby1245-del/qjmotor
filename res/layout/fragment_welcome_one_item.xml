@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_content_welcome" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <TextView android:textSize="@dimen/font_size_32" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_skip" android:background="@drawable/welcome_skip_selector" android:visibility="gone" android:layout_width="@dimen/x108" android:layout_height="@dimen/x108" android:layout_marginTop="@dimen/x20" android:layout_marginRight="@dimen/x20" android:text="@string/welcome_skip" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    <RelativeLayout android:id="@id/rl_parent_try" android:visibility="visible" android:layout_width="match_parent" android:layout_height="@dimen/x120" android:layout_marginBottom="62.0dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <ImageView android:textColor="#008862" android:gravity="center" android:id="@id/tv_try" android:layout_width="@dimen/x320" android:layout_height="@dimen/x120" android:src="@drawable/welcome_enter_selector" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</RelativeLayout>

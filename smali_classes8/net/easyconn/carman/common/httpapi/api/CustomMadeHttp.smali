@@ -1,0 +1,50 @@
+.class public Lnet/easyconn/carman/common/httpapi/api/CustomMadeHttp;
+.super Lnet/easyconn/carman/common/httpapi/HttpApiBase;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lnet/easyconn/carman/common/httpapi/HttpApiBase<",
+        "Lnet/easyconn/carman/common/httpapi/request/CustomMadeRequest;",
+        "Lnet/easyconn/carman/common/httpapi/response/CustomMadeResponse;",
+        ">;"
+    }
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lnet/easyconn/carman/common/httpapi/HttpApiBase;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getApiName()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "custom-made"
+
+    return-object v0
+.end method
+
+.method public getClazz()Ljava/lang/Class;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/lang/Class<",
+            "Lnet/easyconn/carman/common/httpapi/response/CustomMadeResponse;",
+            ">;"
+        }
+    .end annotation
+
+    const-class v0, Lnet/easyconn/carman/common/httpapi/response/CustomMadeResponse;
+
+    return-object v0
+.end method

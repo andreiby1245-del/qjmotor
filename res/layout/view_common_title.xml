@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_bg" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_back" android:layout_width="@dimen/y300" android:layout_height="match_parent" android:layout_alignParentLeft="true">
+        <ImageView android:id="@id/iv_back" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:src="@drawable/common_back_selector" />
+        <ImageView android:id="@id/iv_close" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/icon_h5_exit" android:layout_centerVertical="true" android:layout_marginStart="10.0dp" android:layout_toEndOf="@id/iv_back" />
+    </LinearLayout>
+    <RelativeLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_cancle" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginRight="@dimen/card_left_right_margin_54" android:layout_alignParentRight="true">
+        <ImageView android:id="@id/iv_cancle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" />
+        <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/C_Text_Scend" android:id="@id/tv_done" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/common_title_text_done" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <TextView android:textSize="@dimen/text_size_middle54" android:textColor="#ffffff" android:ellipsize="end" android:gravity="center" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" android:shadowColor="@color/dark" android:layout_centerInParent="true" android:layout_marginStart="100.0dp" android:layout_marginEnd="100.0dp" />
+    <View android:id="@id/view_line" android:layout_alignParentBottom="true" style="@style/general_land_line_1px" />
+</RelativeLayout>

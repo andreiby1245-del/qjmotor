@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_nick_name_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="完善信息" app:line_Gone="true" app:right_text_color="@color/font_bold" />
+    <TextView android:textSize="@dimen/font_max" android:textStyle="bold" android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:text="设置社区昵称" android:layout_marginHorizontal="32.0dp" />
+    <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_medium" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="为了您更好的在社区内沟通交流，请先完善您的社区昵称" android:layout_marginHorizontal="32.0dp" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="60.0dp" android:layout_marginHorizontal="32.0dp">
+        <EditText android:textColor="@color/font_bold" android:textColorHint="@color/edit_hint" android:gravity="center_vertical" android:id="@id/ac_nick_name_edit" android:background="@null" android:layout_width="0.0dp" android:layout_height="wrap_content" android:hint="请输入昵称" android:lines="1" android:maxLength="10" android:layout_weight="1.0" android:inputType="text" android:textCursorDrawable="@drawable/shape_cursor_color" android:paddingVertical="12.0dp" />
+        <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_bold" android:gravity="center_vertical" android:id="@id/ac_nick_name_refresh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="随机" android:drawablePadding="8.0dp" android:drawableStart="@drawable/ic_refresh_nickname" />
+    </LinearLayout>
+    <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginHorizontal="32.0dp" />
+    <TextView android:textColor="@color/font_light" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:text="社区昵称可以随时修改，本次昵称只作为初始昵称" android:layout_marginHorizontal="32.0dp" />
+    <View android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <Button android:enabled="false" android:id="@id/ac_nick_name_sure" android:layout_marginBottom="44.0dp" android:text="确定以此昵称进入" android:layout_marginHorizontal="32.0dp" style="@style/form_btn" />
+</LinearLayout>

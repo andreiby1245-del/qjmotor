@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@drawable/driver_navigation_end_bg_park_info_window" android:layout_width="wrap_content" android:layout_height="@dimen/x216"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="@dimen/y586" android:layout_height="match_parent" android:layout_marginBottom="@dimen/x24">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/common_view_min_margin" android:layout_centerVertical="true">
+            <TextView android:textSize="@dimen/font_size_x48" android:textColor="#666666" android:ellipsize="end" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/y520" android:maxLines="2" />
+            <TextView android:textSize="@dimen/font_size_x40" android:textColor="#0986ff" android:id="@id/tv_distance" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_stop_here" android:layout_width="@dimen/y192" android:layout_height="match_parent" android:layout_marginBottom="@dimen/x24">
+        <TextView android:textSize="@dimen/font_size_x48" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/stop_here" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</LinearLayout>

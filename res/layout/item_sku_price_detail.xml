@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:ellipsize="end" android:id="@id/item_sku_price_detail_key" android:text="购车总价" android:maxLines="1" style="@style/font_color_bold" />
+    <com.qianjiang.baselib.customview.CustomTextView android:id="@id/item_sku_price_detail_desc" android:padding="12.0dp" android:layout_width="match_parent" android:layout_marginTop="8.0dp" android:layout_below="@id/item_sku_price_detail_key" android:lineSpacingMultiplier="1.2" app:bgColor="@color/region_bg_gray" app:cornerRadius="8.0dp" app:cornerType="rounderAll" style="@style/font_color_medium" />
+    <TextView android:id="@id/item_sku_price_detail_value" android:layout_alignParentEnd="true" style="@style/font_color_medium" />
+</RelativeLayout>

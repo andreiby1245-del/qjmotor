@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/x96" android:textColor="@color/white" android:id="@id/tv_orientation" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+    <TextView android:textSize="@dimen/x54" android:textColor="@color/white_0_8" android:id="@id/tv_id" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x36" android:layout_marginBottom="@dimen/x36" android:includeFontPadding="false" />
+    <Button android:textSize="@dimen/x48" android:textColor="#1ea0ff" android:id="@id/btn_bind" android:background="@drawable/fragment_tpms_tyre_bind_bg" android:layout_width="@dimen/x300" android:layout_height="@dimen/x100" android:text="绑定" />
+</merge>

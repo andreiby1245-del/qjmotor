@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_choose_navigate_point_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="输入目的地" app:line_Gone="true" />
+    <com.qianjiang.baselib.customview.CustomLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="54.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" android:layout_marginVertical="@dimen/common_marginVertical" app:bgColor="@color/region_bg_gray" app:cornerRadius="8.0dp" app:cornerType="rounderAll">
+        <EditText android:id="@id/ac_choose_navigate_point_edit" android:layout_height="match_parent" android:hint="请输入目的地" android:inputType="text" android:imeOptions="actionSearch" android:layout_marginStart="16.0dp" style="@style/single_input" />
+    </com.qianjiang.baselib.customview.CustomLinearLayout>
+    <com.scwang.smart.refresh.layout.SmartRefreshLayout android:id="@id/ac_choose_navigate_point_refresh" android:layout_width="match_parent" android:layout_height="match_parent" app:srlEnableRefresh="false">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/ac_choose_navigate_point_recycler" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+</LinearLayout>

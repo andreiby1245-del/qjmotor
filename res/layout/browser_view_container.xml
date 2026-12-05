@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/rl_root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guile_line" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintGuide_end="30.0dp" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/ct_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="30.0dp" app:layout_constraintBottom_toTopOf="@id/guile_line" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <androidx.recyclerview.widget.RecyclerView android:scrollbarSize="4.0dp" android:id="@id/recycler_view" android:scrollbars="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginStart="2.0dp" android:layout_marginEnd="2.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <net.easyconn.carman.view.MirrorCommonEmptyView android:id="@id/cl_empty_root" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

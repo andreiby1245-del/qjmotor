@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/amap_navi_black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.amap.api.navi.view.AutoNaviHudMirrorImage android:id="@id/navi_sdk_autonaviHudMirrosImage" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:baselineAligned="false">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/amap_navi_font_48" android:textColor="@color/amap_navi_white" android:gravity="center_horizontal" android:id="@id/navi_sdk_nextRoadNameText" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="下条道路名" />
+                <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp">
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:src="@drawable/amap_navi_hud_road_left" />
+                    <ImageView android:id="@id/navi_sdk_roadsignimg" android:fitsSystemWindows="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" />
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="20.0dp" android:src="@drawable/amap_navi_hud_road_right" />
+                </LinearLayout>
+                <TextView android:textSize="35.0sp" android:textStyle="bold" android:textColor="@color/amap_navi_white" android:id="@id/navi_sdk_nextRoadDistanceText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-25.0dp" android:text="---公里" />
+            </LinearLayout>
+            <View android:background="@color/amap_navi_divider_white" android:layout_width="1.2999878dp" android:layout_height="match_parent" android:layout_marginTop="10.0dp" />
+            <LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="15.0dp" android:layout_marginRight="15.0dp" android:layout_weight="1.5">
+                <TextView android:textSize="35.0sp" android:textStyle="bold" android:textColor="@color/amap_navi_black" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/navi_sdk_limitSpeedTextView" android:background="@drawable/amap_navi_hud_speed_bg" android:visibility="gone" android:fitsSystemWindows="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" />
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/amap_navi_font_52" android:textColor="#ffffffff" android:id="@id/navi_sdk_restDistanceText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="---公里" android:drawableLeft="@drawable/amap_navi_hud_navi_distance" android:drawablePadding="15.0dp" />
+                    <TextView android:textSize="@dimen/amap_navi_font_52" android:textColor="#ffffffff" android:id="@id/navi_sdk_restDistanceTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="---分钟" android:drawableLeft="@drawable/amap_navi_hud_navi_distancetime" android:drawablePadding="15.0dp" />
+                </LinearLayout>
+                <LinearLayout android:gravity="right|bottom" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp">
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dp" android:layout_marginBottom="1.0dp" android:src="@drawable/amap_navi_ap" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </com.amap.api.navi.view.AutoNaviHudMirrorImage>
+    <FrameLayout android:layout_gravity="bottom" android:id="@id/navi_sdk_hudmirrortitle" android:background="@drawable/amap_navi_common_bar_bg" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageButton android:layout_gravity="center_vertical" android:id="@id/navi_sdk_title_btn_goback" android:background="@drawable/amap_navi_v4_com_btn_bg_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/amap_navi_common_tital_bar_back" android:contentDescription="返回" />
+        <LinearLayout android:layout_gravity="right|center" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginRight="15.0dp">
+            <TextView android:textSize="@dimen/amap_navi_font_40" android:textColor="@color/amap_navi_black" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/amap_navi_mirro_image" />
+            <CheckBox android:id="@id/navi_sdk_save" android:background="@drawable/amap_navi_v4_fromto_prefer_checkbox_selector" android:clickable="true" android:layout_width="wrap_content" android:layout_height="match_parent" android:button="@null" android:contentDescription="@string/amap_navi_mirro_image" />
+        </LinearLayout>
+    </FrameLayout>
+</FrameLayout>

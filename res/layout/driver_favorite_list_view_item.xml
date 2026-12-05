@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="horizontal" android:background="@drawable/theme_bg_list_item" android:layout_width="match_parent" android:layout_height="@dimen/list_view_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_type" android:layout_width="@dimen/list_view_item_height" android:layout_height="match_parent" android:src="@drawable/general_icon_address_type_poi_checked" android:scaleType="center" />
+    <RelativeLayout android:id="@id/rl_more" android:layout_width="@dimen/x220" android:layout_height="@dimen/x220" android:layout_alignParentRight="true">
+        <ImageView android:id="@id/iv_more" android:layout_width="@dimen/x90" android:layout_height="@dimen/x90" android:layout_marginRight="@dimen/x15" android:src="@drawable/ic_more_normal" android:scaleType="center" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_toLeftOf="@id/rl_more" android:layout_toRightOf="@id/iv_type">
+        <TextView android:textSize="@dimen/x56" android:textColor="@color/C_Text_Main" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+        <TextView android:textSize="@dimen/y40" android:textColor="@color/C_Text_Scend" android:id="@id/tv_district" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+    </LinearLayout>
+</RelativeLayout>

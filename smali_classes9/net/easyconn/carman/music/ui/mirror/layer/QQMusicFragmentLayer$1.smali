@@ -1,0 +1,72 @@
+.class Lnet/easyconn/carman/music/ui/mirror/layer/QQMusicFragmentLayer$1;
+.super Lnet/easyconn/carman/common/view/OnSingleClickListener;
+.source "QQMusicFragmentLayer.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lnet/easyconn/carman/music/ui/mirror/layer/QQMusicFragmentLayer;->onCreate(Landroid/view/View;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lnet/easyconn/carman/music/ui/mirror/layer/QQMusicFragmentLayer;
+
+
+# direct methods
+.method constructor <init>(Lnet/easyconn/carman/music/ui/mirror/layer/QQMusicFragmentLayer;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lnet/easyconn/carman/music/ui/mirror/layer/QQMusicFragmentLayer$1;->this$0:Lnet/easyconn/carman/music/ui/mirror/layer/QQMusicFragmentLayer;
+
+    invoke-direct {p0}, Lnet/easyconn/carman/common/view/OnSingleClickListener;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onSingleClick(Landroid/view/View;)V
+    .locals 1
+
+    .line 1
+    iget-object p1, p0, Lnet/easyconn/carman/music/ui/mirror/layer/QQMusicFragmentLayer$1;->this$0:Lnet/easyconn/carman/music/ui/mirror/layer/QQMusicFragmentLayer;
+
+    invoke-static {p1}, Lnet/easyconn/carman/music/ui/mirror/layer/QQMusicFragmentLayer;->access$000(Lnet/easyconn/carman/music/ui/mirror/layer/QQMusicFragmentLayer;)Landroid/view/View;
+
+    move-result-object p1
+
+    const/16 v0, 0x8
+
+    invoke-virtual {p1, v0}, Landroid/view/View;->setVisibility(I)V
+
+    .line 2
+    iget-object p1, p0, Lnet/easyconn/carman/music/ui/mirror/layer/QQMusicFragmentLayer$1;->this$0:Lnet/easyconn/carman/music/ui/mirror/layer/QQMusicFragmentLayer;
+
+    invoke-virtual {p1}, Lnet/easyconn/carman/common/base/mirror/FragmentLayer;->getFragmentLayerManager()Lnet/easyconn/carman/common/base/mirror/LayerManagerImpl;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lnet/easyconn/carman/common/base/mirror/LayerManagerImpl;->getTop()Lnet/easyconn/carman/common/base/mirror/Layer;
+
+    move-result-object p1
+
+    .line 3
+    instance-of v0, p1, Lnet/easyconn/carman/music/ui/mirror/MusicChildLayer;
+
+    if-eqz v0, :cond_0
+
+    .line 4
+    check-cast p1, Lnet/easyconn/carman/music/ui/mirror/MusicChildLayer;
+
+    invoke-virtual {p1}, Lnet/easyconn/carman/music/ui/mirror/MusicChildLayer;->onResume()V
+
+    :cond_0
+    return-void
+.end method

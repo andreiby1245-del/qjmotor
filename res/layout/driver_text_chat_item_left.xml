@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/tv_textchat_item_time" android:paddingLeft="@dimen/x24" android:paddingRight="@dimen/x24" android:layout_width="wrap_content" android:layout_height="@dimen/y48" style="@style/text_chat_name_style" />
+    <RelativeLayout android:id="@id/rl_textchat_item_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/tv_textchat_item_time">
+        <ImageView android:id="@id/iv_textchat_item_pic" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:layout_marginLeft="@dimen/x54" />
+        <TextView android:id="@id/tv_textchat_item_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x24" android:text="name" android:layout_toRightOf="@id/iv_textchat_item_pic" style="@style/text_chat_name_style" />
+        <View android:id="@id/v_blank" android:layout_width="@dimen/x200" android:layout_height="@dimen/y120" android:layout_marginTop="@dimen/y36" android:layout_alignParentRight="true" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/v_blank" android:layout_toRightOf="@id/iv_textchat_item_pic" android:layout_below="@id/tv_textchat_item_name">
+            <ImageView android:id="@id/iv_pic" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x24" android:layout_marginTop="@dimen/y24" android:scaleType="centerCrop" android:adjustViewBounds="true" android:maxWidth="@dimen/x300" android:maxHeight="@dimen/x300" android:minWidth="@dimen/x90" android:minHeight="@dimen/x90" />
+            <TextView android:textColorLink="@color/white" android:gravity="center_vertical" android:autoLink="web" android:id="@id/tv_texchat_item_content" android:background="@drawable/text_chat_other" android:longClickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x24" android:layout_marginTop="@dimen/y24" style="@style/text_chat_text_style" />
+            <net.easyconn.carman.navi.driver.view.ContentSendImage android:layout_gravity="center_vertical" android:id="@id/iv_textchat_item_retry" android:layout_width="@dimen/x90" android:layout_height="@dimen/y90" android:layout_marginLeft="@dimen/x24" android:layout_marginTop="@dimen/y24" android:src="@drawable/textchat_image_button_selector" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

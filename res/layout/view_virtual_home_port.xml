@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/virtual_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <net.easyconn.carman.common.base.mirror.SpeechContainer android:id="@id/mirror_speech_container" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <net.easyconn.carman.view.SafeAreaView android:id="@id/music_container" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="end|top" android:id="@id/ct_music" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mirror_font_size_normal" android:layout_marginEnd="4.0dp">
+            <net.easyconn.carman.view.VirtualMusicNotice android:id="@id/music_notice" android:background="@drawable/bg_virtual_music" android:paddingLeft="4.0dp" android:paddingTop="5.0dp" android:paddingRight="4.0dp" android:paddingBottom="5.0dp" android:layout_width="0.0dp" android:layout_height="80.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintWidth_max="276.0dp" app:layout_constraintWidth_min="176.0dp" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </net.easyconn.carman.view.SafeAreaView>
+    <net.easyconn.carman.view.SafeAreaView android:id="@id/phone_container" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="end|top" android:id="@id/ct_phone" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mirror_font_size_normal" android:layout_marginEnd="4.0dp">
+            <net.easyconn.carman.view.VirtualPhoneNotice android:id="@id/phone_notice" android:paddingLeft="4.0dp" android:paddingRight="4.0dp" android:layout_width="0.0dp" android:layout_height="80.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintWidth_max="276.0dp" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </net.easyconn.carman.view.SafeAreaView>
+    <net.easyconn.carman.view.SafeAreaView android:id="@id/message_container" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="end|top" android:id="@id/ct_message" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/mirror_font_size_normal" android:layout_marginEnd="4.0dp">
+            <net.easyconn.carman.view.VirtualMessageNotice android:id="@id/message_notice" android:paddingLeft="4.0dp" android:paddingTop="5.0dp" android:paddingRight="4.0dp" android:paddingBottom="5.0dp" android:layout_width="0.0dp" android:layout_height="80.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintWidth_max="276.0dp" app:layout_constraintWidth_min="176.0dp" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </net.easyconn.carman.view.SafeAreaView>
+    <net.easyconn.carman.view.SafeAreaView android:layout_width="match_parent" android:layout_height="match_parent">
+        <net.easyconn.carman.common.base.mirror.DialogContainer android:id="@id/layer_dialog" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <net.easyconn.carman.common.base.mirror.ToastContainer android:id="@id/layer_toast" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </net.easyconn.carman.view.SafeAreaView>
+</RelativeLayout>

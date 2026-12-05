@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/v_root" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/rl_tittle" android:layout_width="0.0dp" android:layout_height="48.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <RelativeLayout android:id="@id/ll_close" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="33.0dp" android:layout_marginLeft="10.0dp" android:layout_centerVertical="true">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/selector_icon_cancel_selector" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <TextView android:textSize="20.0dp" android:textColor="@color/color_212121" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="使用须知" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="33.0dp" android:layout_marginRight="23.0dp" app:layout_constraintBottom_toTopOf="@id/tv_i_known" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/rl_tittle">
+        <ImageView android:layout_width="260.0dp" android:layout_height="191.0dp" android:src="@drawable/safe_drive" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="25.0dp">
+            <TextView android:textSize="15.0dp" android:textColor="@color/color_212121" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="28.0dp" android:text="@string/safe_drive_mode_text_1" android:lineSpacingExtra="3.0dp" />
+            <TextView android:textSize="15.0dp" android:textColor="@color/color_212121" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="@string/safe_drive_mode_text_2" android:lineSpacingExtra="3.0dp" />
+            <TextView android:textSize="15.0dp" android:textColor="@color/color_212121" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="@string/safe_drive_mode_text_3" android:lineSpacingExtra="3.0dp" />
+            <TextView android:textSize="15.0dp" android:textColor="@color/color_212121" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="@string/safe_drive_mode_text_4" android:lineSpacingExtra="3.0dp" />
+            <TextView android:textSize="15.0dp" android:textColor="@color/color_212121" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="@string/safe_drive_mode_text_5" android:lineSpacingExtra="3.0dp" />
+            <TextView android:textSize="15.0dp" android:textColor="@color/color_212121" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dp" android:text="@string/safe_drive_mode_text_6" android:lineSpacingExtra="3.0dp" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textColor="@color/white" android:gravity="center" android:id="@id/tv_i_known" android:background="@drawable/selector_lock_sure_button" android:layout_width="240.0dp" android:layout_height="40.0dp" android:layout_marginBottom="14.0dp" android:text="@string/function_i_know" app:layout_constraintBottom_toTopOf="@id/rl_check_box" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" />
+    <RelativeLayout android:id="@id/rl_check_box" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="14.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent">
+        <net.easyconn.carman.view.InterceptRelativeLayout android:id="@id/rl_mirror_type" android:padding="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <CheckBox android:gravity="center_vertical" android:id="@id/cb_mirror_type" android:layout_width="20.0dp" android:layout_height="20.0dp" android:button="@drawable/selector_all_checkbox_button_1" android:layout_centerVertical="true" />
+        </net.easyconn.carman.view.InterceptRelativeLayout>
+        <TextView android:textSize="13.0dp" android:textColor="@color/color_212121_06" android:id="@id/tv_no_more_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="1.0dp" android:layout_marginTop="14.0dp" android:layout_marginBottom="7.0dp" android:text="@string/not_alert_next" android:layout_toRightOf="@id/rl_mirror_type" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

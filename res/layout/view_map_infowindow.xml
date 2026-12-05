@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="300.0dp" android:minWidth="100.0dp" android:minHeight="40.0dp" android:paddingHorizontal="12.0dp" android:paddingVertical="6.0dp" app:bgColor="@color/_bf1e1e1e" app:cornerRadius="8.0dp" app:cornerType="rounderAll"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/font_small" android:textColor="@color/always_white" android:id="@id/view_map_infowindow_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="276.0dp" />
+    <TextView android:textSize="@dimen/font_min" android:textColor="#a6ffffff" android:id="@id/view_map_infowindow_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" />
+</com.qianjiang.baselib.customview.CustomLinearLayout>

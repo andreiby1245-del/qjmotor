@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_setting" android:clickable="true" android:layout_width="@dimen/driver_navigation_setting_view_main_land_width" android:layout_height="match_parent">
+        <TextView android:textSize="@dimen/font_size_x56" android:textColor="#4b4b4b" android:gravity="center_vertical" android:id="@id/tv_action_offline" android:paddingLeft="@dimen/x40" android:paddingTop="4.0dp" android:layout_width="match_parent" android:layout_height="@dimen/x120" android:text="@string/navigation_function" />
+        <View android:background="#e6e6e6" android:layout_width="match_parent" android:layout_height="@dimen/x2" />
+        <LinearLayout android:orientation="horizontal" android:paddingLeft="@dimen/x75" android:paddingTop="@dimen/x25" android:paddingRight="@dimen/x75" android:paddingBottom="@dimen/x25" android:layout_width="match_parent" android:layout_height="@dimen/x230" android:divider="@drawable/driver_navigation_setting_item_divider" android:showDividers="middle">
+            <net.easyconn.carman.navi.driver.view.common.MapLayerActionItemView android:id="@id/ll_preview" app:src="@drawable/general_icon_navigation_setting_preview" app:text="@string/preview_all_route" style="@style/general_map_layer_action_item_style" />
+            <net.easyconn.carman.navi.driver.view.common.MapLayerActionItemView android:id="@id/ll_replan" app:src="@drawable/general_icon_navigation_setting_replan" app:text="@string/re_plan" style="@style/general_map_layer_action_item_style" />
+            <net.easyconn.carman.navi.driver.view.common.MapLayerActionItemView android:id="@id/ll_map_mode" app:src="@drawable/general_icon_navigation_setting_light" app:text="@string/display_mode" style="@style/general_map_layer_action_item_style" />
+            <net.easyconn.carman.navi.driver.view.common.MapLayerActionItemView android:id="@id/ll_traffic" app:src="@drawable/general_icon_navigation_setting_traffic_on" app:text="@string/current_traffic" style="@style/general_map_layer_action_item_style" />
+        </LinearLayout>
+        <View android:background="#e6e6e6" android:layout_width="match_parent" android:layout_height="@dimen/x2" android:layout_marginLeft="@dimen/x64" />
+        <LinearLayout android:orientation="horizontal" android:paddingLeft="@dimen/x75" android:paddingTop="@dimen/x25" android:paddingRight="@dimen/x75" android:paddingBottom="@dimen/x25" android:layout_width="match_parent" android:layout_height="@dimen/x230" android:divider="@drawable/driver_navigation_setting_item_divider" android:showDividers="middle">
+            <net.easyconn.carman.navi.driver.view.common.MapPathStrategyItemView android:id="@id/item_avoid_congestion" app:src="@drawable/driver_navigation_setting_icon_avoid_congestion" app:text="@string/path_strategy_avoid_congestion" style="@style/general_map_layer_action_item_style" />
+            <net.easyconn.carman.navi.driver.view.common.MapPathStrategyItemView android:id="@id/item_avoid_high_speed" app:src="@drawable/driver_navigation_setting_icon_avoid_high_speed" app:text="@string/path_strategy_avoid_high_speed" style="@style/general_map_layer_action_item_style" />
+            <net.easyconn.carman.navi.driver.view.common.MapPathStrategyItemView android:id="@id/item_avoid_cost" app:src="@drawable/driver_navigation_setting_icon_avoid_cost" app:text="@string/path_strategy_avoid_cost" style="@style/general_map_layer_action_item_style" />
+            <net.easyconn.carman.navi.driver.view.common.MapPathStrategyItemView android:id="@id/item_priority_high_speed" app:src="@drawable/driver_navigation_setting_icon_priority_high_speed" app:text="@string/path_strategy_priority_high_speed" style="@style/general_map_layer_action_item_style" />
+        </LinearLayout>
+        <View android:background="#e6e6e6" android:layout_width="match_parent" android:layout_height="@dimen/x2" android:layout_marginLeft="@dimen/x64" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/x120" android:layout_marginLeft="@dimen/x64" android:layout_marginTop="@dimen/x40" android:layout_marginRight="@dimen/x40">
+            <TextView android:textSize="@dimen/font_size_x40" android:textColor="#4b4b4b" android:gravity="center_vertical" android:layout_width="@dimen/x240" android:layout_height="match_parent" android:text="@string/navigation_setting_voice_broadcast" />
+            <ImageView android:id="@id/iv_broadcast" android:layout_width="@dimen/x124" android:layout_height="@dimen/x66" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_broadcast_content" android:layout_width="match_parent" android:layout_height="@dimen/x69" android:layout_marginLeft="@dimen/x64" android:layout_marginBottom="@dimen/x24">
+            <CheckBox android:textSize="@dimen/font_size_x32" android:textColor="#4b4b4b" android:id="@id/cb_electronic_eye" android:paddingLeft="@dimen/common_view_min_margin" android:layout_width="@dimen/x338" android:layout_height="wrap_content" android:button="@drawable/navi_setting_checkbox_style_selector" android:text="@string/electronic_eye_hint" />
+            <CheckBox android:textSize="@dimen/font_size_x32" android:textColor="#4b4b4b" android:id="@id/cb_front_traffic" android:paddingLeft="@dimen/common_view_min_margin" android:layout_width="@dimen/x338" android:layout_height="wrap_content" android:button="@drawable/navi_setting_checkbox_style_selector" android:text="@string/front_traffic_broadcast" />
+            <CheckBox android:textSize="@dimen/font_size_x32" android:textColor="#4b4b4b" android:id="@id/cb_navi_info" android:paddingLeft="@dimen/common_view_min_margin" android:layout_width="@dimen/x338" android:layout_height="wrap_content" android:button="@drawable/navi_setting_checkbox_style_selector" android:text="@string/navi_info_broadcast" />
+        </LinearLayout>
+        <View android:background="#e6e6e6" android:layout_width="match_parent" android:layout_height="@dimen/x2" android:layout_marginLeft="@dimen/x64" />
+    </LinearLayout>
+    <View android:id="@id/rl_space" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_toRightOf="@id/ll_setting" />
+</merge>

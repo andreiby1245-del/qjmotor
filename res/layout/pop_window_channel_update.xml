@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/text_chat_no_color" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@drawable/text_chat_pop_window" android:layout_width="@dimen/x972" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+        <LinearLayout android:id="@id/ll_title" android:background="@drawable/favorite_update_item_top_bg" android:layout_width="match_parent" android:layout_height="@dimen/x144">
+            <TextView android:textSize="@dimen/x48" android:textColor="@color/black_0_9" android:ellipsize="middle" android:gravity="center" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/x48" android:layout_marginRight="@dimen/x48" android:text="这是标题" android:singleLine="true" />
+        </LinearLayout>
+        <View android:id="@id/view_divide1" android:background="@color/text_chat_pop_window_devider" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_below="@id/ll_title" />
+        <RelativeLayout android:id="@id/rl_sticky" android:background="@drawable/textchat_pop_window_bg" android:layout_width="@dimen/x972" android:layout_height="@dimen/y192" android:layout_below="@id/view_divide1">
+            <ImageView android:id="@id/iv_sticky" android:layout_width="@dimen/x90" android:layout_height="@dimen/x90" android:layout_margin="@dimen/x48" android:src="@drawable/ic_top_bookmarks" />
+            <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/tv_sticky" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="置顶" android:layout_toRightOf="@id/iv_sticky" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <View android:id="@id/v_blank" android:background="@color/text_chat_pop_window_devider" android:layout_width="@dimen/x972" android:layout_height="@dimen/y1" android:layout_below="@id/rl_sticky" />
+        <RelativeLayout android:id="@id/rl_delete" android:background="@drawable/textchat_pop_window_bg" android:layout_width="@dimen/x972" android:layout_height="@dimen/y192" android:layout_below="@id/v_blank">
+            <ImageView android:id="@id/iv_delete" android:layout_width="@dimen/x90" android:layout_height="@dimen/x90" android:layout_margin="@dimen/x48" android:src="@drawable/ic_text_chat_delete" />
+            <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/tv_delete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/text_chat_delete_this" android:layout_toRightOf="@id/iv_delete" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

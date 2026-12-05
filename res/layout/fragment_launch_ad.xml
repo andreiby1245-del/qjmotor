@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_welcome" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/image_ad_background" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+    <RelativeLayout android:gravity="center" android:id="@id/rl_skip" android:background="@drawable/welcome_skip_selector" android:layout_width="@dimen/x160" android:layout_height="@dimen/x160" android:layout_marginTop="@dimen/x42" android:layout_marginRight="@dimen/x30" android:layout_alignParentTop="true" android:layout_alignParentRight="true">
+        <TextView android:textSize="@dimen/font_size_48" android:textColor="@color/white" android:gravity="center" android:id="@id/textview_skip" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/welcome_skip" />
+        <TextView android:textSize="@dimen/font_size_36" android:textColor="@color/white" android:gravity="center" android:id="@id/textview_skip_duration" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="5s" android:layout_below="@id/textview_skip" />
+    </RelativeLayout>
+</RelativeLayout>

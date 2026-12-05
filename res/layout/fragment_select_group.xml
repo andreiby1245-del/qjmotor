@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/all_layout_bg" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout style="@style/title_view_style">
+        <RelativeLayout android:id="@id/rl_back" android:layout_width="@dimen/general_title_height" android:layout_height="match_parent">
+            <ImageView style="@style/title_back_key_image_view_style" />
+        </RelativeLayout>
+        <TextView android:textSize="@dimen/general_title_font_size" android:textColor="@color/white" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/select_group" android:layout_centerInParent="true" />
+        <RelativeLayout android:id="@id/rl_enter" android:layout_width="@dimen/x160" android:layout_height="@dimen/x96" android:layout_marginRight="@dimen/x40" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <TextView android:textSize="@dimen/x42" android:textColor="@color/text_blue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/enter" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <View style="@style/general_land_line_1px" />
+    <RelativeLayout android:orientation="vertical" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ListView android:id="@id/list_view" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/card_left_right_margin_54" android:layout_marginRight="@dimen/card_left_right_margin_54" android:listSelector="@android:color/transparent" android:divider="#00ffffff" android:dividerHeight="@dimen/x1" />
+    </RelativeLayout>
+</LinearLayout>

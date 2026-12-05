@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_root" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <net.easyconn.carman.common.view.CommonTitleView android:id="@id/ctv_title" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height" />
+    <net.easyconn.carman.system.footmark.view.FootMarkCheckNetWorkView android:id="@id/check_net_work" android:background="#161616" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include android:id="@id/layout_select1" layout="@layout/layout_item_button" />
+            <include android:id="@id/layout_select2" layout="@layout/layout_item_button" />
+            <include android:id="@id/layout_select3" layout="@layout/layout_item_button" />
+            <RelativeLayout android:paddingTop="@dimen/x24" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/card_left_right_margin_54" android:layout_marginTop="@dimen/x24" android:layout_marginRight="@dimen/card_left_right_margin_54" android:layout_marginBottom="@dimen/x24">
+                <EditText android:enabled="true" android:textSize="@dimen/text_size_normal" android:textColor="@color/color_9b9b9b" android:textColorHint="@color/color_666666" android:gravity="left|top" android:id="@id/et_feed_content" android:background="@drawable/fragment_system_user_login_input_bg" android:paddingLeft="@dimen/y40" android:paddingTop="@dimen/x45" android:focusable="true" android:focusableInTouchMode="true" android:scrollbars="vertical" android:longClickable="false" android:layout_width="match_parent" android:layout_height="@dimen/x420" android:hint="@string/feedback_content_hint_new_type1" android:maxLength="500" android:imeOptions="flagNoExtractUi" />
+                <EditText android:textSize="@dimen/text_size_normal" android:textColor="@color/color_9b9b9b" android:textColorHint="@color/color_666666" android:id="@id/et_contact" android:background="@drawable/fragment_system_user_login_input_bg" android:paddingLeft="@dimen/y40" android:longClickable="false" android:layout_width="match_parent" android:layout_height="@dimen/x130" android:layout_marginTop="@dimen/x24" android:hint="@string/feedback_contacts_hint" android:maxLines="1" android:lines="1" android:singleLine="true" android:maxLength="50" android:layout_below="@id/et_feed_content" android:imeOptions="flagNoExtractUi" />
+                <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/white_0_8" android:gravity="center" android:id="@id/tv_qq" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/x24" android:text="@string/feedback_qq" android:layout_alignParentBottom="true" />
+                <Button android:textSize="@dimen/text_size_middle54" android:textColor="@color/color_fefefe" android:id="@id/btn_submit" android:background="@drawable/fragment_system_user_login_btn_login_bg" android:layout_width="@dimen/x980" android:layout_height="@dimen/x150" android:layout_marginBottom="@dimen/x10" android:text="@string/feedback_submit" android:layout_above="@id/tv_qq" android:layout_centerHorizontal="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/black" android:layout_width="match_parent" android:layout_height="80.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_channel_avator" android:layout_width="60.0dp" android:layout_height="60.0dp" android:scaleType="centerCrop" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/iv_channel_avator" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="22.0dp" android:textColor="@color/white" android:id="@id/tv_room_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="车友广场" />
+        <TextView android:textSize="14.0dp" android:textColor="@color/white" android:id="@id/tv_online_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="9.0dp" android:text="在线" android:layout_below="@id/tv_room_name" />
+        <TextView android:textSize="16.0dp" android:textColor="#999999" android:id="@id/tv_hot" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="14.0dp" android:text="@string/hot_virtual_degree" android:layout_toRightOf="@id/tv_online_state" android:layout_alignTop="@id/tv_online_state" />
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

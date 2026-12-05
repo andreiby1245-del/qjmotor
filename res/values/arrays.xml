@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="bsdz_gsensor_level">
+        <item>@string/close</item>
+        <item>@string/low</item>
+        <item>@string/medium</item>
+        <item>@string/high</item>
+    </string-array>
+    <string-array name="bsdz_photo_qulity">
+        <item>@string/photo_qulity_lo</item>
+        <item>@string/photo_qulity_md</item>
+        <item>@string/photo_qulity_hi</item>
+    </string-array>
+    <string-array name="bsdz_rtsp_h264_front_url">
+        <item>rtsp://%s:554/264_pcm_rt/XXX.sd</item>
+        <item>rtsp://%s:554/264_pcm_rt/XXX.hd</item>
+        <item>rtsp://%s:554/264_pcm_rt/XXX.fhd</item>
+    </string-array>
+    <string-array name="bsdz_rtsp_h264_rear_url">
+        <item>rtsp://%s:554/264_pcm_rt/rear.sd</item>
+        <item>rtsp://%s:554/264_pcm_rt/rear.hd</item>
+        <item>rtsp://%s:554/264_pcm_rt/rear.fhd</item>
+    </string-array>
+    <string-array name="bsdz_rtsp_jpeg_front_url">
+        <item>rtsp://%s:554/avi_pcm_rt/front.sd</item>
+        <item>rtsp://%s:554/avi_pcm_rt/front.hd</item>
+        <item>rtsp://%s:554/avi_pcm_rt/front.fhd</item>
+    </string-array>
+    <string-array name="bsdz_rtsp_jpeg_rear_url">
+        <item>rtsp://%s:554/avi_pcm_rt/rear.sd</item>
+        <item>rtsp://%s:554/avi_pcm_rt/rear.hd</item>
+        <item>rtsp://%s:554/avi_pcm_rt/rear.fhd</item>
+    </string-array>
+    <string-array name="gold_finger_default">
+        <item>“你好，吉利”唤醒我，我可以帮您</item>
+        <item>声音大一点/声音小一点</item>
+        <item>屏幕亮一点/屏幕暗一点</item>
+        <item>回到首页</item>
+        <item>返回导航/打开导航</item>
+        <item>上一首/下一首</item>
+        <item>暂停播放/继续播放</item>
+        <item>打开电台</item>
+        <item>打开设置/打开音乐</item>
+        <item>打开空调</item>
+    </string-array>
+    <string-array name="gold_finger_global">
+        <item>打开音乐</item>
+        <item>继续播放</item>
+        <item>暂停播放</item>
+        <item>上一首</item>
+        <item>下一首</item>
+        <item>我要听“XXX”</item>
+        <item>听一首“XXX”</item>
+        <item>我想听“XXX”</item>
+        <item>来一首“XXX”</item>
+        <item>打开导航</item>
+        <item>停止导航</item>
+        <item>我要去“XXX”</item>
+        <item>带我去“XXX”</item>
+        <item>导航去“XXX”</item>
+        <item>我要回“XXX”</item>
+        <item>我想去“XXX”</item>
+        <item>拨电话给“XXX”</item>
+        <item>拨打“XXX”</item>
+        <item>打电话给“XXX”</item>
+        <item>声音大一点</item>
+        <item>声音小一点</item>
+        <item>屏幕亮一点</item>
+        <item>屏幕暗一点</item>
+        <item>回到首页</item>
+        <item>打开设置</item>
+        <item>打开空调</item>
+    </string-array>
+    <string-array name="gold_finger_map">
+        <item>声音大一点/声音小一点</item>
+        <item>屏幕亮一点/屏幕暗一点</item>
+        <item>打开导航/回到首页</item>
+        <item>返回导航/退出导航</item>
+        <item>导航去“XXX”</item>
+        <item>我要听“XXX”</item>
+        <item>拨电话给“XXX”</item>
+        <item>打开路况</item>
+        <item>关闭路况</item>
+        <item>放大地图/缩小地图</item>
+        <item>车头朝上/正北向上/正北朝上</item>
+        <item>我要去公司/我要回家</item>
+        <item>搜索目的地</item>
+        <item>查看全程/全览</item>
+        <item>躲避拥堵/避免收费</item>
+        <item>不走高速/高速优先</item>
+        <item>设置/导航设置/刷新</item>
+        <item>静音模式/语音播报</item>
+        <item>前方怎么走/继续导航</item>
+        <item>还有多久/还有多远</item>
+        <item>切换路线/换条路</item>
+        <item>取消导航/结束导航</item>
+        <item>关闭导航/退出导航</item>
+        <item>开启/关闭躲避拥堵</item>
+        <item>开启/关闭避免收费</item>
+        <item>开启/关闭不走高速</item>
+        <item>开启/关闭高速优先</item>
+        <item>打开/关闭语音播报</item>
+        <item>打开/关闭电子眼播报</item>
+        <item>打开/关闭前方路况播报</item>
+        <item>搜索历史/历史记录</item>
+    </string-array>
+    <string-array name="gold_finger_one_shot">
+        <item>打电话给XXXX</item>
+        <item>我想听XXX</item>
+        <item>导航去XXX</item>
+    </string-array>
+    <string-array name="gold_finger_qq_music">
+        <item>声音大一点/声音小一点</item>
+        <item>屏幕亮一点/屏幕暗一点</item>
+        <item>打开导航/回到首页</item>
+        <item>上一首/下一首</item>
+        <item>打开设置</item>
+        <item>导航去“XXX”</item>
+        <item>我要听“XXX”</item>
+        <item>拨电话给“XXX”</item>
+        <item>搜索音乐</item>
+        <item>返回</item>
+        <item>我的歌单</item>
+        <item>排行榜</item>
+        <item>热门歌单</item>
+        <item>退出音乐/关闭音乐</item>
+        <item>打开播放页面</item>
+        <item>顺序播放/单曲循环</item>
+        <item>随机播放/乱序播放</item>
+        <item>收藏这首/加入收藏</item>
+    </string-array>
+    <string-array name="gold_finger_radio_music">
+        <item>声音大一点/声音小一点</item>
+        <item>上一首/下一首</item>
+        <item>打开电台/上一台/下一台</item>
+        <item>本地台</item>
+        <item>网络台/省市台</item>
+        <item>最近收听</item>
+        <item>返回</item>
+    </string-array>
+    <string-array name="gold_finger_stand">
+        <item>播放音乐</item>
+        <item>上一首</item>
+        <item>下一首</item>
+        <item>暂停播放</item>
+        <item>打开电话</item>
+        <item>返回首页</item>
+        <item>打开喜马拉雅</item>
+        <item>打开导航</item>
+        <item>打开QQ音乐</item>
+        <item>打开电台</item>
+        <item>取消导航</item>
+    </string-array>
+    <string-array name="gold_finger_talkie">
+        <item>导航去“XXX”</item>
+        <item>我要听“XXX”</item>
+        <item>拨电话给“XXX”</item>
+        <item>返回</item>
+        <item>静音模式</item>
+        <item>取消静音模式</item>
+    </string-array>
+    <string-array name="gold_finger_xm_music">
+        <item>声音大一点/声音小一点</item>
+        <item>屏幕亮一点/屏幕暗一点</item>
+        <item>上一台/下一台</item>
+        <item>导航去“XXX”</item>
+        <item>拨电话给“XXX”</item>
+        <item>返回</item>
+        <item>每日必听/精选频道</item>
+        <item>历史播放记录</item>
+        <item>我的订阅/我的收藏</item>
+        <item>上一页/下一页</item>
+        <item>打开播放页面</item>
+        <item>正序排列/倒序排列</item>
+        <item>收藏这个/我要收藏</item>
+        <item>取消收藏/随机播放</item>
+        <item>列表循环/单曲循环</item>
+        <item>后退15s/快进15s</item>
+    </string-array>
+    <array name="huawei_module_network_services" />
+    <string-array name="invite_friend">
+        <item>已邀请</item>
+        <item>已试驾</item>
+        <item>已交付</item>
+    </string-array>
+    <array name="networkkit_httpdns_anycastip_array" />
+    <string-array name="progress_0_100">
+        <item>0</item>
+        <item>100</item>
+    </string-array>
+    <string-array name="random_function">
+        <item>打电话、</item>
+        <item>导航、</item>
+        <item>播放音乐、</item>
+        <item>查天气、</item>
+        <item>讲笑话、</item>
+    </string-array>
+    <string-array name="report_type">
+        <item>@string/hardware_problem</item>
+        <item>@string/device_storage</item>
+        <item>@string/file_download</item>
+        <item>@string/preview_playback</item>
+        <item>@string/device_connect</item>
+        <item>@string/file_share</item>
+        <item>@string/other</item>
+    </string-array>
+    <string-array name="speech_executable">
+        <item>好的</item>
+        <item>没问题</item>
+        <item>遵命</item>
+    </string-array>
+    <string-array name="speech_navi_common_unset">
+        <item>您还未设置%s的位置信息，请直接说你的目的地</item>
+    </string-array>
+    <string-array name="speech_navi_common_unset_txz">
+        <item>您还未设置%s的位置信息</item>
+    </string-array>
+    <string-array name="speech_navi_idle_once">
+        <item>抱歉，我没听清，你想导航到哪里？</item>
+        <item>未听清你的目的地，可以重说一次吗?</item>
+    </string-array>
+    <string-array name="speech_navi_idle_twice">
+        <item>抱歉，还是没听清，需要我的时候再喊我哦</item>
+        <item>还是没听清你想去哪里，如需导航，请随时喊我</item>
+    </string-array>
+    <string-array name="speech_net_not_response">
+        <item>网络好像不太好，稍后再试试吧。</item>
+        <item>网络不太好，等会再试试。</item>
+    </string-array>
+    <string-array name="speech_net_unavailable">
+        <item>网络连接异常，请检查网络后再喊我吧。</item>
+        <item>请先联网再和我对话哦。</item>
+        <item>你的网络已丢失，快去检查网络连接。</item>
+        <item>世界上最遥远的距离就是没有网络。</item>
+    </string-array>
+    <string-array name="speech_not_recognized">
+        <item>我没听到你说了什么。</item>
+        <item>抱歉，我还是没听清，需要时再喊我吧。</item>
+    </string-array>
+    <string-array name="speech_not_recognized_for_one_result_on_navi_twice">
+        <item>抱歉，还是没听清，需要我的时候再喊我哦。</item>
+        <item>还是没听清你想去哪里，如需导航，请随时喊我。</item>
+    </string-array>
+    <string-array name="speech_welcome">
+        <item>在呢</item>
+        <item>我在</item>
+        <item>来了</item>
+        <item>我听着呢</item>
+        <item>请吩咐</item>
+    </string-array>
+    <string-array name="speech_welcome_navi_idle">
+        <item>请告诉我你想去哪</item>
+        <item>你想要去哪里呢？</item>
+        <item>你的目的地是哪里？</item>
+        <item>你要去哪？</item>
+        <item>你去哪？</item>
+    </string-array>
+    <string-array name="this_operation_is_not_supported">
+        <item>这个超出了我的能力范围</item>
+        <item>抱歉，我正在努力学习这个技能呢</item>
+        <item>这个操作太难了，我做不到呢</item>
+        <item>抱歉，这个我帮不了你</item>
+    </string-array>
+    <string-array name="txz_ok_answer">
+        <item>好的</item>
+        <item>收到</item>
+        <item>遵命</item>
+        <item>没问题</item>
+    </string-array>
+    <string-array name="voice_listener_colors">
+        <item>#FFFFD030</item>
+        <item>#FF0BE4CE</item>
+        <item>#FFF0432D</item>
+        <item>#FF82E11B</item>
+    </string-array>
+    <string-array name="voice_loading_colors">
+        <item>#0BE4CE</item>
+        <item>#FFD030</item>
+        <item>#82E11B</item>
+        <item>#F0432D</item>
+    </string-array>
+    <string-array name="week">
+        <item>周日</item>
+        <item>周一</item>
+        <item>周二</item>
+        <item>周三</item>
+        <item>周四</item>
+        <item>周五</item>
+        <item>周六</item>
+    </string-array>
+    <string-array name="xf_gold_finger">
+        <item>试着说：播放音乐</item>
+        <item>试着说：上一首</item>
+        <item>试着说：下一首</item>
+        <item>试着说：暂停播放</item>
+        <item>试着说：打开电话</item>
+        <item>试着说：返回首页</item>
+        <item>试着说：打开喜马拉雅</item>
+        <item>试着说：打开导航</item>
+        <item>试着说：打开QQ音乐</item>
+        <item>试着说：打开电台</item>
+        <item>试着说：取消导航</item>
+    </string-array>
+</resources>

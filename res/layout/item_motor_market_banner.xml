@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/item_video_container" android:background="@android:color/black" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.qjmotor.videoControlUI.component.SilentView android:id="@id/item_video_prepare" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+    <ImageView android:id="@id/item_image" android:layout_width="match_parent" android:layout_height="375.0dp" android:layout_marginTop="260.0dp" android:scaleType="fitCenter" />
+</FrameLayout>

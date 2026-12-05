@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qianjiang.baselib.customview.CustomRelativeLayout android:id="@id/rl_tag_bg" android:layout_width="match_parent" android:layout_height="30.0dp" app:bgColor="@color/weight_bg_gray" app:cornerRadius="8.0dp" app:cornerType="rounderAll"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/text_tag_title" android:layout_centerInParent="true" style="@style/font_color_regular_small" />
+</com.qianjiang.baselib.customview.CustomRelativeLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/dark_black" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:background="@color/resolution_bg" android:layout_width="match_parent" android:layout_height="@dimen/layout_include_title_height">
+        <Button android:layout_gravity="center_vertical" android:id="@id/device_setting_return_btn" android:background="@drawable/bsdz_bg_back_normal" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginLeft="8.0dp" android:layout_marginRight="16.0dp" />
+        <TextView android:textSize="20.0sp" android:textColor="@color/red" android:ellipsize="end" android:gravity="center" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/timelapse_record" android:singleLine="true" android:layout_weight="1.0" android:layout_centerInParent="true" />
+        <View android:layout_gravity="center_vertical" android:padding="5.0dp" android:visibility="invisible" android:layout_width="56.0dp" android:layout_height="40.0dp" android:layout_marginRight="8.0dp" />
+    </LinearLayout>
+    <LinearLayout android:background="@color/page_background" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RadioGroup android:orientation="vertical" android:id="@id/record_quality_radio_group" android:background="@color/bg_white" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RadioButton android:textSize="@dimen/text_small" android:textColor="@color/white" android:background="@drawable/bsdz_selector_xingche" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginTop="1.0dp" android:button="@null" android:text="@string/lapse_record_0" android:drawableEnd="@drawable/bsdz_bg_picture_qulity" />
+            <RadioButton android:textSize="@dimen/text_small" android:textColor="@color/white" android:background="@drawable/bsdz_selector_xingche" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginTop="1.0dp" android:button="@null" android:text="@string/lapse_record_1" android:drawableEnd="@drawable/bsdz_bg_picture_qulity" />
+            <RadioButton android:textSize="@dimen/text_small" android:textColor="@color/white" android:background="@drawable/bsdz_selector_xingche" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginTop="1.0dp" android:button="@null" android:text="@string/lapse_record_2" android:drawableEnd="@drawable/bsdz_bg_picture_qulity" />
+            <RadioButton android:textSize="@dimen/text_small" android:textColor="@color/white" android:background="@drawable/bsdz_selector_xingche" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginTop="1.0dp" android:button="@null" android:text="@string/lapse_record_3" android:drawableEnd="@drawable/bsdz_bg_picture_qulity" />
+        </RadioGroup>
+    </LinearLayout>
+</LinearLayout>

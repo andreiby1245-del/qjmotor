@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root" android:background="@color/P_Scend_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.common.base.mirror.LayerStandardTitleView android:id="@id/title_view" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:titleName="@string/personalized_advertising_recommendations" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item_keep_screen_light" android:background="@drawable/theme_advertising_bg" android:layout_width="0.0dp" android:layout_height="64.0dp" android:layout_marginTop="16.0dp" android:paddingStart="16.0dp" android:paddingEnd="16.0dp" android:layout_marginStart="24.0dp" android:layout_marginEnd="24.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/title_view">
+        <TextView android:textSize="@dimen/T_1" android:textColor="@color/P_Text_main" android:gravity="center_vertical" android:id="@id/keep_screen_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/advertising_add" android:layout_weight="1.0" />
+        <CheckBox android:id="@id/switch_keep_screen_light" android:background="@drawable/theme_ivi_advertising_ic_switch" android:layout_width="56.0dp" android:layout_height="32.0dp" android:checked="false" android:button="@null" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

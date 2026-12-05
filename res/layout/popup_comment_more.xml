@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/dialog_bg_gray" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textColor="@color/font_bold" android:id="@id/popup_comment_more_copy" android:background="?android:selectableItemBackground" android:paddingLeft="15.0dp" android:paddingTop="10.0dp" android:paddingRight="15.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="复制" />
+    <View android:background="@color/font_bold" android:layout_width="1.0px" android:layout_height="15.0dp" />
+    <TextView android:textSize="14.0sp" android:textColor="@color/font_bold" android:id="@id/popup_comment_more_report" android:background="?android:selectableItemBackground" android:paddingLeft="15.0dp" android:paddingTop="10.0dp" android:paddingRight="15.0dp" android:paddingBottom="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="举报" />
+</LinearLayout>

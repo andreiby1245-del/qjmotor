@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:background="?recorderSdkBackgroundColor" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="?recorderSdkBackgroundColor" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.hjq.bar.TitleBar android:id="@id/title_bar" android:background="?recorderSdkBackgroundColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_55" app:leftIcon="?recorderSdkIconLeft" app:leftIconHeight="@dimen/dp_24" app:leftIconWidth="@dimen/dp_24" app:lineVisible="false" app:title="记录仪设置" app:titleColor="?recorderSdktitleColor" app:titleSize="@dimen/sp_16" />
+        <com.hjq.shape.layout.ShapeLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/dp_12" app:shape_radius="@dimen/dp_12" app:shape_solidColor="?recorderSdkaddDeviceBotmBgColor">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_file_time" android:padding="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="录像文件时长" />
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextFalseColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="每段录像时长，内存卡满会自动从时间最早的视频覆盖" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkdialogBtnLayoutTextColor" android:id="@id/tv_rec_split_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1分钟" android:layout_marginStart="@dimen/dp_16" />
+                <ImageView android:layout_width="@dimen/dp_16" android:layout_height="@dimen/dp_16" android:src="?recorderSdkSettingBack" android:layout_marginStart="@dimen/dp_4" />
+            </LinearLayout>
+            <View android:background="?recorderSdkLineColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_0_5" android:layout_marginHorizontal="@dimen/dp_16" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="时间水印" />
+                </LinearLayout>
+                <com.example.mylibrary.base.base.view.SwitchButton android:id="@id/sw_osd" android:layout_width="@dimen/dp_40" android:layout_height="@dimen/dp_24" />
+            </LinearLayout>
+            <View android:background="?recorderSdkLineColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_0_5" android:layout_marginHorizontal="@dimen/dp_16" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="后录镜像" />
+                </LinearLayout>
+                <com.example.mylibrary.base.base.view.SwitchButton android:id="@id/sw_rear_mirror" android:layout_width="@dimen/dp_40" android:layout_height="@dimen/dp_24" />
+            </LinearLayout>
+            <View android:background="?recorderSdkLineColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_0_5" android:layout_marginHorizontal="@dimen/dp_16" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_video_frame_rate" android:padding="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="缩时录像帧率" />
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextFalseColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="选择合适的帧率来节约存储" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkdialogBtnLayoutTextColor" android:id="@id/tv_timelapse_rate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="关闭" android:layout_marginStart="@dimen/dp_16" />
+                <ImageView android:layout_width="@dimen/dp_16" android:layout_height="@dimen/dp_16" android:src="?recorderSdkSettingBack" android:layout_marginStart="@dimen/dp_4" />
+            </LinearLayout>
+        </com.hjq.shape.layout.ShapeLinearLayout>
+        <com.hjq.shape.layout.ShapeLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/dp_12" app:shape_radius="@dimen/dp_12" app:shape_solidColor="?recorderSdkaddDeviceBotmBgColor">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_name" android:padding="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="记录仪WiFi名称" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkdialogBtnLayoutTextColor" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="TIOWU" android:layout_marginStart="@dimen/dp_16" />
+                <ImageView android:layout_width="@dimen/dp_16" android:layout_height="@dimen/dp_16" android:src="?recorderSdkSettingBack" android:layout_marginStart="@dimen/dp_4" />
+            </LinearLayout>
+            <View android:background="?recorderSdkLineColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_0_5" android:layout_marginHorizontal="@dimen/dp_16" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_upd_pwd" android:padding="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="记录仪WiFi密码" />
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextFalseColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="修改密码后，需要到系统WiFi设置，(许改密码)重新输入新密码" />
+                </LinearLayout>
+                <ImageView android:layout_width="@dimen/dp_16" android:layout_height="@dimen/dp_16" android:src="?recorderSdkSettingBack" android:layout_marginStart="@dimen/dp_4" />
+            </LinearLayout>
+            <View android:background="?recorderSdkLineColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_0_5" android:layout_marginHorizontal="@dimen/dp_16" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="固件版本" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkdialogBtnLayoutTextColor" android:id="@id/tv_softver" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="20250520.23" android:layout_marginStart="@dimen/dp_16" />
+            </LinearLayout>
+            <View android:background="?recorderSdkLineColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_0_5" android:layout_marginHorizontal="@dimen/dp_16" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_format" android:padding="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="格式化储存卡" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkdialogBtnLayoutTextColor" android:id="@id/tv_sdformat" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="剩余20.2GB/总容量30GB" android:layout_marginStart="@dimen/dp_16" />
+                <ImageView android:layout_width="@dimen/dp_16" android:layout_height="@dimen/dp_16" android:src="?recorderSdkSettingBack" android:layout_marginStart="@dimen/dp_4" />
+            </LinearLayout>
+            <View android:background="?recorderSdkLineColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_0_5" android:layout_marginHorizontal="@dimen/dp_16" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_factory_restoration" android:padding="@dimen/dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextColor" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="恢复出厂设置" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.hjq.shape.layout.ShapeLinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

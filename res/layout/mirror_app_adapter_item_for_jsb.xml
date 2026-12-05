@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="88.0dp" android:layout_height="100.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_app_icon" android:layout_width="64.0dp" android:layout_height="64.0dp" android:layout_marginTop="8.0dp" android:src="@drawable/third_app_add" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="@dimen/t_2" android:textColor="@color/c_t1" android:ellipsize="end" android:gravity="center" android:id="@id/tv_app_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="添加应用" android:singleLine="true" android:layout_below="@id/iv_app_icon" android:layout_centerHorizontal="true" />
+    <CheckBox android:id="@id/cb_added" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginTop="-8.0dp" android:layout_marginRight="-8.0dp" android:button="@drawable/theme_ivi_third_ic_select" android:layout_alignTop="@id/iv_app_icon" android:layout_alignRight="@id/iv_app_icon" />
+</RelativeLayout>

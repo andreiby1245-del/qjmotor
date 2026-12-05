@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="306.0dp" android:layout_marginBottom="20.0dp" android:layout_marginHorizontal="12.0dp" app:bgColor="@color/dialog_bg_white" app:cornerRadius="24.0dp" app:cornerType="rounderAll">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginHorizontal="@dimen/activity_horizontal_margin">
+            <ImageView android:id="@id/dialog_sound_send_close" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_near_close" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <TextView android:textSize="@dimen/font_pro" android:textColor="@color/font_bold" android:layout_gravity="center_horizontal" android:id="@id/dialog_sound_send_title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.qianjiang.baselib.customview.CircularProgressBar android:layout_gravity="center_horizontal" android:id="@id/dialog_sound_send_progress" android:visibility="visible" android:layout_width="100.0dp" android:layout_height="100.0dp" android:layout_marginTop="40.0dp" app:customAngle="270" app:maxProgress="100" app:progress="0" app:progressbarBackgroundColor="@color/weight_bg_gray" app:progressbarColor="@color/_2ba471" app:strokeWidth="6.0dp" style="?android:progressBarStyleLarge" />
+    </com.qianjiang.baselib.customview.CustomLinearLayout>
+</LinearLayout>

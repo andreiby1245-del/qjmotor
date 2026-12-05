@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/all_layout_bg" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/system_title" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height">
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_personal_message_back" android:paddingLeft="@dimen/y30" android:layout_width="@dimen/y200" android:layout_height="match_parent" android:layout_alignParentLeft="true">
+            <ImageView android:id="@id/iv_personal_message_back" android:background="@drawable/common_back_selector" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/text_size_middle54" android:textColor="@color/white" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/personal_message_title" android:layout_centerInParent="true" />
+        <View android:background="@color/color_blank" android:layout_width="match_parent" android:layout_height="@dimen/y1" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <in.srain.cube.views.ptr.PtrFrameLayout android:id="@id/rotate_header_list_view_frame" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="@dimen/y12" android:layout_below="@id/system_title" app:ptr_duration_to_close_header="300" app:ptr_keep_header_when_refresh="true" app:ptr_pull_to_fresh="false" app:ptr_ratio_of_header_height_to_refresh="1.2" app:ptr_resistance="1.7">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/lv_personal_message_center_container" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/x54" android:layout_marginRight="@dimen/x54" android:numColumns="1" />
+    </in.srain.cube.views.ptr.PtrFrameLayout>
+    <ImageView android:id="@id/iv_request_content_failed" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/request_content_failed" android:layout_centerInParent="true" />
+</RelativeLayout>

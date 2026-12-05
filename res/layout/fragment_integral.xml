@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/black" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/layout_integral_title" android:layout_width="match_parent" android:layout_height="@dimen/x170" layout="@layout/layout_system_common_title" />
+    <View android:background="@color/white_title_stroke" android:layout_width="match_parent" android:layout_height="@dimen/x1" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <net.easyconn.carman.system.view.CustomWebView android:id="@id/web_view" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <net.easyconn.carman.system.footmark.view.FootMarkCheckNetWorkView android:id="@id/check_net_work_integral" android:background="#161616" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </RelativeLayout>
+</LinearLayout>

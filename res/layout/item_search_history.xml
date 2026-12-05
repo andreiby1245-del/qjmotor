@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qianjiang.baselib.customview.CustomRelativeLayout android:layout_width="wrap_content" android:layout_height="30.0dp" app:bgColor="@color/weight_bg_gray" app:cornerRadius="8.0dp" app:cornerType="rounderAll"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textColor="@color/font_bold" android:id="@id/item_search_history_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:layout_marginHorizontal="12.0dp" />
+</com.qianjiang.baselib.customview.CustomRelativeLayout>

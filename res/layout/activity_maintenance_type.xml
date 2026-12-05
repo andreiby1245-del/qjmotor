@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_maintenance_type_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="选择服务类型" app:line_Gone="true" />
+    <net.lucode.hackware.magicindicator.MagicIndicator android:id="@id/ac_maintenance_type_tab" android:layout_width="match_parent" android:layout_height="@dimen/dp_45" android:layout_marginTop="10.0dp" />
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/ac_maintenance_type_vp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" />
+    <Button android:id="@id/ac_maintenance_type_sure" android:layout_height="40.0dp" android:layout_marginBottom="20.0dp" android:text="确认" android:layout_marginHorizontal="@dimen/common_marginHorizontal" style="@style/form_btn" />
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/item_motor_choose_sku_image_ll" android:layout_width="54.0dp" android:layout_height="54.0dp" android:layout_marginStart="@dimen/common_marginHorizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/item_motor_choose_sku_image_desc" android:layout_width="38.0dp" android:layout_height="38.0dp" android:scaleType="centerCrop" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:background="@drawable/shape_bg_ffffff_radius_8" android:layout_width="132.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/font_default" android:textStyle="bold" android:textColor="@color/font_bold" android:id="@id/custom_attach_popup_add_motor_motor" android:paddingTop="@dimen/common_marginVertical" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="添加摩托车" android:paddingHorizontal="@dimen/common_marginHorizontal" />
+    <TextView android:textSize="@dimen/font_default" android:textStyle="bold" android:textColor="@color/font_bold" android:id="@id/custom_attach_popup_add_motor_bicycle" android:paddingTop="8.0dp" android:paddingBottom="@dimen/common_marginVertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="添加电动自行车" android:paddingHorizontal="@dimen/common_marginHorizontal" />
+</LinearLayout>

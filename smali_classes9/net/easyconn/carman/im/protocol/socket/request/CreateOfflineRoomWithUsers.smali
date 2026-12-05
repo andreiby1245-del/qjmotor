@@ -1,0 +1,141 @@
+.class public Lnet/easyconn/carman/im/protocol/socket/request/CreateOfflineRoomWithUsers;
+.super Lnet/easyconn/carman/im/protocol/socket/request/parent/SocketRequest;
+.source "SourceFile"
+
+
+# instance fields
+.field private a:Ljava/lang/String;
+
+.field private b:[J
+
+
+# direct methods
+.method public constructor <init>(Lnet/easyconn/carman/im/protocol/socket/request/parent/ISocketRequestAction;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lnet/easyconn/carman/im/protocol/socket/request/parent/SocketRequest;-><init>(Lnet/easyconn/carman/im/protocol/socket/request/parent/ISocketRequestAction;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method protected getRequestEvent()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "createOfflineRoomWithUsers"
+
+    return-object v0
+.end method
+
+.method protected getRequestJson()Lorg/json/JSONObject;
+    .locals 7
+
+    iget-object v0, p0, Lnet/easyconn/carman/im/protocol/socket/request/CreateOfflineRoomWithUsers;->b:[J
+
+    if-eqz v0, :cond_2
+
+    array-length v0, v0
+
+    if-lez v0, :cond_2
+
+    :try_start_0
+    new-instance v0, Lorg/json/JSONObject;
+
+    invoke-direct {v0}, Lorg/json/JSONObject;-><init>()V
+    :try_end_0
+    .catch Lorg/json/JSONException; {:try_start_0 .. :try_end_0} :catch_1
+
+    :try_start_1
+    new-instance v1, Lorg/json/JSONArray;
+
+    invoke-direct {v1}, Lorg/json/JSONArray;-><init>()V
+
+    iget-object v2, p0, Lnet/easyconn/carman/im/protocol/socket/request/CreateOfflineRoomWithUsers;->b:[J
+
+    array-length v3, v2
+
+    const/4 v4, 0x0
+
+    :goto_0
+    if-ge v4, v3, :cond_0
+
+    aget-wide v5, v2, v4
+
+    invoke-virtual {v1, v5, v6}, Lorg/json/JSONArray;->put(J)Lorg/json/JSONArray;
+
+    add-int/lit8 v4, v4, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const-string v2, "invitedUsers"
+
+    invoke-virtual {v0, v2, v1}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+
+    iget-object v1, p0, Lnet/easyconn/carman/im/protocol/socket/request/CreateOfflineRoomWithUsers;->a:Ljava/lang/String;
+
+    invoke-static {v1}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v1
+    :try_end_1
+    .catch Lorg/json/JSONException; {:try_start_1 .. :try_end_1} :catch_0
+
+    if-nez v1, :cond_1
+
+    const-string v1, "name"
+
+    :try_start_2
+    iget-object v2, p0, Lnet/easyconn/carman/im/protocol/socket/request/CreateOfflineRoomWithUsers;->a:Ljava/lang/String;
+
+    invoke-virtual {v0, v1, v2}, Lorg/json/JSONObject;->put(Ljava/lang/String;Ljava/lang/Object;)Lorg/json/JSONObject;
+    :try_end_2
+    .catch Lorg/json/JSONException; {:try_start_2 .. :try_end_2} :catch_0
+
+    :cond_1
+    return-object v0
+
+    :catch_0
+    move-exception v1
+
+    goto :goto_1
+
+    :catch_1
+    move-exception v0
+
+    move-object v1, v0
+
+    const/4 v0, 0x0
+
+    :goto_1
+    const-string v2, "IM-SocketRequest"
+
+    invoke-static {v2, v1}, Lnet/easyconn/carman/utils/L;->e(Ljava/lang/String;Ljava/lang/Throwable;)V
+
+    return-object v0
+
+    :cond_2
+    new-instance v0, Lnet/easyconn/carman/im/protocol/socket/request/parent/SocketRequest$NoEmitException;
+
+    const-string v1, "invite users is null"
+
+    invoke-direct {v0, v1}, Lnet/easyconn/carman/im/protocol/socket/request/parent/SocketRequest$NoEmitException;-><init>(Ljava/lang/String;)V
+
+    throw v0
+.end method
+
+.method public setName(Ljava/lang/String;)V
+    .locals 0
+
+    iput-object p1, p0, Lnet/easyconn/carman/im/protocol/socket/request/CreateOfflineRoomWithUsers;->a:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method public setUsers([J)V
+    .locals 0
+
+    iput-object p1, p0, Lnet/easyconn/carman/im/protocol/socket/request/CreateOfflineRoomWithUsers;->b:[J
+
+    return-void
+.end method

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/album_list_root" android:background="@color/C_Main_BG" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/fragment_xmly_album_list_sort_iv" android:layout_width="45.0dp" android:layout_height="48.0dp" android:layout_marginLeft="14.0dp" android:layout_marginRight="14.0dp" android:src="@drawable/xmly_sort_list_up" android:layout_alignParentRight="true" />
+    <ImageView android:id="@id/fragment_xmly_album_list_add_iv" android:layout_width="45.0dp" android:layout_height="48.0dp" android:src="@drawable/xmly_my_sub_unsub" android:layout_toLeftOf="@id/fragment_xmly_album_list_sort_iv" />
+    <LinearLayout android:id="@id/rl_title" android:layout_width="match_parent" android:layout_height="48.0dp">
+        <ImageView android:id="@id/fragment_xmly_album_list_back" android:layout_width="40.0dp" android:layout_height="match_parent" android:src="@drawable/common_back_selector" android:scaleType="centerInside" />
+    </LinearLayout>
+    <View android:id="@id/fragment_xmly_album_list_view1" android:background="@color/C_List_Line" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginTop="47.0dp" />
+    <TextView android:textSize="@dimen/phone_text_title_size" android:textColor="@color/C_Text_Main" android:ellipsize="marquee" android:gravity="center_vertical" android:id="@id/fragment_xmly_album_list_title" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginLeft="50.0dp" android:text="订阅列表" android:singleLine="true" android:layout_toLeftOf="@id/fragment_xmly_album_list_add_iv" android:marqueeRepeatLimit="marquee_forever" />
+    <com.scwang.smartrefresh.layout.SmartRefreshLayout android:id="@id/fragment_xmly_album_list_refresh" android:background="@color/color_080808" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/rl_title">
+        <net.easyconn.carman.view.ListRefreshHeaderView android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/fragment_xmly_album_list_recycle_view" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <net.easyconn.carman.view.ListRefreshFooterView android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </com.scwang.smartrefresh.layout.SmartRefreshLayout>
+    <net.easyconn.carman.music.widget.XmlyFloatImageview android:id="@id/fragment_xmly_album_list_float" android:layout_width="78.0dp" android:layout_height="78.0dp" android:layout_marginRight="20.0dp" android:layout_marginBottom="20.0dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" app:type="0" />
+    <include android:background="@color/color_080808" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/rl_title" layout="@layout/layout_page_empty" />
+</RelativeLayout>

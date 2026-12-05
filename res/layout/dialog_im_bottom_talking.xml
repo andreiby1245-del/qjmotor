@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/im_popup_dialog_bg" android:layout_width="match_parent" android:layout_height="@dimen/im_popup_bottom_style_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="@dimen/im_popup_bottom_style_height" android:layout_height="@dimen/im_popup_bottom_style_height">
+        <ImageView android:layout_gravity="center" android:id="@id/iv_requesting_icon" android:layout_width="@dimen/im_popup_bottom_icon_size" android:layout_height="@dimen/im_popup_bottom_icon_size" android:src="@drawable/im_popup_bottom_requesting_icon" />
+        <ProgressBar android:layout_gravity="center" android:layout_width="@dimen/im_popup_bottom_icon_size" android:layout_height="@dimen/im_popup_bottom_icon_size" android:indeterminateDrawable="@drawable/im_popup_bottom_requesting_progress_anim" />
+    </FrameLayout>
+    <RelativeLayout android:id="@id/rl_talking" android:layout_width="match_parent" android:layout_height="match_parent" />
+</RelativeLayout>

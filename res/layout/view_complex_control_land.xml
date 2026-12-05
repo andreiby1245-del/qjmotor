@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|bottom" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_back_home" android:layout_width="@dimen/map_item_icon_width" android:layout_height="@dimen/map_item_icon_height" />
+    <View android:id="@id/v_space" android:layout_width="@dimen/map_item_icon_width" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <net.easyconn.carman.navi.driver.view.common.MapTrafficView android:id="@id/traffic_view" android:layout_width="@dimen/map_item_icon_width" android:layout_height="@dimen/map_item_icon_height" />
+    <ImageView android:id="@id/iv_car_mode" android:layout_width="@dimen/map_item_icon_width" android:layout_height="@dimen/map_item_icon_width" />
+    <ImageView android:id="@id/iv_replan_view" android:layout_width="@dimen/map_item_icon_width" android:layout_height="@dimen/map_item_icon_height" />
+    <LinearLayout android:orientation="vertical" android:layout_width="@dimen/map_item_icon_width" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_zoom_in" android:layout_width="@dimen/map_item_icon_width" android:layout_height="wrap_content" />
+        <ImageView android:id="@id/iv_zoom_out" android:layout_width="@dimen/map_item_icon_width" android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

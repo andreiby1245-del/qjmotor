@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/L_1"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_play_all" android:layout_width="wrap_content" android:layout_height="@dimen/h_status" android:paddingStart="12.0dp" android:paddingEnd="12.0dp" android:layout_marginStart="20.0dp">
+        <TextView android:textSize="@dimen/t_3" android:gravity="center_vertical" android:id="@id/tv_play_select" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/play_all" />
+        <ImageView android:id="@id/img_play_select" android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/theme_ivi_music_title_ic_playall" android:layout_marginStart="4.0dp" />
+    </LinearLayout>
+    <ImageView android:id="@id/img_play_more" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/local_more_selector" android:scaleType="centerInside" android:layout_marginEnd="20.0dp" />
+</LinearLayout>

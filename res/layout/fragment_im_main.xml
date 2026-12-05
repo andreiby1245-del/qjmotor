@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/all_layout_bg" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height">
+        <ImageView android:id="@id/iv_back" android:layout_width="@dimen/all_layout_title_height" android:layout_height="match_parent" android:src="@drawable/common_back_selector" android:scaleType="center" />
+        <TextView android:textSize="18.0dp" android:textColor="@color/white" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/my_group" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/iv_add" android:layout_width="@dimen/all_layout_title_height" android:layout_height="match_parent" android:src="@drawable/home_view_phone_add" android:scaleType="center" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <View android:background="#26ffffff" android:visibility="visible" android:layout_width="match_parent" android:layout_height="@dimen/x1" android:layout_alignParentBottom="true" />
+    <net.easyconn.carman.im.view.RoomNewListView android:id="@id/room_list_view" android:background="@color/all_layout_bg" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+</LinearLayout>

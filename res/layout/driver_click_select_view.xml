@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_select_point_title" android:layout_width="match_parent" android:layout_height="@dimen/map_item_icon_height" android:layout_marginLeft="@dimen/common_view_min_margin" android:layout_marginTop="@dimen/common_view_middle_margin" android:layout_marginRight="@dimen/common_view_min_margin" android:layout_alignParentTop="true">
+        <RelativeLayout android:id="@id/rl_back" android:layout_width="@dimen/title_height" android:layout_height="match_parent">
+            <ImageView android:id="@id/iv_back" android:layout_width="@dimen/x43" android:layout_height="@dimen/x73" android:layout_marginTop="6.0dp" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/rl_search" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:id="@id/iv_voice" android:paddingLeft="@dimen/x36" android:paddingRight="@dimen/x36" android:layout_width="wrap_content" android:layout_height="@dimen/x69" android:src="@drawable/driver_follow_icon_light_voice" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <RelativeLayout android:id="@id/rl_input" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/iv_voice" android:layout_centerVertical="true">
+                <ImageView android:id="@id/iv_search" android:layout_width="@dimen/x69" android:layout_height="@dimen/x69" android:layout_marginLeft="@dimen/x36" android:layout_centerVertical="true" />
+                <TextView android:textSize="@dimen/x48" android:textColor="@color/black_0_6" android:id="@id/tv_input_hint" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x24" android:layout_toRightOf="@id/iv_search" android:layout_centerVertical="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/x150" android:layout_marginLeft="@dimen/y48" android:layout_marginRight="@dimen/y48" android:layout_marginBottom="@dimen/common_view_min_margin" android:layout_alignParentBottom="true">
+        <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/C_Text_Main" android:gravity="center_vertical" android:id="@id/tv_address" android:background="@drawable/theme_bg_click_select_map_address" android:paddingLeft="@dimen/x40" android:paddingRight="@dimen/x40" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/on_search_ing" android:singleLine="true" android:drawablePadding="@dimen/x40" android:layout_weight="1.0" />
+        <View android:layout_width="@dimen/common_view_min_margin" android:layout_height="match_parent" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_action" android:background="@drawable/theme_bg_click_select_map_address" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <RelativeLayout android:id="@id/rl_action" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/text_size_normal" android:gravity="center_vertical" android:id="@id/tv_action" android:paddingLeft="@dimen/x32" android:paddingRight="@dimen/x32" android:layout_width="wrap_content" android:layout_height="match_parent" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rl_favorite" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/black_0_6" android:gravity="center_vertical" android:id="@id/tv_favorite" android:paddingLeft="@dimen/x32" android:paddingRight="@dimen/x32" android:layout_width="wrap_content" android:layout_height="match_parent" android:drawableLeft="@drawable/general_icon_no_favorite" android:drawablePadding="@dimen/x32" />
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/common_view_min_margin" android:layout_marginBottom="@dimen/x168" android:layout_alignParentRight="true" android:layout_alignParentBottom="true">
+        <net.easyconn.carman.navi.driver.view.common.MapTrafficView android:id="@id/traffic_view" android:layout_width="@dimen/map_item_icon_width" android:layout_height="@dimen/map_item_icon_height" />
+        <net.easyconn.carman.navi.driver.view.common.MapZoomControllerView android:id="@id/zoom_controller_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_view_min_margin" />
+    </LinearLayout>
+    <net.easyconn.carman.navi.driver.view.common.MapSingleLocationView android:id="@id/location_view" android:layout_width="@dimen/map_item_icon_width" android:layout_height="@dimen/map_item_icon_height" android:layout_marginLeft="@dimen/common_view_min_margin" android:layout_marginBottom="@dimen/x168" android:layout_alignParentBottom="true" />
+    <ImageView android:id="@id/iv_map_center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/general_icon_map_center" android:layout_centerInParent="true" />
+    <ImageView android:id="@id/iv_click_select" android:background="@drawable/general_icon_map_click_select" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_above="@id/iv_map_center" android:layout_centerHorizontal="true" />
+</RelativeLayout>

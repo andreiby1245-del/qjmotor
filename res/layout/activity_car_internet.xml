@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <ScrollView android:id="@id/ac_car_internet_scroll" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:id="@id/ac_car_internet_function_desc" android:background="#0d0d0d" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/ic_car_internet_bg" android:scaleType="centerCrop" />
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <View android:id="@id/ac_car_internet_banner_top" android:layout_width="wrap_content" android:layout_height="0.0dp" />
+                    <com.youth.banner.Banner android:id="@id/ac_car_internet_banner" android:layout_width="match_parent" android:layout_height="122.0dp" android:layout_marginTop="@dimen/common_marginVertical" app:banner_auto_loop="false" app:banner_infinite_loop="false" />
+                    <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="146.0dp" app:bgColor="@color/com_white" app:cornerRadius="12.0dp" app:cornerType="rounderTopAll">
+                        <net.lucode.hackware.magicindicator.MagicIndicator android:id="@id/ac_car_internet_tab" android:layout_width="match_parent" android:layout_height="@dimen/dp_45" android:layout_marginTop="10.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/ac_car_internet_recycler" android:layout_width="match_parent" android:layout_height="130.0dp" />
+                        <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:id="@id/ac_car_internet_explain_ll" android:padding="@dimen/common_margin" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/common_marginHorizontal" app:bgColor="@color/page_bg_gray" app:cornerRadius="4.0dp" app:cornerType="rounderAll">
+                            <TextView android:textSize="@dimen/font_pro" android:textStyle="bold" android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="服务说明" />
+                            <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_regular" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginHorizontal" android:text="1. 钱江摩托为您提供为期一年免费的智能车联流量服务，起始时间从您购车经销商为您注册建档或您驾驶车辆超过5公里开始计算；\n\n2. 智能车联流量服务到期您仍未续费，将停止提供部分车联功能，如：防盗、滑动解锁、骑行轨迹、里程记录、电子围栏等；但您仍可使用智能车联基础服务，如：车辆定位、车辆设置、OTA升级；\n\n3. 续费成功后，将自动给车辆延期流量服务，流量服务不支持转让、服务终止及退款。" android:lineSpacingMultiplier="1.2" />
+                        </com.qianjiang.baselib.customview.CustomLinearLayout>
+                        <TextView android:textSize="@dimen/font_pro" android:textStyle="bold" android:textColor="@color/font_bold" android:id="@id/ac_car_internet_pay_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" android:text="充值方式" android:layout_marginStart="@dimen/common_marginHorizontal" />
+                        <LinearLayout android:gravity="center_vertical" android:id="@id/ac_car_internet_zfb" android:visibility="gone" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginVertical="@dimen/common_marginVertical" android:paddingHorizontal="@dimen/common_marginHorizontal">
+                            <ImageView android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_pay_zfb" />
+                            <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/common_marginHorizontal" android:text="支付宝支付" android:layout_weight="1.0" />
+                            <ImageView android:id="@id/ac_car_internet_zfb_radio" android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/icon_unchoose2" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/ac_car_internet_wx" android:visibility="gone" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginTop="@dimen/common_marginVertical" android:paddingHorizontal="@dimen/common_marginHorizontal">
+                            <ImageView android:layout_width="28.0dp" android:layout_height="28.0dp" android:src="@drawable/ic_pay_wx" />
+                            <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/common_marginHorizontal" android:text="微信支付" android:layout_weight="1.0" />
+                            <ImageView android:id="@id/ac_car_internet_wx_radio" android:layout_width="18.0dp" android:layout_height="18.0dp" android:src="@drawable/icon_unchoose2" />
+                        </LinearLayout>
+                    </com.qianjiang.baselib.customview.CustomLinearLayout>
+                </LinearLayout>
+            </RelativeLayout>
+        </ScrollView>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <View android:id="@id/ac_car_internet_status_bar" android:background="@color/transparent_moto" android:layout_width="match_parent" android:layout_height="@dimen/dp_0" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ac_car_internet_title_ll" android:background="@color/transparent_moto" android:layout_width="match_parent" android:layout_height="?actionBarSize">
+                <ImageView android:id="@id/ac_car_internet_return" android:layout_width="@dimen/dp_50" android:layout_height="@dimen/dp_50" android:src="@drawable/ic_title_back" android:scaleType="centerInside" android:layout_marginStart="4.0dp" app:tint="@color/always_white" />
+                <TextView android:textSize="@dimen/sp_17" android:textStyle="bold" android:textColor="@color/always_white" android:gravity="center" android:id="@id/ac_car_internet_title" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="智能车联服务" android:layout_weight="1.0" />
+                <TextView android:textSize="@dimen/font_big" android:textColor="@color/always_white" android:id="@id/ac_car_internet_history" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="购买记录" android:layout_marginEnd="@dimen/common_marginHorizontal" />
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ac_car_internet_checkbox_ll" android:background="@color/page_bg_gray" android:visibility="gone" android:layout_width="match_parent" android:layout_height="38.0dp" android:layout_above="@id/ac_car_internet_btn_pay" android:paddingHorizontal="@dimen/common_marginHorizontal">
+        <androidx.appcompat.widget.AppCompatCheckBox android:textColor="@color/font_regular" android:gravity="center_vertical" android:id="@id/ac_car_internet_checkbox" android:layout_width="20.0dp" android:layout_height="20.0dp" android:checked="false" android:button="@drawable/selector_check_state_yellow" android:paddingHorizontal="6.0dp" />
+        <TextView android:textSize="13.0sp" android:textColor="@color/font_regular" android:id="@id/ac_car_internet_auto" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="同意《自动续费协议》，到期自动续费，可随时取消" android:lineSpacingMultiplier="1.2" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+    <Button android:id="@id/ac_car_internet_btn_pay" android:visibility="gone" android:layout_marginTop="8.0dp" android:text="立即支付" android:layout_above="@id/ac_car_internet_policy" android:layout_marginHorizontal="@dimen/common_marginHorizontal" style="@style/form_btn" />
+    <TextView android:textSize="13.0sp" android:textColor="@color/font_regular" android:id="@id/ac_car_internet_policy" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="购买智能车联服务，代表接受《会员服务协议》" android:layout_marginHorizontal="@dimen/common_marginHorizontal" android:layout_marginVertical="8.0dp" />
+</LinearLayout>

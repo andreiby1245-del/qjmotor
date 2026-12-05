@@ -1,0 +1,36 @@
+.class public final synthetic Lnet/easyconn/carman/qr/QrScanView$$ExternalSyntheticLambda5;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic f$0:Lnet/easyconn/carman/qr/QrScanView;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lnet/easyconn/carman/qr/QrScanView;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lnet/easyconn/carman/qr/QrScanView$$ExternalSyntheticLambda5;->f$0:Lnet/easyconn/carman/qr/QrScanView;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lnet/easyconn/carman/qr/QrScanView$$ExternalSyntheticLambda5;->f$0:Lnet/easyconn/carman/qr/QrScanView;
+
+    invoke-static {v0}, Lnet/easyconn/carman/qr/QrScanView;->$r8$lambda$JlPlB-BrW6Qw3ulpEVil-JzPb5M(Lnet/easyconn/carman/qr/QrScanView;)V
+
+    return-void
+.end method

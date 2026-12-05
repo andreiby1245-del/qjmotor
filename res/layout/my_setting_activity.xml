@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_gray" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_my_setting_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="设置中心" />
+    <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginHorizontal="12.0dp" android:paddingHorizontal="12.0dp" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+        <com.qianjiang.ranyoumotorcycle.widget.ComOptionView android:id="@id/ac_my_setting_info" android:layout_width="match_parent" android:layout_height="wrap_content" app:left_icon="@drawable/ic_set_person" app:left_title_text="个人资料" />
+        <com.qianjiang.ranyoumotorcycle.widget.ComOptionView android:id="@id/ac_my_setting_account" android:layout_width="match_parent" android:layout_height="wrap_content" app:left_icon="@drawable/ic_set_safe" app:left_title_text="帐号与安全" />
+        <com.qianjiang.ranyoumotorcycle.widget.ComOptionView android:id="@id/ac_my_setting_notify" android:layout_width="match_parent" android:layout_height="wrap_content" app:left_icon="@drawable/ic_set_notify" app:left_title_text="通知设置" />
+        <com.qianjiang.ranyoumotorcycle.widget.ComOptionView android:id="@id/ac_my_setting_theme" android:layout_width="match_parent" android:layout_height="wrap_content" app:left_icon="@drawable/ic_set_dark" app:left_title_text="深色模式" />
+    </com.qianjiang.baselib.customview.CustomLinearLayout>
+    <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="12.0dp" android:paddingHorizontal="12.0dp" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+        <com.qianjiang.ranyoumotorcycle.widget.ComOptionView android:id="@id/ac_my_setting_praise" android:layout_width="match_parent" android:layout_height="wrap_content" app:left_icon="@drawable/ic_set_praise" app:left_title_text="鼓励一下" />
+        <com.qianjiang.ranyoumotorcycle.widget.ComOptionView android:id="@id/ac_my_setting_clean_screen" android:layout_width="match_parent" android:layout_height="wrap_content" app:left_icon="@drawable/ic_set_screen" app:left_title_text="清除导航投屏配对关系" />
+        <com.qianjiang.ranyoumotorcycle.widget.ComOptionView android:id="@id/ac_my_setting_clean_cache" android:layout_width="match_parent" android:layout_height="wrap_content" app:left_icon="@drawable/ic_set_cache" app:left_title_text="清除缓存" />
+        <com.qianjiang.ranyoumotorcycle.widget.ComOptionView android:id="@id/ac_my_setting_about" android:layout_width="match_parent" android:layout_height="wrap_content" app:left_icon="@drawable/ic_set_about" app:left_title_text="关于我们" app:line_gone="true" />
+    </com.qianjiang.baselib.customview.CustomLinearLayout>
+    <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="12.0dp" android:paddingHorizontal="12.0dp" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+        <com.qianjiang.ranyoumotorcycle.widget.ComOptionView android:id="@id/ac_my_setting_exit" android:layout_width="match_parent" android:layout_height="wrap_content" app:left_icon="@drawable/ic_set_exit" app:left_title_text="退出登录" app:line_gone="true" />
+    </com.qianjiang.baselib.customview.CustomLinearLayout>
+</LinearLayout>

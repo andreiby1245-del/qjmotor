@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/all_layout_bg" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout style="@style/title_view_style">
+        <ImageView android:id="@id/iv_back" android:layout_width="@dimen/general_title_height" android:layout_height="@dimen/general_title_height" android:src="@drawable/common_back_selector" android:scaleType="centerInside" />
+        <TextView android:id="@id/tv_title" android:text="@string/navi_setting" style="@style/title_text_view_style" />
+    </RelativeLayout>
+    <View android:id="@id/v_title_line" style="@style/general_land_line_1px" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <RelativeLayout android:orientation="horizontal" android:id="@id/rl_preference_main" android:background="@color/all_card_bg" android:paddingLeft="@dimen/card_left_right_margin_54" android:paddingRight="@dimen/card_left_right_margin_54" android:layout_width="match_parent" android:layout_height="@dimen/x192" android:layout_marginTop="@dimen/x24">
+                <TextView android:textSize="@dimen/text_size_middle54" android:textColor="@color/white" android:id="@id/tv_preference" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting_navigation_preference" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                <LinearLayout android:orientation="horizontal" android:id="@id/ll_preference" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/tv_preference" android:layout_centerVertical="true">
+                    <net.easyconn.carman.common.view.NavigationSettingItemView android:id="@id/cb_congestion" android:layout_width="@dimen/x225" android:layout_height="@dimen/x96" app:isEnable="true" app:text="@string/path_strategy_avoid_congestion" />
+                    <net.easyconn.carman.common.view.NavigationSettingItemView android:id="@id/cb_avoidhightspeed" android:layout_width="@dimen/x225" android:layout_height="@dimen/x96" android:layout_marginLeft="@dimen/x24" app:isEnable="true" app:text="@string/path_strategy_avoid_high_speed" />
+                    <net.easyconn.carman.common.view.NavigationSettingItemView android:id="@id/cb_cost" android:layout_width="@dimen/x225" android:layout_height="@dimen/x96" android:layout_marginLeft="@dimen/x24" app:isEnable="true" app:text="@string/path_strategy_avoid_cost" />
+                    <net.easyconn.carman.common.view.NavigationSettingItemView android:id="@id/cb_hightspeed" android:layout_width="@dimen/x225" android:layout_height="@dimen/x96" android:layout_marginLeft="@dimen/x24" app:isEnable="true" app:text="@string/path_strategy_priority_high_speed" />
+                </LinearLayout>
+            </RelativeLayout>
+            <net.easyconn.carman.common.view.Space android:layout_width="match_parent" android:layout_height="@dimen/x24" />
+            <LinearLayout android:orientation="vertical" android:background="@color/all_card_bg" android:paddingLeft="@dimen/card_left_right_margin_54" android:paddingRight="@dimen/card_left_right_margin_54" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/x192">
+                    <TextView android:textSize="@dimen/text_size_middle54" android:textColor="@color/white" android:id="@id/tv_car_line" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting_navigation_car_line" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                    <CheckBox android:id="@id/cb_lock_carline" android:background="@drawable/system_checkbox_style_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@null" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                </RelativeLayout>
+                <View android:id="@id/view_car_divide" android:layout_marginLeft="@dimen/card_left_right_margin_54" android:layout_marginRight="@dimen/card_left_right_margin_54" style="@style/general_land_line_2px" />
+                <RelativeLayout android:id="@id/rl_car_number_add" android:background="@drawable/system_card_bg_selector" android:layout_width="match_parent" android:layout_height="@dimen/x192">
+                    <TextView android:textSize="@dimen/text_size_middle54" android:textColor="@color/white" android:id="@id/tv_car_number_add" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting_navigation_car_number_add" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                    <ImageView android:id="@id/iv_car_number_add" android:background="@drawable/system_more" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                </RelativeLayout>
+            </LinearLayout>
+            <net.easyconn.carman.common.view.Space android:layout_width="match_parent" android:layout_height="@dimen/x24" />
+            <RelativeLayout android:id="@id/rl_map_mode_main" android:background="@color/all_card_bg" android:paddingLeft="@dimen/card_left_right_margin_54" android:paddingRight="@dimen/card_left_right_margin_54" android:layout_width="match_parent" android:layout_height="@dimen/x192">
+                <TextView android:textSize="@dimen/text_size_middle54" android:textColor="@color/white" android:id="@id/tv_map_mode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting_map_mode" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                <RadioGroup android:orientation="horizontal" android:id="@id/rg_map_mode" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <RadioButton android:textSize="@dimen/x40" android:textColor="@color/check_color_selector" android:gravity="center" android:id="@id/rb_light" android:background="@drawable/setting_map_mode_button" android:layout_width="@dimen/x225" android:layout_height="@dimen/x96" android:button="@null" android:text="@string/setting_map_mode_light" />
+                    <RadioButton android:textSize="@dimen/x40" android:textColor="@color/check_color_selector" android:gravity="center" android:id="@id/rb_night" android:background="@drawable/setting_map_mode_button" android:layout_width="@dimen/x225" android:layout_height="@dimen/x96" android:layout_marginLeft="@dimen/x24" android:button="@null" android:text="@string/setting_map_mode_night" />
+                    <RadioButton android:textSize="@dimen/x40" android:textColor="@color/check_color_selector" android:gravity="center" android:id="@id/rb_auto" android:background="@drawable/setting_map_mode_button" android:layout_width="@dimen/x225" android:layout_height="@dimen/x96" android:layout_marginLeft="@dimen/x24" android:button="@null" android:text="@string/setting_map_mode_auto" />
+                </RadioGroup>
+            </RelativeLayout>
+            <net.easyconn.carman.common.view.Space android:layout_width="match_parent" android:layout_height="@dimen/x24" />
+            <RelativeLayout android:id="@id/rl_broadcast_main" android:background="@color/all_card_bg" android:paddingLeft="@dimen/card_left_right_margin_54" android:paddingRight="@dimen/card_left_right_margin_54" android:layout_width="match_parent" android:layout_height="@dimen/x192">
+                <TextView android:textSize="@dimen/text_size_middle54" android:textColor="@color/white" android:id="@id/tv_broadcast" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting_navigation_broadcast" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                <CheckBox android:id="@id/cb_broadcast" android:background="@drawable/system_checkbox_style_selector" android:visibility="visible" android:layout_width="@dimen/x188" android:layout_height="@dimen/x96" android:layout_marginTop="@dimen/x54" android:button="@null" android:layout_alignParentRight="true" />
+                <LinearLayout android:orientation="horizontal" android:id="@id/ll_broadcast" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+                    <net.easyconn.carman.common.view.NavigationSettingItemView android:id="@id/cb_eyes" android:layout_width="@dimen/x225" android:layout_height="@dimen/x96" app:text="@string/setting_navigation_broadcast_eyes" />
+                    <net.easyconn.carman.common.view.NavigationSettingItemView android:id="@id/cb_traffic" android:layout_width="@dimen/x225" android:layout_height="@dimen/x96" android:layout_marginLeft="@dimen/x24" app:text="@string/setting_navigation_broadcast_traffic" />
+                    <net.easyconn.carman.common.view.NavigationSettingItemView android:id="@id/cb_info" android:layout_width="@dimen/x225" android:layout_height="@dimen/x96" android:layout_marginLeft="@dimen/x24" app:text="@string/setting_navigation_broadcast_info" />
+                </LinearLayout>
+            </RelativeLayout>
+            <RelativeLayout android:background="@color/all_card_bg" android:paddingLeft="@dimen/x54" android:paddingRight="@dimen/x54" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/x192">
+                <TextView android:textSize="@dimen/text_size_middle54" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting_cross_large_bitmap" android:includeFontPadding="false" android:layout_centerVertical="true" />
+                <CheckBox android:id="@id/cb_cross_large" android:layout_width="@dimen/x188" android:layout_height="@dimen/x96" android:button="@drawable/system_checkbox_style_selector" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

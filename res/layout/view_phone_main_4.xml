@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/C_Main_BG" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_phone_title" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height" android:layout_alignParentTop="true">
+        <ImageView android:id="@id/iv_back" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:src="@drawable/common_back_selector" android:layout_centerVertical="true" />
+        <TextView android:textSize="18.0sp" android:textColor="@color/C_Text_Main" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/phonename" android:layout_toRightOf="@id/iv_back" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/img_dial" android:background="@drawable/dial_button_normal" android:visibility="visible" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:layout_marginRight="@dimen/x20" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/ll_phone_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/rl_phone_title">
+        <RelativeLayout android:id="@id/rl_phone_calllog" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center" android:orientation="vertical" android:id="@id/rl_wrc_guide" android:background="@color/black_0_6" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_alignParentTop="true">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_wrc_guide" android:background="@drawable/wrc_phone_bg_selector" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/card_left_right_margin_54" android:layout_marginRight="@dimen/card_left_right_margin_54">
+            <ImageView android:background="@drawable/wrc_phone_guide" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x72" />
+            <TextView android:textSize="@dimen/text_size_small" android:textColor="@color/black_0_8" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x48" android:layout_marginTop="@dimen/x60" android:layout_marginRight="@dimen/x48" android:layout_marginBottom="@dimen/x60" android:text="@string/wrc_phone_guide_description" />
+            <View android:background="@color/black_0_5" android:layout_width="match_parent" android:layout_height="@dimen/x1" />
+            <Button android:textSize="@dimen/text_size_normal" android:textColor="@color/all_text_blue" android:gravity="center" android:id="@id/tv_know" android:background="@drawable/wrc_phone_ok_selector" android:layout_width="match_parent" android:layout_height="@dimen/x144" android:text="@string/guide_know" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

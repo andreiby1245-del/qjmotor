@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_root" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/rl_album_name" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height">
+        <ImageView android:id="@id/img_back" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:src="@drawable/common_back_selector" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/phone_text_title_size" android:ellipsize="end" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="14.0dp" android:maxLines="1" android:layout_toRightOf="@id/img_back" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <View android:id="@id/list_sperator" android:background="@color/C_List_Line" android:layout_below="@id/rl_album_name" style="@style/common_line" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_qq_list" android:visibility="gone" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/list_sperator" />
+    <include android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/list_sperator" layout="@layout/layout_page_empty" />
+    <net.easyconn.carman.music.widget.PlayBall android:id="@id/play_ball" android:layout_width="match_parent" android:layout_height="match_parent" />
+</RelativeLayout>

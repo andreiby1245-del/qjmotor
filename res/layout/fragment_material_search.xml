@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/page_bg_gray" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.scwang.smart.refresh.layout.SmartRefreshLayout android:id="@id/fg_material_search_refresh" android:layout_width="match_parent" android:layout_height="match_parent" app:srlEnableAutoLoadMore="true" app:srlEnableLoadMore="true" app:srlEnableRefresh="false">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/fg_material_search_recycler" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/fg_material_search_down_ll" android:background="@color/page_bg_gray" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:paddingHorizontal="@dimen/common_marginHorizontal" android:paddingVertical="12.0dp">
+        <ImageView android:id="@id/fg_material_search_cover" android:layout_width="32.0dp" android:layout_height="32.0dp" android:scaleType="centerCrop" />
+        <TextView android:id="@id/fg_material_search_name" android:layout_weight="1.0" android:layout_marginStart="12.0dp" style="@style/font_color_bold" />
+        <TextView android:id="@id/fg_material_search_percent" android:layout_marginStart="12.0dp" style="@style/font_color_bold" />
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/item_motor_choose_sku_parts_ll" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textStyle="bold" android:id="@id/item_motor_choose_sku_parts_title" android:layout_marginStart="@dimen/common_marginHorizontal" style="@style/font_color_bold_big" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/item_motor_choose_sku_parts_recycler" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>

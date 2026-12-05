@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/navi_sdk_content_rl" android:background="?amap_navi_color_bg_route_header" android:paddingLeft="@dimen/amap_navi_search_input_widget_padding_h" android:paddingTop="@dimen/amap_navi_search_input_widget_padding_v" android:paddingRight="@dimen/amap_navi_search_input_widget_padding_h" android:paddingBottom="@dimen/amap_navi_search_input_widget_padding_v" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.amap.api.navi.view.PoiInputItemWidget android:id="@id/navi_sdk_poi_input_start" android:tag="inputitem" android:layout_marginTop="0.0dp" android:layout_alignParentTop="true" style="@style/amap_navi_poiinput_style" />
+        <com.amap.api.navi.view.PoiInputResWidget android:id="@id/navi_sdk_poi_input_res_widget" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/amap_navi_search_input_item_margin_h" android:layout_marginRight="@dimen/amap_navi_search_input_item_margin_h" android:layout_alignParentTop="true" />
+        <LinearLayout android:orientation="vertical" android:id="@id/navi_sdk_poi_input_mids" android:tag="inputitem" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/amap_navi_search_input_item_margin_h" android:layout_marginRight="@dimen/amap_navi_search_input_item_margin_h" android:layout_below="@id/navi_sdk_poi_input_start" />
+        <com.amap.api.navi.view.PoiInputItemWidget android:id="@id/navi_sdk_poi_input_dest" android:tag="inputitem" android:layout_below="@id/navi_sdk_poi_input_mids" style="@style/amap_navi_poiinput_style" />
+        <ImageView android:id="@id/navi_sdk_rl_iv_switch" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="?amap_navi_img_exchange_start_end" android:scaleType="centerInside" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/navi_sdk_rl_iv_back" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="?amap_navi_img_back_left_route_header" android:scaleType="centerInside" />
+        <ImageView android:id="@id/navi_sdk_rl_iv_add" android:padding="6.0dp" android:src="?amap_navi_img_add_passpoint" android:layout_alignTop="@id/navi_sdk_poi_input_dest" style="@style/amap_navi_poiinput_btn_style" />
+    </RelativeLayout>
+    <TextView android:textSize="@dimen/amap_navi_text_size_normal" android:textColor="?amap_navi_color_text_btn_commit" android:gravity="center" android:id="@id/navi_sdk_finish_choose_mid_btn" android:background="?amap_navi_color_bg_btn_commit" android:visibility="gone" android:layout_width="match_parent" android:layout_height="44.0dp" android:text="完成" android:layout_below="@id/navi_sdk_content_rl" />
+</merge>

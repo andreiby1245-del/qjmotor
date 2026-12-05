@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="@dimen/x970" android:layout_height="@dimen/x624"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:background="@drawable/dialog_user_top_bg" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/dialog_user_icon_size" android:layout_marginTop="@dimen/x44">
+                <net.easyconn.carman.common.view.LevelIconImageView android:id="@id/iv_icon" android:layout_width="@dimen/dialog_user_icon_size" android:layout_height="@dimen/dialog_user_icon_size" android:layout_marginLeft="@dimen/x48" android:layout_marginRight="@dimen/x48" android:scaleType="fitXY" />
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="@dimen/x54" android:textColor="#000000" android:ellipsize="end" android:gravity="left|center" android:layout_gravity="center_vertical" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/x265" android:text="attr" android:maxLines="1" android:singleLine="true" />
+                        <TextView android:textSize="@dimen/x42" android:textColor="#90000000" android:gravity="left" android:layout_gravity="center_vertical" android:id="@id/tv_id" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/common_view_min_margin" android:text="(2835688)" />
+                        <View android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+                        <TextView android:textSize="@dimen/font_size_30" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/tv_focus" android:background="@drawable/selector_text_bg_1e7fff_30" android:layout_width="@dimen/x150" android:layout_height="@dimen/y60" android:layout_marginLeft="@dimen/x26" android:layout_marginRight="@dimen/x28" android:text="@string/user_follow" />
+                    </LinearLayout>
+                    <net.easyconn.carman.common.view.Space android:layout_width="match_parent" android:layout_height="@dimen/common_view_min_margin" />
+                    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="@dimen/x42" android:textColor="#90000000" android:id="@id/tv_gender" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="男" />
+                        <net.easyconn.carman.common.view.Space android:layout_width="@dimen/x60" android:layout_height="match_parent" />
+                        <TextView android:textSize="@dimen/x42" android:textColor="#90000000" android:id="@id/tv_birth_year" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="25岁" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+                <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/common_view_middle_margin" android:layout_marginRight="@dimen/common_view_middle_margin" android:layout_weight="1.0">
+                    <TextView android:id="@id/tv_city" style="@style/dialog_im_user_tv_item_content" />
+                    <TextView android:text="城市" style="@style/dialog_im_user_tv_item_title" />
+                </LinearLayout>
+                <View android:layout_gravity="center" android:background="#33292929" android:layout_width="@dimen/x1" android:layout_height="@dimen/x90" />
+                <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/common_view_middle_margin" android:layout_marginRight="@dimen/common_view_middle_margin" android:layout_weight="1.0">
+                    <TextView android:id="@id/tv_car" style="@style/dialog_im_user_tv_item_content" />
+                    <TextView android:text="车型" style="@style/dialog_im_user_tv_item_title" />
+                </LinearLayout>
+                <View android:layout_gravity="center" android:background="#33292929" android:layout_width="@dimen/x1" android:layout_height="@dimen/x90" />
+                <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/common_view_middle_margin" android:layout_marginRight="@dimen/common_view_middle_margin" android:layout_weight="1.0">
+                    <TextView android:id="@id/tv_distance" style="@style/dialog_im_user_tv_item_content" />
+                    <TextView android:text="距离" style="@style/dialog_im_user_tv_item_title" />
+                </LinearLayout>
+                <View android:layout_gravity="center" android:background="#33292929" android:layout_width="@dimen/x1" android:layout_height="@dimen/x90" />
+                <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/common_view_middle_margin" android:layout_marginRight="@dimen/common_view_middle_margin" android:layout_weight="1.0">
+                    <TextView android:id="@id/tv_speed" style="@style/dialog_im_user_tv_item_content" />
+                    <TextView android:text="车速" style="@style/dialog_im_user_tv_item_title" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <ImageView android:id="@id/iv_close" android:visibility="gone" android:layout_width="@dimen/x104" android:layout_height="@dimen/x104" android:layout_marginTop="@dimen/x24" android:layout_marginRight="@dimen/x24" android:src="@drawable/dialog_friend_icon_close" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <ImageView android:background="@color/white" android:layout_width="match_parent" android:layout_height="1.0px" android:src="@color/color_33292929" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/x143">
+        <LinearLayout android:id="@id/rl_close" android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView android:textSize="@dimen/font_size_x48" android:textColor="@color/black" android:gravity="center" android:id="@id/tv_navi" android:background="@drawable/dialog_friend_action_left_bg" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/close" android:layout_weight="1.0" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_new_parent" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+            <TextView android:textSize="@dimen/font_size_x48" android:textColor="@color/black" android:gravity="center" android:id="@id/tv_chat" android:background="@drawable/dialog_friend_action_left_bg" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/silence_user" android:layout_weight="1.0" />
+            <ImageView android:id="@id/line_navi_own" android:background="@color/white" android:layout_width="1.0px" android:src="@color/color_33292929" style="@style/general_port_line_1px" />
+            <TextView android:textSize="@dimen/font_size_x48" android:textColor="@color/black" android:gravity="center" android:id="@id/tv_navi_own" android:background="@drawable/dialog_friend_action_middle_bg" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/close" android:layout_weight="1.0" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

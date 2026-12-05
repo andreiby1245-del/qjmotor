@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/view_root_mirror_play_window" android:background="@color/black" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/img_playtool_cover_mini" android:layout_width="106.0dp" android:layout_height="106.0dp" app:layout_constraintBottom_toTopOf="@id/tv_lyric" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" />
+    <TextView android:textSize="@dimen/t_2" android:textStyle="bold" android:textColor="@color/c_t1" android:ellipsize="end" android:gravity="center" android:id="@id/tv_lyric" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:maxLines="1" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" app:layout_constraintBottom_toTopOf="@id/tv_singer" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/img_playtool_cover_mini" />
+    <TextView android:textSize="@dimen/t_2" android:textColor="@color/c_t2" android:ellipsize="end" android:gravity="center" android:id="@id/tv_singer" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:maxLines="1" app:layout_constraintBottom_toTopOf="@id/view_progress_mini" app:layout_constraintEnd_toEndOf="@id/tv_lyric" app:layout_constraintStart_toStartOf="@id/tv_lyric" app:layout_constraintTop_toBottomOf="@id/tv_lyric" />
+    <ProgressBar android:id="@id/view_progress_mini" android:layout_width="0.0dp" android:layout_height="4.0dp" android:progressDrawable="@drawable/theme_ivi_music_ic_progress_bg" app:layout_constraintBottom_toTopOf="@id/ll_playtool" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintWidth_percent="0.75" style="@style/Widget.AppCompat.ProgressBar.Horizontal" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_playtool" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintHeight_percent="0.3" app:layout_constraintStart_toEndOf="@id/img_playtool_cover_mini">
+        <FrameLayout android:id="@id/fl_playtool_pre_mini" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center" android:id="@id/img_playtool_pre_mini" android:layout_width="48.0dp" android:layout_height="48.0dp" android:scaleType="centerInside" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/fl_playtool_playpause_mini" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center" android:id="@id/img_playtool_playpause_mini" android:layout_width="48.0dp" android:layout_height="48.0dp" android:scaleType="centerInside" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/fl_playtool_next_mini" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center" android:id="@id/img_playtool_next_mini" android:layout_width="48.0dp" android:layout_height="48.0dp" android:scaleType="centerInside" />
+        </FrameLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

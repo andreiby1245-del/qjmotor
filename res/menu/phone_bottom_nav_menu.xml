@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/theme_ivi_connect_ic_wifidirect" android:enabled="true" android:id="@id/menu_easyconn" android:title="互联" />
+    <item android:icon="@drawable/theme_ivi_connect_ic_bluetooth" android:enabled="true" android:id="@id/menu_navi" android:title="导航" />
+    <item android:icon="@drawable/theme_ivi_connect_ic_scancode" android:enabled="true" android:id="@id/menu_me" android:title="我的" />
+</menu>

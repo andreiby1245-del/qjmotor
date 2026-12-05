@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="@dimen/general_title_height">
+        <ImageView android:id="@id/iv_back" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:src="@drawable/common_back_selector" android:scaleType="center" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <View android:id="@id/ll_top_container" android:layout_width="0.0dp" android:layout_height="@dimen/x120" android:layout_marginRight="@dimen/general_item_margin_size" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/iv_back" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <EditText android:textSize="@dimen/x54" android:textColor="@color/theme_color" android:textColorHint="@color/white_0_4" android:gravity="center_vertical" android:id="@id/et_search" android:background="@null" android:paddingLeft="@dimen/x48" android:paddingRight="@dimen/x48" android:focusable="true" android:focusableInTouchMode="true" android:longClickable="false" android:layout_width="0.0dp" android:layout_height="0.0dp" android:hint="@string/please_input_destination" android:singleLine="true" android:imeOptions="actionSearch|flagNoExtractUi" android:textCursorDrawable="@drawable/theme_edittext_cursor" app:layout_constraintBottom_toBottomOf="@id/ll_top_container" app:layout_constraintLeft_toLeftOf="@id/ll_top_container" app:layout_constraintRight_toLeftOf="@id/fl_right" app:layout_constraintTop_toTopOf="@id/ll_top_container" />
+        <FrameLayout android:id="@id/fl_right" android:layout_width="34.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="@id/ll_top_container" app:layout_constraintLeft_toRightOf="@id/et_search" app:layout_constraintRight_toLeftOf="@id/tv_enter" app:layout_constraintTop_toTopOf="@id/ll_top_container">
+            <ImageView android:layout_gravity="center" android:id="@id/iv_delete" android:visibility="gone" android:layout_width="24.0dp" android:layout_height="30.0dp" android:src="@drawable/selector_edit_clear" android:scaleType="center" />
+            <ProgressBar android:layout_gravity="center" android:id="@id/pb_searching" android:visibility="gone" android:layout_width="24.0dp" android:layout_height="24.0dp" android:scaleType="center" android:indeterminateDrawable="@drawable/theme_ivi_common_loading_ic_cartoon" />
+        </FrameLayout>
+        <TextView android:textSize="@dimen/x48" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_enter" android:background="@drawable/driver_destination_search_top_search_button_selector" android:visibility="gone" android:layout_width="@dimen/x240" android:layout_height="0.0dp" android:text="@string/search" app:layout_constraintBottom_toBottomOf="@id/ll_top_container" app:layout_constraintLeft_toRightOf="@id/fl_right" app:layout_constraintRight_toRightOf="@id/ll_top_container" app:layout_constraintTop_toTopOf="@id/ll_top_container" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <View android:id="@id/v_title_line" style="@style/general_land_line_1px" />
+    <ViewAnimator android:id="@id/view_animator" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <net.easyconn.carman.navi.driver.view.child.NeutralDestinationBar android:id="@id/bar" android:layout_width="match_parent" android:layout_height="@dimen/x120" />
+            <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/history_view" android:paddingTop="8.0dp" android:visibility="gone" android:scrollbars="none" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="match_parent" />
+                <net.easyconn.carman.common.view.LoadingView android:id="@id/loading_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+            </FrameLayout>
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/search_result_view" android:paddingTop="8.0dp" android:scrollbars="none" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </ViewAnimator>
+</LinearLayout>

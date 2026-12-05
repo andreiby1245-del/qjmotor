@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/ll_root" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.common.base.mirror.LayerStandardTitleView android:id="@id/title_view" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:titleName="@string/setting_poly" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_wallpaper" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/ll_group" app:layout_constraintTop_toTopOf="parent">
+        <FrameLayout android:layout_width="120.0dp" android:layout_height="160.0dp">
+            <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/theme_ivi_desktop_img_wallpaper_vertical" android:scaleType="fitXY" />
+            <ImageView android:id="@id/iv_wallpaper_stroke" android:background="@drawable/shape_launcher_mode_selected" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </FrameLayout>
+        <ImageView android:id="@id/iv_wallpaper" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_marginTop="12.0dp" android:src="@drawable/theme_ivi_third_ic_checkbox_selected" />
+        <TextView android:textSize="@dimen/t_3" android:textColor="@color/c_t1" android:id="@id/tv_wallpaper" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/setting_poly_wallpaper" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_group" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/ll_wallpaper" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <FrameLayout android:layout_width="120.0dp" android:layout_height="160.0dp">
+            <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/theme_ivi_desktop_img_component_vertical" android:scaleType="fitXY" />
+            <ImageView android:id="@id/iv_group_stroke" android:background="@drawable/shape_launcher_mode_selected" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </FrameLayout>
+        <ImageView android:id="@id/iv_group" android:layout_width="18.0dp" android:layout_height="18.0dp" android:layout_marginTop="12.0dp" android:src="@drawable/theme_ivi_third_ic_checkbox_unchecked" />
+        <TextView android:textSize="@dimen/t_3" android:textColor="@color/c_t1" android:id="@id/tv_group" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/setting_poly_group" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,36 @@
+.class public final synthetic Lcom/qianjiang/ranyoumotorcycle/view_model/community/club/ClubMemberVM$$ExternalSyntheticLambda13;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Lio/reactivex/functions/Action;
+
+
+# instance fields
+.field public final synthetic f$0:Lcom/qianjiang/ranyoumotorcycle/view_model/community/club/ClubMemberVM;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/qianjiang/ranyoumotorcycle/view_model/community/club/ClubMemberVM;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/qianjiang/ranyoumotorcycle/view_model/community/club/ClubMemberVM$$ExternalSyntheticLambda13;->f$0:Lcom/qianjiang/ranyoumotorcycle/view_model/community/club/ClubMemberVM;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lcom/qianjiang/ranyoumotorcycle/view_model/community/club/ClubMemberVM$$ExternalSyntheticLambda13;->f$0:Lcom/qianjiang/ranyoumotorcycle/view_model/community/club/ClubMemberVM;
+
+    invoke-static {v0}, Lcom/qianjiang/ranyoumotorcycle/view_model/community/club/ClubMemberVM;->$r8$lambda$5CEF446wJIsPFdMl-x9khvDbXfA(Lcom/qianjiang/ranyoumotorcycle/view_model/community/club/ClubMemberVM;)V
+
+    return-void
+.end method

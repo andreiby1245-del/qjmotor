@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/item_cart_goods_swipe_layout" android:layout_width="match_parent" android:layout_height="88.0dp" android:layout_marginBottom="@dimen/common_marginVertical" android:paddingHorizontal="@dimen/common_marginHorizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/item_goods_inventory_covert" android:layout_width="88.0dp" android:layout_height="88.0dp" android:scaleType="centerCrop" />
+    <TextView android:textStyle="bold" android:textColor="@color/font_bold" android:ellipsize="end" android:id="@id/item_goods_inventory_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="12.0dp" android:layout_toEndOf="@id/item_goods_inventory_covert" />
+    <TextView android:ellipsize="end" android:id="@id/item_goods_inventory_desc" android:layout_marginTop="4.0dp" android:maxLines="2" android:layout_below="@id/item_goods_inventory_title" android:layout_marginStart="12.0dp" android:layout_toEndOf="@id/item_goods_inventory_covert" style="@style/font_color_light_small" />
+    <TextView android:textColor="@color/font_bold" android:id="@id/item_goods_inventory_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignBottom="@id/item_goods_inventory_covert" android:layout_marginStart="12.0dp" android:layout_toEndOf="@id/item_goods_inventory_covert" />
+    <TextView android:id="@id/item_goods_inventory_number" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" style="@style/font_color_bold_small" />
+</RelativeLayout>

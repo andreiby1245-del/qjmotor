@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_gray" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_add_card_key_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="智能钥匙" app:right_image="@drawable/ic_title_tip" />
+    <RelativeLayout android:id="@id/ac_add_card_key_imitate_rl" android:background="@drawable/shape_region_bg_radius_12" android:layout_width="match_parent" android:layout_height="74.0dp" android:layout_marginTop="@dimen/common_marginHorizontal" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <ImageView android:id="@id/ac_add_card_key_imitate_icon" android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/ic_card_key_active" android:layout_centerVertical="true" android:layout_marginStart="@dimen/common_marginHorizontal" />
+        <TextView android:textStyle="bold" android:id="@id/ac_add_card_key_imitate_title" android:layout_marginTop="@dimen/common_marginHorizontal" android:text="极速激活" android:layout_toRightOf="@id/ac_add_card_key_imitate_icon" android:layout_marginStart="@dimen/common_marginHorizontal" style="@style/font_color_bold" />
+        <TextView android:layout_marginTop="2.0dp" android:text="激活模拟到手机中的智能钥匙" android:layout_toRightOf="@id/ac_add_card_key_imitate_icon" android:layout_below="@id/ac_add_card_key_imitate_title" android:layout_marginStart="@dimen/common_marginHorizontal" style="@style/font_color_medium_small" />
+        <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/ic_arrow_right" android:layout_centerVertical="true" android:layout_marginEnd="20.0dp" android:layout_alignParentEnd="true" app:drawableTint="@color/font_bold" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/ac_add_card_key_history_rl" android:background="@drawable/shape_region_bg_radius_12" android:layout_width="match_parent" android:layout_height="74.0dp" android:layout_marginTop="@dimen/common_marginHorizontal" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <ImageView android:id="@id/ac_add_card_key_history_icon" android:layout_width="36.0dp" android:layout_height="36.0dp" android:src="@drawable/ic_card_key_history" android:layout_centerVertical="true" android:layout_marginStart="@dimen/common_marginHorizontal" />
+        <TextView android:textStyle="bold" android:id="@id/ac_add_card_key_history_title" android:layout_marginTop="@dimen/common_marginHorizontal" android:text="激活记录" android:layout_toRightOf="@id/ac_add_card_key_history_icon" android:layout_marginStart="@dimen/common_marginHorizontal" style="@style/font_color_bold" />
+        <TextView android:layout_marginTop="2.0dp" android:text="查看历史激活记录" android:layout_toRightOf="@id/ac_add_card_key_history_icon" android:layout_below="@id/ac_add_card_key_history_title" android:layout_marginStart="@dimen/common_marginHorizontal" style="@style/font_color_medium_small" />
+        <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/ic_arrow_right" android:layout_centerVertical="true" android:layout_marginEnd="20.0dp" android:layout_alignParentEnd="true" app:drawableTint="@color/font_bold" />
+    </RelativeLayout>
+</LinearLayout>

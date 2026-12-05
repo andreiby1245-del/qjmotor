@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:background="@drawable/shape_bg_ffffff_radius_8" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_light" android:id="@id/dialog_material_sort_1" android:paddingTop="@dimen/common_marginVertical" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="时间降序" android:paddingHorizontal="@dimen/common_marginHorizontal" />
+    <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_light" android:id="@id/dialog_material_sort_2" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="时间升序" android:paddingHorizontal="@dimen/common_marginHorizontal" />
+    <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_light" android:id="@id/dialog_material_sort_3" android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="下载量降序" android:paddingHorizontal="@dimen/common_marginHorizontal" />
+    <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_light" android:id="@id/dialog_material_sort_4" android:paddingTop="8.0dp" android:paddingBottom="@dimen/common_marginVertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="下载量升序" android:paddingHorizontal="@dimen/common_marginHorizontal" />
+</LinearLayout>

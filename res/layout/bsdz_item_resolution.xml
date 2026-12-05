@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="32.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/resolution_bg" android:layout_width="match_parent" android:layout_height="1.0dp" />
+    <TextView android:textSize="14.0dp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_resolution" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

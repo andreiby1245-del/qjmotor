@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_center" android:layout_width="match_parent" android:layout_height="80.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_icon" android:layout_width="70.0dp" android:layout_height="70.0dp" android:src="@drawable/theme_ivi_music_list_ic_folder" android:scaleType="centerInside" android:layout_centerVertical="true" />
+    <CheckBox android:id="@id/cb_select" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/x100" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/img_local_play" android:visibility="gone" android:layout_width="@dimen/x78" android:layout_height="@dimen/x78" android:layout_marginRight="@dimen/x100" android:src="@drawable/play" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/iv_icon" android:layout_centerVertical="true">
+        <TextView android:textSize="@dimen/phone_text_main_size" android:textColor="@color/selector_music_playing_item" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="XXX" android:maxLines="1" android:singleLine="true" />
+        <TextView android:textSize="@dimen/phone_text_second_size" android:textColor="@color/text_common" android:id="@id/tv_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/phone_item_text_top_gap" android:text="XXX" android:maxLines="1" android:singleLine="true" android:layout_below="@id/tv_name" />
+        <TextView android:textSize="@dimen/phone_text_second_size" android:textColor="@color/text_common" android:ellipsize="end" android:id="@id/tv_path" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/phone_item_text_top_gap" android:text="XXX" android:maxLines="1" android:singleLine="true" android:layout_below="@id/tv_size" />
+        <ImageView android:id="@id/btn_play" android:visibility="gone" android:layout_width="50.0dp" android:layout_height="50.0dp" android:src="@drawable/ic_play_list_selector" android:scaleType="centerInside" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</RelativeLayout>

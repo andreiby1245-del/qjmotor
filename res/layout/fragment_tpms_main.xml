@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/all_layout_bg" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.system.view.custom.BleDeviceTitleView android:id="@id/title" android:layout_width="match_parent" android:layout_height="@dimen/x144" app:actionText="@string/help" app:titleText="@string/nearby_tpms" />
+    <View style="@style/general_land_line_1px" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <net.easyconn.carman.system.view.tpms.TPMSDeviceConnectedView android:orientation="vertical" android:id="@id/device_connected" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <net.easyconn.carman.system.view.tpms.TPMSDeviceScanView android:id="@id/device_scan" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <net.easyconn.carman.system.view.custom.TPMSScanHintView android:id="@id/scan_hint" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_gray" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_confirm_order_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="确认订单" />
+    <ScrollView android:id="@id/scroll" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.qianjiang.baselib.customview.CustomRelativeLayout android:id="@id/ac_confirm_goods_motor_rl" android:padding="@dimen/common_marginHorizontal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:layout_marginHorizontal="12.0dp" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                <TextView android:textStyle="bold" android:id="@id/ac_confirm_goods_motor_title" android:text="使用车辆" android:layout_centerVertical="true" style="@style/font_color_bold" />
+                <ImageView android:id="@id/ac_confirm_goods_motor_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_gray_arrow_right" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+                <TextView android:id="@id/ac_confirm_goods_motor_hint" android:text="请选择使用该商品的车辆" android:layout_centerVertical="true" android:layout_marginEnd="2.0dp" android:layout_toStartOf="@id/ac_confirm_goods_motor_arrow" style="@style/font_color_medium" />
+                <ImageView android:id="@id/ac_confirm_goods_motor_icon" android:visibility="gone" android:layout_width="80.0dp" android:layout_height="72.0dp" android:scaleType="centerInside" android:layout_centerVertical="true" />
+                <TextView android:textStyle="bold" android:ellipsize="end" android:id="@id/ac_confirm_goods_motor_name" android:visibility="gone" android:layout_marginTop="28.0dp" android:maxLines="1" android:layout_marginStart="@dimen/common_marginHorizontal" android:layout_marginEnd="2.0dp" android:layout_toStartOf="@id/ac_confirm_goods_motor_arrow" android:layout_toEndOf="@id/ac_confirm_goods_motor_icon" style="@style/font_color_bold_big" />
+                <TextView android:ellipsize="end" android:id="@id/ac_confirm_goods_motor_number" android:visibility="gone" android:layout_marginTop="4.0dp" android:maxLines="1" android:layout_below="@id/ac_confirm_goods_motor_name" android:layout_marginStart="@dimen/common_marginHorizontal" android:layout_toStartOf="@id/ac_confirm_goods_motor_arrow" android:layout_toEndOf="@id/ac_confirm_goods_motor_icon" style="@style/font_color_medium_small" />
+            </com.qianjiang.baselib.customview.CustomRelativeLayout>
+            <com.qianjiang.baselib.customview.CustomLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ac_confirm_order_address_ll" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:minHeight="56.0dp" android:layout_marginHorizontal="12.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal" android:paddingVertical="@dimen/common_marginHorizontal" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:id="@id/ac_confirm_order_address_city" android:visibility="gone" style="@style/font_color_medium" />
+                    <TextView android:textStyle="bold" android:id="@id/ac_confirm_order_address_detail" android:layout_marginTop="2.0dp" android:text="新建收货地址" style="@style/font_color_bold_big" />
+                    <TextView android:id="@id/ac_confirm_order_address_name" android:visibility="gone" android:layout_marginTop="2.0dp" style="@style/font_color_bold" />
+                </LinearLayout>
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_gray_arrow_right" />
+            </com.qianjiang.baselib.customview.CustomLinearLayout>
+            <com.qianjiang.baselib.customview.CustomLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ac_confirm_order_dealer_ll" android:visibility="gone" android:layout_width="match_parent" android:layout_height="78.0dp" android:layout_marginHorizontal="12.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:id="@id/ac_confirm_order_dealer_tips" android:visibility="gone" android:text="自提门店" android:lineHeight="22.0dp" style="@style/font_color_light_small" />
+                    <TextView android:textSize="@dimen/font_big" android:textStyle="bold" android:id="@id/ac_confirm_order_dealer_name" android:text="请选择自提门店" android:lineHeight="24.0dp" style="@style/font_color_bold" />
+                </LinearLayout>
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_gray_arrow_right" />
+            </com.qianjiang.baselib.customview.CustomLinearLayout>
+            <com.qianjiang.baselib.customview.CustomRelativeLayout android:padding="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="120.0dp" android:layout_marginHorizontal="12.0dp" android:layout_marginVertical="8.0dp" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                <LinearLayout android:orientation="horizontal" android:id="@id/ac_confirm_order_goods_cover_ll" android:layout_width="match_parent" android:layout_height="88.0dp" />
+                <TextView android:gravity="center" android:id="@id/ac_confirm_order_goods_num" android:layout_height="match_parent" android:drawableRight="@drawable/ic_gray_arrow_right" android:layout_centerVertical="true" android:paddingStart="@dimen/common_marginHorizontal" android:layout_alignParentEnd="true" style="@style/font_color_bold" />
+            </com.qianjiang.baselib.customview.CustomRelativeLayout>
+            <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:padding="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="12.0dp" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:text="商品金额" style="@style/font_color_bold" />
+                    <TextView android:gravity="right" android:id="@id/ac_confirm_order_goods_total_price" android:layout_weight="1.0" style="@style/font_color_regular" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ac_confirm_order_coupon_ll" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+                    <TextView android:text="优惠券" style="@style/font_color_bold" />
+                    <TextView android:textColor="@color/_d7000f" android:gravity="right" android:id="@id/ac_confirm_order_coupon_price" android:layout_weight="1.0" style="@style/font_color_regular" />
+                    <TextView android:gravity="right" android:id="@id/ac_confirm_order_coupon_type" style="@style/font_color_medium" />
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_gray_arrow_right" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ac_confirm_order_activity_ll" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+                    <TextView android:text="活动优惠" style="@style/font_color_bold" />
+                    <TextView android:textColor="@color/_d7000f" android:gravity="right" android:id="@id/ac_confirm_order_activity_price" android:layout_weight="1.0" style="@style/font_color_bold" />
+                    <TextView android:gravity="right" android:id="@id/ac_confirm_order_activity_type" style="@style/font_color_medium" />
+                    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_gray_arrow_right" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ac_confirm_order_integral_ll" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+                    <TextView android:text="积分抵扣" style="@style/font_color_bold" />
+                    <ImageView android:id="@id/ac_confirm_order_integral_question" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_small_question" android:scaleType="centerInside" app:tint="@color/font_bold" />
+                    <TextView android:textColor="@color/_d7000f" android:gravity="right" android:id="@id/ac_confirm_order_integral_price" android:layout_weight="1.0" style="@style/font_color_bold" />
+                    <TextView android:gravity="right" android:id="@id/ac_confirm_order_integral_total" style="@style/font_color_medium" />
+                    <ImageView android:id="@id/ac_confirm_order_integral_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_gray_arrow_right" />
+                </LinearLayout>
+                <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="16.0dp" android:layout_marginBottom="@dimen/common_marginVertical" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="应付金额：" />
+                    <TextView android:textSize="@dimen/font_big" android:textColor="@color/_d7000f" android:gravity="end" android:id="@id/ac_confirm_order_total_price" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                </LinearLayout>
+            </com.qianjiang.baselib.customview.CustomLinearLayout>
+            <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="horizontal" android:padding="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="54.0dp" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="12.0dp" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                <TextView android:text="备注" style="@style/font_color_bold" />
+                <EditText android:textSize="@dimen/font_default" android:textColorHint="@color/font_light" android:gravity="right" android:id="@id/ac_confirm_order_remark" android:background="@null" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="40.0dp" android:hint="请输入备注，最多30个字" android:maxLines="1" android:singleLine="true" android:maxLength="30" android:layout_weight="1.0" />
+            </com.qianjiang.baselib.customview.CustomLinearLayout>
+            <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:padding="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="40.0dp" android:layout_marginHorizontal="12.0dp" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                <TextView android:text="支付方式" style="@style/font_color_bold_big" />
+                <LinearLayout android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/ll_pay_wx" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical">
+                    <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_pay_wx" />
+                    <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="微信支付" android:layout_weight="1.0" android:layout_marginStart="@dimen/common_marginHorizontal" />
+                    <ImageView android:id="@id/ac_order_pay_wx_radio" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_choose_black" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:id="@id/ll_pay_zfb" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical">
+                    <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_pay_zfb" />
+                    <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="支付宝支付" android:layout_weight="1.0" android:layout_marginStart="@dimen/common_marginHorizontal" />
+                    <ImageView android:id="@id/ac_order_pay_zfb_radio" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/icon_unchoose2" />
+                </LinearLayout>
+            </com.qianjiang.baselib.customview.CustomLinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:id="@id/ll_bottom_bar" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/common_marginHorizontal" android:paddingVertical="8.0dp">
+        <TextView android:text="合计:" style="@style/font_color_bold_small" />
+        <TextView android:textSize="@dimen/font_pro" android:textStyle="bold" android:textColor="@color/_d7000f" android:id="@id/ac_confirm_order_total_price_bottom" android:layout_weight="1.0" style="@style/font_color_bold" />
+        <com.qianjiang.baselib.customview.CustomTextView android:textColor="@color/always_white" android:gravity="center" android:id="@id/ac_confirm_order_sure" android:layout_width="wrap_content" android:layout_height="40.0dp" android:text="提交订单" android:paddingHorizontal="16.0dp" app:bgColor="@color/_d7000f" app:cornerRadius="20.0dp" app:cornerType="rounderAll" />
+    </LinearLayout>
+    <ViewStub android:id="@id/empty_confirm_goods_ll" android:layout="@layout/empty_confirm_goods" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

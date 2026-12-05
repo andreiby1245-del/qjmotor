@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/dark_black" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@color/hui" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:layout_width="match_parent" android:layout_height="@dimen/layout_include_title_height">
+        <ImageView android:id="@id/back" android:background="@drawable/bsdz_bg_back_title_selector" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_centerVertical="true" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/red" android:ellipsize="end" android:id="@id/head_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="180.0dp" android:singleLine="true" android:layout_centerInParent="true" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/white" android:gravity="center" android:id="@id/complete" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/complete_" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="horizontal" android:background="@color/lightGray" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp">
+        <EditText android:textColor="@color/white" android:textColorHint="@color/gray" android:id="@id/et_password" android:background="@null" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:hint="@string/wifi_input_password" android:maxLength="22" android:digits="@string/digits_camera_name" android:layout_weight="1.0" />
+        <CheckBox android:id="@id/cb_show_password" android:background="@drawable/bsdz_selector_show_password" android:layout_width="24.0dp" android:layout_height="24.0dp" android:button="@null" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/li_conforim" android:background="@color/lightGray" android:padding="16.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp">
+        <EditText android:textColor="@color/white" android:textColorHint="@color/gray" android:id="@id/et_password_confirm" android:background="@null" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:hint="@string/wifi_input_password_confirm" android:maxLength="22" android:digits="@string/digits_camera_name" android:layout_weight="1.0" />
+        <CheckBox android:background="@drawable/bsdz_selector_show_password" android:layout_width="24.0dp" android:layout_height="24.0dp" android:button="@null" />
+    </LinearLayout>
+    <TextView android:textSize="12.0sp" android:textColor="@color/white" android:id="@id/tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="@string/enter_password_tips" android:layout_marginStart="16.0dp" android:layout_marginEnd="16.0dp" />
+</LinearLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="?recorderSdkBackgroundColor" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.hjq.bar.TitleBar android:id="@id/title_bar" android:background="?recorderSdkBackgroundColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_55" app:leftIcon="?recorderSdkIconLeft" app:leftIconHeight="@dimen/dp_24" app:leftIconWidth="@dimen/dp_24" app:lineVisible="false" app:rightIcon="?recorderSdkIconAdd" app:rightIconHeight="@dimen/dp_24" app:rightIconWidth="@dimen/dp_24" app:title="行车记录仪" app:titleColor="?recorderSdktitleColor" app:titleSize="@dimen/sp_16" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_170" android:layout_below="@id/title_bar" android:layout_centerHorizontal="true">
+        <ImageView android:layout_width="@dimen/dp_140" android:layout_height="@dimen/dp_140" android:src="@drawable/recorder_sdk_icon_recorder_bg" />
+        <TextView android:textSize="@dimen/sp_18" android:textColor="?recorderSdkaddDeviceColor" android:gravity="center" android:id="@id/tv_tips" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_24" android:text="请先添加设备" />
+    </LinearLayout>
+    <com.hjq.shape.layout.ShapeLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/sl_bottom" android:layout_width="match_parent" android:layout_height="@dimen/dp_92" android:layout_marginBottom="@dimen/dp_40" android:layout_alignParentBottom="true" android:layout_marginHorizontal="@dimen/dp_16" android:paddingHorizontal="@dimen/dp_16" app:shape_radius="@dimen/dp_6" app:shape_solidColor="?recorderSdkaddDeviceBotmBgColor" app:shape_strokeColor="?recorderSdkaddDeviceBotmBgColor">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/sp_16" android:textColor="?recorderSdkaddDeviceColor" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MJFJEI-3F93JGI20" />
+            <TextView android:textSize="@dimen/sp_12" android:textColor="?recorderSdkaddDeviceBotmTitleColor" android:id="@id/tv_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="记录仪离线" />
+        </LinearLayout>
+        <com.hjq.shape.view.ShapeTextView android:textSize="@dimen/sp_16" android:textColor="?recorderSdkconnectRecorderTextColor" android:id="@id/st_connect" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="连接记录仪" android:paddingHorizontal="@dimen/dp_16" android:paddingVertical="@dimen/dp_8" app:shape_radius="@dimen/dp_12" app:shape_solidColor="?recorderSdkconnectRecorderBgColor" />
+    </com.hjq.shape.layout.ShapeLinearLayout>
+</RelativeLayout>

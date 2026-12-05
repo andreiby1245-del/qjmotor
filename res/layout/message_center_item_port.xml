@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/text_size_small" android:textColor="@color/color_time" android:gravity="center" android:id="@id/tv_message_center_time" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/y40" />
+    <TextView android:textSize="@dimen/text_size_middle54" android:textColor="@color/color_title" android:id="@id/tv_message_center_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/y40" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="@dimen/y324" android:layout_marginTop="@dimen/y24">
+        <ImageView android:id="@id/iv_messge_center_pic" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:layout_gravity="left|top" android:id="@id/iv_not_read" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/message_center_new_message" />
+        <ImageView android:layout_gravity="center" android:id="@id/iv_holder" android:layout_width="@dimen/x142" android:layout_height="@dimen/y120" android:src="@drawable/personal_message_picture_loading" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/font_size_36" android:textColor="@color/color_content" android:id="@id/tv_message_center_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/y36" />
+    <TextView android:textSize="@dimen/font_size_36" android:textColor="@color/color_1EA0FF" android:id="@id/tv_message_center_detail" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/y30" android:text="@string/personal_message_detail" />
+    <View android:background="@color/color_blank" android:layout_width="match_parent" android:layout_height="@dimen/y1" android:layout_marginTop="@dimen/y60" />
+</LinearLayout>

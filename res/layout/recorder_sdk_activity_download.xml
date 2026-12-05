@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="?recorderSdkBackgroundColor" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.hjq.bar.TitleBar android:id="@id/title_bar" android:background="?recorderSdkBackgroundColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_55" app:leftIcon="?recorderSdkIconLeft" app:leftIconHeight="@dimen/dp_24" app:leftIconWidth="@dimen/dp_24" app:lineVisible="false" app:title="下载" app:titleColor="?recorderSdktitleColor" app:titleSize="@dimen/sp_16" />
+    <TextView android:textSize="@dimen/sp_12" android:textColor="@color/recorder_sdk_red" android:gravity="center" android:layout_width="match_parent" android:layout_height="@dimen/dp_30" android:text="文件正在下载,请勿断开记录仪或离开此页面" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerView" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

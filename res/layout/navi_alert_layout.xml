@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:clickable="false" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:autonavi="http://schemas.android.com/apk/res-auto">
+    <com.amap.api.navi.view.nightmode.NightModeLinearLayout android:orientation="horizontal" android:id="@id/navi_alert_layout" android:clickable="false" android:layout_width="match_parent" android:layout_height="@dimen/navi_footer_height" android:layout_alignParentBottom="true" autonavi:dayModeBackGround="@drawable/navigation_footer_bg" autonavi:nightModeBackGround="@drawable/navigation_footer_night_bg">
+        <com.amap.api.navi.view.nightmode.NightModeTextView android:textSize="@dimen/f_s_20" android:textStyle="bold" android:gravity="center" android:layout_gravity="center" android:id="@id/exit_navi_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="退出导航" android:layout_weight="1.0" autonavi:dayModeTextColor="@color/f_c_8" autonavi:nightModeTextColor="@color/f_c_8" />
+        <com.amap.api.navi.view.nightmode.NightModeImageView android:layout_gravity="center_vertical" android:id="@id/feeckback_line_v" android:layout_width="1.0dp" android:layout_height="30.0dp" autonavi:dayModeBackGround="@color/c_21_b" autonavi:nightModeBackGround="@color/c_1_d" />
+        <com.amap.api.navi.view.nightmode.NightModeTextView android:textSize="@dimen/f_s_20" android:textStyle="bold" android:gravity="center" android:id="@id/cancel_navi_tv" android:layout_width="match_parent" android:layout_height="match_parent" android:text="取消" android:layout_weight="1.0" autonavi:dayModeTextColor="@color/f_c_2" autonavi:nightModeTextColor="@color/f_c_17" />
+    </com.amap.api.navi.view.nightmode.NightModeLinearLayout>
+</RelativeLayout>

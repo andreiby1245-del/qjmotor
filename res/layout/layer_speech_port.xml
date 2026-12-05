@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_bg" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_speech" android:background="@color/black" android:layout_width="match_parent" android:layout_height="60.0dp">
+        <net.easyconn.carman.speech.view.mirrortitle.MirrorSpeechTitle android:id="@id/mirror_tittle" android:layout_width="60.0dp" android:layout_height="60.0dp" app:maxMoveDistance="6.0dp" app:maxScaleDistance="13.0dp" app:voiceChildMargin="6.0dp" app:voiceChildWidth="6.0dp" />
+        <net.easyconn.carman.speech.view.MarqueeTextView android:textSize="18.0sp" android:textColor="@color/white" android:ellipsize="marquee" android:gravity="center_vertical" android:id="@id/tv_recognized" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="0.0dp" android:layout_height="match_parent" android:scrollHorizontally="true" android:singleLine="true" android:layout_weight="1.0" android:marqueeRepeatLimit="1" android:layout_marginStart="10.0dp" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_close" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginLeft="10.0dp" android:layout_marginRight="20.0dp" android:src="@drawable/selector_speech_cancel" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/space" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

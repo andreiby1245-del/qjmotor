@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_gravity="center" android:layout_width="@dimen/dp_290" android:layout_height="wrap_content" app:cardBackgroundColor="@color/recorder_sdk_white" app:cardCornerRadius="@dimen/dp_23" app:cardElevation="0.0px"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/dp_m_1" app:srcCompat="@drawable/recorder_sdk_update_app_top_bg" />
+            <com.hjq.shape.view.ShapeTextView android:textSize="@dimen/sp_12" android:textColor="@color/recorder_sdk_white" android:layout_gravity="center_horizontal" android:id="@id/tv_update_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_31" android:paddingHorizontal="@dimen/dp_10" android:paddingVertical="@dimen/dp_4" app:shape_radius="@dimen/dp_4" app:shape_solidColor="#12e32a" />
+        </FrameLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/dp_210">
+            <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/sp_15" android:textColor="@color/recorder_sdk_black60" android:id="@id/tv_update_content" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="@dimen/dp_27" android:layout_marginBottom="@dimen/dp_10" android:maxLines="4" android:minLines="3" android:layout_weight="1.0" android:lineSpacingExtra="@dimen/dp_5" android:layout_marginHorizontal="@dimen/dp_28" />
+            <ProgressBar android:layout_gravity="center_horizontal" android:id="@id/pb_update_progress" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_3" android:indeterminate="false" android:layout_marginHorizontal="@dimen/dp_20" style="?android:progressBarStyleHorizontal" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/sp_15" android:textColor="@color/recorder_sdk_color_999999" android:gravity="center" android:id="@id/tv_update_close" android:background="@drawable/recorder_sdk_transparent_selector" android:focusable="true" android:layout_width="0.0px" android:layout_height="wrap_content" android:text="@string/recorder_Sdk_update_no" android:layout_weight="1.0" android:paddingVertical="@dimen/dp_15" />
+                <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/sp_15" android:textColor="@color/recorder_sdk_color_2F6FEF" android:gravity="center" android:id="@id/tv_update_update" android:background="@drawable/recorder_sdk_transparent_selector" android:focusable="true" android:layout_width="0.0px" android:layout_height="wrap_content" android:text="@string/recorder_Sdk_update_yes" android:layout_weight="1.0" android:paddingVertical="@dimen/dp_15" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

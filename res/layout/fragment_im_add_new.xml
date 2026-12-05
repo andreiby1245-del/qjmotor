@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/all_layout_bg" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_title" android:background="@color/theme_home_background_4_0" style="@style/title_view_style">
+        <RelativeLayout android:id="@id/rl_back" android:layout_width="@dimen/all_layout_title_height" android:layout_height="match_parent">
+            <ImageView style="@style/title_back_key_image_view_style" />
+        </RelativeLayout>
+        <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/add_use_group" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <RadioGroup android:orientation="horizontal" android:id="@id/rg_sel" android:layout_width="match_parent" android:layout_height="@dimen/y120" android:layout_below="@id/rl_title">
+        <RadioButton android:textSize="@dimen/font_size_45" android:textColor="@drawable/channel_list_tab_color" android:gravity="center" android:id="@id/rb_group" android:background="@color/all_card_bg" android:layout_width="0.0dp" android:layout_height="match_parent" android:checked="true" android:button="@null" android:text="@string/channel_back" android:layout_weight="1.0" />
+        <View android:background="@color/white_0_2" android:layout_width="@dimen/x2" android:layout_height="match_parent" />
+        <RadioButton android:textSize="@dimen/font_size_45" android:textColor="@drawable/channel_list_tab_color" android:gravity="center" android:id="@id/rb_pairs" android:background="@color/all_card_bg" android:layout_width="0.0dp" android:layout_height="match_parent" android:button="@null" android:text="@string/travel_group" android:layout_weight="1.0" />
+    </RadioGroup>
+    <ListView android:id="@id/lv_room_list" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/x54" android:layout_marginTop="@dimen/x12" android:layout_marginRight="@dimen/x54" android:listSelector="@color/transparent" android:divider="#00ffffff" android:dividerHeight="@dimen/x1" android:layout_below="@id/rg_sel" />
+</RelativeLayout>

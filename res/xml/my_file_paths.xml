@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <paths>
+        <files-path name="files" path="" />
+        <files-path name="sample-files-path" path="/" />
+        <cache-path name="cache" path="/" />
+        <root-path name="root" path="/" />
+        <external-path name="external" path="/" />
+        <external-path name="sample-external-path" path="/" />
+        <external-files-path name="external_files" path="/" />
+        <external-cache-path name="external_cache" path="/" />
+    </paths>
+</resources>

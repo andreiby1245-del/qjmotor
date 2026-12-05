@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_root" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.common.base.mirror.LayerStandardTitleView android:id="@id/title_view" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:titleName="播报音量" />
+    <RelativeLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp">
+        <TextView android:textSize="@dimen/t_3" android:textColor="@color/c_t2" android:id="@id/tv_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="调节语音助手和导航播报音量" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="@dimen/t_3" android:textColor="@color/c_t1" android:id="@id/tv_volume" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="50%" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="10.0dp">
+        <ImageView android:id="@id/iv_less" android:layout_width="30.0dp" android:layout_height="30.0dp" />
+        <ImageView android:id="@id/iv_add" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" />
+        <SeekBar android:id="@id/seek_bar" android:layout_width="0.0dp" android:layout_height="30.0dp" android:layout_marginLeft="30.0dp" android:maxHeight="30.0dp" android:max="100" android:progressDrawable="@drawable/theme_seek_bar_bg" android:thumb="@color/transparent" android:thumbOffset="0.0dp" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

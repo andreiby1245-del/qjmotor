@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/navi_sdk_lbs_iv_forbidden_left" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginLeft="10.0dp" android:layout_marginRight="10.0dp" android:src="@drawable/amap_navi_default_navi_notification_trafficcontrol_normal" android:scaleType="centerInside" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <RelativeLayout android:id="@id/navi_sdk_lbs_layout_forbidden_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+        <TextView android:textSize="@dimen/amap_navi_text_size_forbidden_detail" android:textColor="@color/amap_navi_white" android:id="@id/navi_sdk_lbs_tv_forbidden_time" android:paddingLeft="4.0dp" android:paddingRight="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="知道了(10s)" android:singleLine="true" android:layout_centerInParent="true" />
+        <View android:id="@id/navi_sdk_lbs_line_forbidden" android:background="@color/amap_navi_blue" android:layout_width="1.0dp" android:layout_height="match_parent" android:layout_alignParentLeft="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/navi_sdk_lbs_layout_forbidden_info" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_toLeftOf="@id/navi_sdk_lbs_layout_forbidden_right" android:layout_toRightOf="@id/navi_sdk_lbs_iv_forbidden_left">
+        <TextView android:textSize="@dimen/amap_navi_text_size_forbidden_title" android:textStyle="bold" android:textColor="@color/amap_navi_white" android:id="@id/navi_sdk_lbs_tv_forbidden_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:text="" />
+        <TextView android:textSize="@dimen/amap_navi_text_size_forbidden_detail" android:textColor="@color/amap_navi_white" android:id="@id/navi_sdk_lbs_tv_forbidden_detail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:text="" android:singleLine="true" />
+    </LinearLayout>
+</merge>

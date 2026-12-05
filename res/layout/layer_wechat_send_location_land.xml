@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.common.base.mirror.LayerStandardTitleView android:id="@id/title_view" android:layout_width="match_parent" android:layout_height="wrap_content" app:themeType="ecmapType" app:titleName="@string/send_wechat_destination" />
+    <include android:id="@id/layout_need_bind" android:visibility="gone" layout="@layout/layer_layout_wechat_bind_land" />
+    <include android:id="@id/layout_bind_succeed" android:visibility="gone" layout="@layout/layer_layout_wechat_bind_succeed_land" />
+    <net.easyconn.carman.view.MirrorLoadingView android:id="@id/loading_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/title_view" />
+</LinearLayout>

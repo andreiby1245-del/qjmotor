@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/page_bg_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ac_choose_topic_bg" android:layout_width="match_parent" android:layout_height="220.0dp" android:scaleType="centerCrop" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <View android:id="@id/ac_choose_topic_status_bar" android:background="@color/transparent" android:layout_width="match_parent" android:layout_height="@dimen/dp_0" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="?actionBarSize">
+            <ImageView android:id="@id/ac_choose_topic_return" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginTop="10.0dp" android:src="@drawable/ic_title_back" android:layout_marginStart="@dimen/common_marginHorizontal_new" app:tint="@color/com_white" />
+            <TextView android:textColor="@color/com_white" android:id="@id/title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="话题" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.google.android.material.appbar.AppBarLayout android:orientation="vertical" android:id="@id/appbar" android:background="@color/transparent_moto" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.appbar.CollapsingToolbarLayout android:background="@color/transparent_moto" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_scrollFlags="scroll|exitUntilCollapsed">
+                    <View android:background="@color/transparent_moto" android:layout_width="match_parent" android:layout_height="120.0dp" />
+                </com.google.android.material.appbar.CollapsingToolbarLayout>
+            </com.google.android.material.appbar.AppBarLayout>
+            <com.scwang.smart.refresh.layout.SmartRefreshLayout android:id="@id/ac_choose_topic_refresh" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" app:srlEnableRefresh="false">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/ac_choose_topic_recycler" android:background="@drawable/shape_bg_ffffff_radius_16" android:padding="@dimen/common_marginHorizontal_new" android:layout_width="match_parent" android:layout_height="match_parent" />
+            </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+        </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/dark_black" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_title" android:paddingLeft="16.0dp" android:paddingRight="16.0dp" android:layout_width="match_parent" android:layout_height="@dimen/layout_include_title_height">
+        <TextView android:textSize="14.0sp" android:textColor="@color/red" android:gravity="center" android:id="@id/back" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/disconnect" />
+        <TextView android:textSize="16.0sp" android:textColor="#fe9423" android:ellipsize="end" android:id="@id/head_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxEms="8" android:singleLine="true" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/iv_setting" android:background="@drawable/bsdz_set" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/video_frame" android:background="@color/black" android:layout_width="match_parent" android:layout_height="200.0dp" android:layout_below="@id/rl_title">
+        <com.boshi.gkdnavi.frameplayer.FramePlayer android:id="@id/video_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.boshi.camera.novatek.preview.ChaosCompassView android:id="@id/ccv" android:visibility="gone" android:layout_width="150.0dp" android:layout_height="150.0dp" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="30.0dp">
+                <TextView android:textSize="16.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <TextView android:textSize="16.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </LinearLayout>
+        <ImageView android:id="@id/iv_record" android:visibility="visible" android:layout_width="22.0dp" android:layout_height="22.0dp" android:layout_marginTop="8.0dp" android:src="@drawable/bsdz_record_anim" android:layout_marginStart="8.0dp" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/white" android:id="@id/tv_record_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="00:00:00" android:layout_marginStart="24.0dp" android:layout_alignStart="@id/iv_record" />
+        <ImageView android:id="@id/iv_battery_status" android:visibility="gone" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginTop="8.0dp" android:src="@drawable/bsdz_battery_level" android:layout_marginEnd="8.0dp" android:layout_alignParentEnd="true" />
+        <ImageView android:id="@id/iv_voice" android:background="@drawable/bsdz_voiced" android:visibility="gone" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginLeft="16.0dp" android:layout_marginBottom="16.0dp" android:layout_alignParentBottom="true" />
+        <TextView android:textSize="14.0dp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_no_card_notice" android:background="@color/resolution_bg" android:paddingLeft="16.0dp" android:paddingTop="2.0dp" android:paddingRight="16.0dp" android:paddingBottom="2.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/no_card_notice" android:layout_centerInParent="true" />
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_resolution" android:background="@color/resolution_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:id="@id/ll_cur_resolution" android:layout_width="match_parent" android:layout_height="32.0dp">
+                <TextView android:textSize="14.0dp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_cur_resolution" android:layout_width="wrap_content" android:layout_height="match_parent" />
+                <ImageView android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginLeft="4.0dp" android:layout_marginTop="2.0dp" android:src="@drawable/bsdz_arrow_down" />
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_resolution" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <RelativeLayout android:id="@id/rl_icons_land" android:background="@color/transparent_black" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_icons_land" android:paddingLeft="10.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent">
+                <ImageView android:id="@id/iv_speed_land" android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_weight="1.0" />
+                <ImageView android:id="@id/iv_lat_land" android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_weight="1.0" />
+                <ImageView android:id="@id/iv_compass_land" android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_weight="1.0" />
+            </LinearLayout>
+            <ImageView android:id="@id/iv_extend_land" android:padding="2.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:src="@drawable/bsdz_extend_right" android:layout_toRightOf="@id/ll_icons_land" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_pull" android:background="@color/resolution_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@id/rl_control_bar">
+        <ImageView android:layout_gravity="center" android:id="@id/iv_extends" android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/bsdz_pull_up" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_icons" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+            <RelativeLayout android:gravity="center" android:id="@id/rl_speed" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                <ImageView android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </RelativeLayout>
+            <RelativeLayout android:gravity="center" android:id="@id/rl_coordinate" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                <ImageView android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/bsdz_coordinate" />
+            </RelativeLayout>
+            <RelativeLayout android:gravity="center" android:id="@id/rl_compass" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                <ImageView android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/bsdz_compass" />
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/rl_control_bar" android:background="@color/resolution_bg" android:paddingTop="3.0dp" android:paddingBottom="3.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/video_frame">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/ll_record">
+            <ImageView android:id="@id/image_switch" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_marginLeft="16.0dp" android:src="@drawable/bsdz_switch_icon_f" />
+        </LinearLayout>
+        <LinearLayout android:id="@id/ll_record" android:background="@drawable/bsdz_recode_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <ImageView android:background="@drawable/bsdz_recoed_icon" android:visibility="gone" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_marginLeft="10.0dp" />
+            <TextView android:textColor="@color/black" android:gravity="center" android:id="@id/tv_record" android:paddingTop="6.0dp" android:paddingRight="18.0dp" android:paddingBottom="6.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/stop_record" android:drawablePadding="10.0dp" android:layout_marginStart="30.0dp" />
+        </LinearLayout>
+        <ImageView android:id="@id/iv_fullscreen" android:background="@drawable/bsdz_selector_fullscreen" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_marginRight="16.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="16.0dp" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <RelativeLayout android:orientation="vertical" android:id="@id/ll_record_wait" android:visibility="gone" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginBottom="10.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+        <ImageView android:id="@id/iv_record_wait" android:background="@drawable/bsdz_record_orange" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <RelativeLayout android:background="@color/page_background" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/rl_control_bar">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_picture" android:background="@drawable/bsdz_dvr_bg_circle" android:layout_width="90.0dp" android:layout_height="90.0dp" android:layout_marginBottom="10.0dp" android:layout_centerInParent="true">
+                <ImageView android:id="@id/iv_take_photo" android:background="@drawable/bsdz_preview_picture" android:layout_width="40.0dp" android:layout_height="43.0dp" />
+                <TextView android:textSize="14.0sp" android:textColor="@color/white" android:id="@id/tv_take_photo" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/take_photo" />
+            </LinearLayout>
+            <RelativeLayout android:id="@id/rl_bottom" android:paddingLeft="32.0dp" android:paddingRight="32.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" android:layout_below="@id/ll_picture">
+                <ImageView android:id="@id/iv_pip" android:background="@drawable/bsdz_switch_icon" android:visibility="gone" android:layout_width="48.0dp" android:layout_height="48.0dp" android:layout_centerInParent="true" />
+                <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_video" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:background="@drawable/bsdz_preview_video_red" android:layout_width="62.0dp" android:layout_height="62.0dp" />
+                    <TextView android:textSize="18.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recorder_video" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_photo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_alignParentEnd="true">
+                    <ImageView android:background="@drawable/bsdz_preview_photo_red" android:layout_width="62.0dp" android:layout_height="62.0dp" />
+                    <TextView android:textSize="18.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recorder_phone" />
+                </LinearLayout>
+            </RelativeLayout>
+        </RelativeLayout>
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/right_bar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_alignParentRight="true">
+        <ImageView android:id="@id/iv_horizontal_pip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="15.0dp" android:src="@drawable/bsdz_switch_icon_f" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/cut_camera" android:background="@drawable/bsdz_red_camera_bg" android:layout_width="80.0dp" android:layout_height="80.0dp" android:layout_centerInParent="true" />
+        <ImageView android:background="@drawable/bsdz_land_camera" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_below="@id/cut_camera">
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_weight="1.0">
+                <RelativeLayout android:layout_gravity="center" android:id="@id/rl_record_h" android:background="@drawable/bsdz_recode_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dp">
+                    <TextView android:gravity="center" android:id="@id/tv_record_h" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/stop_record" android:layout_centerInParent="true" android:layout_marginStart="10.0dp" />
+                </RelativeLayout>
+            </LinearLayout>
+            <ImageView android:layout_gravity="center" android:id="@id/iv_fullscreen_land" android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_marginBottom="5.0dp" android:src="@drawable/bsdz_selector_exit_fullscreen" android:layout_weight="1.0" />
+        </LinearLayout>
+    </RelativeLayout>
+    <RelativeLayout android:orientation="vertical" android:id="@id/horizontal_frame" android:visibility="gone" android:layout_width="50.0dp" android:layout_height="match_parent">
+        <ImageView android:id="@id/iv_voice_land" android:background="@drawable/bsdz_voiced" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginTop="20.0dp" android:layout_centerHorizontal="true" />
+        <ImageView android:background="@drawable/bsdz_bg_circle_a_white" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/bsdz_dualcam_front" android:layout_centerInParent="true" />
+        <ImageView android:background="@drawable/bsdz_selector_exit_fullscreen" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginBottom="20.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</RelativeLayout>

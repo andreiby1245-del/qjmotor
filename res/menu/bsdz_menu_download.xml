@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@drawable/bsdz_bg_image_transport" android:id="@id/action_progress" android:title="@string/refresh" app:showAsAction="always" />
+    <item android:icon="@drawable/bsdz_bg_download_selector" android:id="@id/action_download" android:title="@string/wifi_downloading" app:showAsAction="ifRoom" />
+</menu>

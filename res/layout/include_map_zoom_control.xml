@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/zoom_in" android:layout_width="60.0dp" android:layout_height="52.0dp" android:src="@drawable/theme_ivi_map_ic_enlarge" />
+    <ImageView android:id="@id/zoom_out" android:layout_width="60.0dp" android:layout_height="52.0dp" android:src="@drawable/theme_ivi_map_ic_lessen" />
+</LinearLayout>

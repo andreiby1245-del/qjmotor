@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_bg" android:background="@drawable/shape_border_363840_radius_12" android:padding="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/font_big" android:textStyle="bold" android:textColor="@color/font_bold" android:id="@id/text_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/font_big" android:textStyle="bold" android:textColor="@color/font_bold" android:id="@id/text_price" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="起" android:layout_marginStart="2.0dp" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/font_small" android:textColor="@color/_f92f07" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/text_tag" android:background="@drawable/shape_solid_faebe8_radius_4" android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_marginTop="4.0dp" android:maxLines="1" android:paddingHorizontal="6.0dp" />
+    <TextView android:textColor="@color/font_medium" android:id="@id/text_desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:lineHeight="22.0dp" />
+    <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_bold" android:id="@id/text_more" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="了解更多" android:maxLines="1" android:drawableEnd="@drawable/ic_gray_arrow_right" android:drawableTint="@color/font_bold" android:lineHeight="20.0dp" />
+</LinearLayout>

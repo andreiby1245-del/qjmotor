@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/status_bar_mid_container" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_centerInParent="true" />
+    <LinearLayout android:gravity="left|center" android:orientation="horizontal" android:id="@id/status_bar_left_container" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="10.0dp" android:layout_marginRight="5.0dp" android:layout_toLeftOf="@id/status_bar_mid_container" android:layout_alignParentLeft="true" />
+    <LinearLayout android:gravity="right|center" android:orientation="horizontal" android:id="@id/status_bar_right_container" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="5.0dp" android:layout_marginRight="10.0dp" android:layout_toRightOf="@id/status_bar_mid_container" android:layout_alignParentRight="true" />
+</merge>

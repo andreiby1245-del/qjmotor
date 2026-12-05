@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_root" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.common.base.mirror.LayerStandardTitleView android:id="@id/title_view" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:titleName="显示模式" />
+    <RelativeLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:layout_marginRight="20.0dp">
+        <TextView android:textSize="@dimen/t_3" android:textColor="@color/c_t2" android:id="@id/tv_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="选择页面显示模式，或根据时间自动调整" android:layout_alignParentLeft="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_mode_1" android:layout_width="match_parent" android:layout_height="50.0dp">
+        <TextView android:textSize="@dimen/t_2" android:textColor="@color/c_t1" android:id="@id/tv_mode_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:text="浅色模式" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/iv_mode_1" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginRight="20.0dp" android:src="@drawable/theme_ivi_personal_list_checked" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_mode_2" android:layout_width="match_parent" android:layout_height="50.0dp">
+        <TextView android:textSize="@dimen/t_2" android:textColor="@color/c_t1" android:id="@id/tv_mode_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:text="深色模式" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/iv_mode_2" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginRight="20.0dp" android:src="@drawable/theme_ivi_personal_list_checked" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/rl_mode_3" android:layout_width="match_parent" android:layout_height="50.0dp">
+        <TextView android:textSize="@dimen/t_2" android:textColor="@color/c_t1" android:id="@id/tv_mode_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:text="自动" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/iv_mode_3" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginRight="20.0dp" android:src="@drawable/theme_ivi_personal_list_checked" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</LinearLayout>

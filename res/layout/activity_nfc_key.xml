@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_gray" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="NFC钥匙" app:line_Gone="true" app:right_text="激活记录" />
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.qianjiang.baselib.customview.CustomLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="86.0dp" android:layout_marginTop="12.0dp" android:layout_marginHorizontal="12.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal_new" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:text="开关" style="@style/font_color_bold_big" />
+                    <TextView android:layout_marginTop="6.0dp" android:text="关闭后，您将无法通过NFC钥匙解锁车辆" style="@style/font_color_medium" />
+                </LinearLayout>
+                <androidx.appcompat.widget.SwitchCompat android:enabled="false" android:id="@id/nfc_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:thumb="@drawable/selector_switch_thumb" app:track="@drawable/selector_switch_truck" />
+            </com.qianjiang.baselib.customview.CustomLinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/nfc_recycler" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="60.0dp">
+        <Button android:id="@id/nfc_add" android:text="添加钥匙" android:layout_marginHorizontal="@dimen/common_marginHorizontal_new" style="@style/form_btn" />
+    </LinearLayout>
+</LinearLayout>

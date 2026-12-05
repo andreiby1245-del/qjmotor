@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="375.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qjmotor.videoControlUI.component.PrepareView android:id="@id/child_dynamic_detail_prepare" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <xyz.doikki.videoplayer.player.VideoView android:id="@id/child_dynamic_detail_video" android:layout_width="match_parent" android:layout_height="282.0dp" app:looping="true" />
+</FrameLayout>

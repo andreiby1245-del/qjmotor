@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@drawable/fragment_second_page_item_content_bg" android:layout_width="match_parent" android:layout_height="@dimen/x216" android:layout_margin="@dimen/x12"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center_vertical" android:layout_width="@dimen/x150" android:layout_height="@dimen/x150" android:layout_marginLeft="@dimen/x60" android:layout_marginRight="@dimen/x60">
+        <ImageView android:id="@id/iv_icon" android:layout_width="@dimen/x150" android:layout_height="@dimen/x150" />
+        <View android:id="@id/view_red" android:background="@drawable/red_point" android:visibility="gone" android:layout_width="@dimen/x30" android:layout_height="@dimen/x30" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <TextView android:textSize="@dimen/x54" android:textColor="@color/fragment_second_page_item_content_text" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/tv_content" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

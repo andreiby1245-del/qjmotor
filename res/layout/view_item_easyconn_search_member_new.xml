@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#1a1b25" android:layout_width="match_parent" android:layout_height="@dimen/x168"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="#33ffffff" android:layout_width="match_parent" android:layout_height="@dimen/x1" android:layout_marginLeft="@dimen/x54" android:layout_marginRight="@dimen/x54" />
+    <ImageView android:id="@id/iv_checked" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:layout_marginRight="@dimen/x24" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/iv_icon" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:layout_marginLeft="@dimen/x54" android:layout_centerVertical="true" />
+    <TextView android:textSize="@dimen/x54" android:textColor="@color/white_0_9" android:ellipsize="end" android:gravity="left|center" android:id="@id/tv_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x48" android:layout_marginRight="@dimen/x150" android:singleLine="true" android:layout_toRightOf="@id/iv_icon" android:layout_centerVertical="true" />
+    <TextView android:textSize="@dimen/font_size_x56" android:textColor="#9b9b9b" android:gravity="center_vertical" android:id="@id/tv_id" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x48" />
+</RelativeLayout>

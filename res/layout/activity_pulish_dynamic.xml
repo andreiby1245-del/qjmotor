@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_publish_dynamic_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="发布动态" app:left_text="取消" />
+    <androidx.core.widget.NestedScrollView android:id="@id/ac_publish_dynamic_scroll" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:id="@id/ac_publish_dynamic_ll" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/ac_publish_dynamic_recycler" android:layout_width="match_parent" android:layout_height="@dimen/dp_80" android:layout_marginTop="@dimen/common_marginVertical" android:layout_marginHorizontal="@dimen/common_marginHorizontal_new" />
+            <EditText android:textSize="@dimen/font_default" android:textColor="@color/font_bold" android:textColorHint="@color/font_light" android:gravity="start" android:id="@id/ac_publish_dynamic_content" android:background="@color/page_bg_white" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxHeight="160.0dp" android:minHeight="@dimen/dp_135" android:hint="分享这一刻的想法..." android:maxLength="500" android:lineSpacingMultiplier="1.2" android:inputType="textMultiLine" android:paddingHorizontal="@dimen/common_marginHorizontal_new" android:paddingVertical="12.0dp" />
+            <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_marginBottom="12.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal">
+                <ImageView android:id="@id/checkbox_ai" android:visibility="gone" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/ic_unchoose_gray" android:layout_centerVertical="true" />
+                <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_medium" android:id="@id/text_ai" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="声明“含AI生成内容”" android:layout_centerVertical="true" android:layout_marginStart="4.0dp" android:layout_toEndOf="@id/checkbox_ai" />
+            </RelativeLayout>
+            <include android:id="@id/child_publish_dynamic" layout="@layout/child_publish_dynamic" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <androidx.appcompat.widget.AppCompatButton android:enabled="false" android:id="@id/publish" android:text="发布" android:layout_marginHorizontal="@dimen/common_marginHorizontal_new" android:layout_marginVertical="10.0dp" style="@style/form_btn" />
+</LinearLayout>

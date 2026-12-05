@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_device_icon" android:layout_width="@dimen/x720" android:layout_height="@dimen/x540" android:layout_marginTop="@dimen/x300" android:src="@drawable/scan_device_03" android:layout_centerHorizontal="true" />
+    <net.easyconn.carman.system.view.custom.OmitButton android:enabled="false" android:textSize="@dimen/x54" android:textColor="@color/white" android:id="@id/btn_device_scan" android:background="@drawable/im_join_room_enter_bg" android:layout_width="@dimen/x972" android:layout_height="@dimen/x150" android:layout_marginTop="@dimen/x42" android:layout_marginBottom="@dimen/x90" android:text="@string/searing_tpms" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    <TextView android:textColor="@color/color_1EA0FF" android:id="@id/tv_goto_marcket" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/y96" android:text="@string/tpms_marcket" android:layout_above="@id/btn_device_scan" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="@dimen/x42" android:textColor="@color/white_0_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/searing_tpms_hint" android:layout_above="@id/btn_device_scan" android:layout_centerHorizontal="true" />
+</merge>

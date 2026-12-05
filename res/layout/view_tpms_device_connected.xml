@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.common.view.AverageLayout android:layout_width="match_parent" android:layout_height="match_parent" app:col="2" app:row="2">
+        <net.easyconn.carman.system.view.custom.TPMSConnectedTyreView android:id="@id/left_front" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <net.easyconn.carman.system.view.custom.TPMSConnectedTyreView android:id="@id/right_front" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <net.easyconn.carman.system.view.custom.TPMSConnectedTyreView android:id="@id/left_behind" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <net.easyconn.carman.system.view.custom.TPMSConnectedTyreView android:id="@id/right_behind" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </net.easyconn.carman.common.view.AverageLayout>
+    <net.easyconn.carman.system.view.custom.TPMSSegmentationLineView android:id="@id/line" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <net.easyconn.carman.system.view.custom.TPMSCenterCarView android:layout_gravity="center" android:layout_width="@dimen/x240" android:layout_height="@dimen/x480" />
+</merge>

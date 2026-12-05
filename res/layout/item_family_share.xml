@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qianjiang.baselib.customview.CustomRelativeLayout android:padding="@dimen/activity_vertical_margin" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="8.0dp" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/item_family_share_head" android:layout_width="44.0dp" android:layout_height="44.0dp" />
+    <TextView android:textColor="@color/font_bold" android:gravity="center" android:id="@id/item_family_share_status" android:background="@drawable/shape_border_abacb3_radius_15" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_centerVertical="true" android:layout_alignParentEnd="true" android:paddingHorizontal="20.0dp" />
+    <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_bold" android:id="@id/item_family_share_nickname" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:layout_marginStart="12.0dp" android:layout_toEndOf="@id/item_family_share_head" />
+    <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_medium" android:id="@id/item_family_share_email" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="2.0dp" android:layout_alignBottom="@id/item_family_share_head" android:layout_marginStart="12.0dp" android:layout_toStartOf="@id/item_family_share_status" android:layout_toEndOf="@id/item_family_share_head" />
+</com.qianjiang.baselib.customview.CustomRelativeLayout>

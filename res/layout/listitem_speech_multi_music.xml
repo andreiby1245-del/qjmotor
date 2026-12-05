@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/card_bg_no_corner_selector" android:layout_width="match_parent" android:layout_height="@dimen/x240"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_music" android:layout_width="match_parent" android:layout_height="@dimen/x240">
+        <RelativeLayout android:id="@id/rl_music_index" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x54" android:layout_centerVertical="true">
+            <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_music_index" android:background="@drawable/speech_dialog_index" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x40" android:layout_toRightOf="@id/rl_music_index" android:layout_centerHorizontal="true" android:layout_centerVertical="true">
+            <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_music_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            <TextView android:textSize="@dimen/x42" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_music_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x10" android:singleLine="true" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

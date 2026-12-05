@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/page_bg_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:id="@id/scroll" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/image_circle_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" android:layout_alignTop="@id/rl_top" android:layout_alignBottom="@id/rl_top" />
+            <ImageView android:background="@drawable/shape_club_bg_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" android:layout_alignTop="@id/rl_top" android:layout_alignBottom="@id/rl_top" />
+            <RelativeLayout android:id="@id/rl_top" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_title" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_marginTop="100.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal">
+                    <TextView android:textSize="@dimen/font_pro" android:textColor="@color/always_white" android:id="@id/text_circle_name" android:layout_width="0.0dp" android:layout_height="30.0dp" android:layout_weight="1.0" />
+                    <com.qianjiang.baselib.customview.CustomLinearLayout android:gravity="center_vertical" android:id="@id/ll_join" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="30.0dp" android:paddingHorizontal="12.0dp" app:bgColor="@color/_f5f6fa" app:cornerRadius="15.0dp" app:cornerType="rounderAll">
+                        <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/ic_add_black" android:scaleType="centerInside" app:tint="@color/_333333" />
+                        <TextView android:textColor="@color/_333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="加入" />
+                    </com.qianjiang.baselib.customview.CustomLinearLayout>
+                    <TextView android:textColor="@color/_f5f6fa" android:gravity="center" android:id="@id/text_cancel_join" android:background="@drawable/shape_cancel_join" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="取消加入" />
+                </LinearLayout>
+                <TextView android:textColor="@color/_99ffffff" android:id="@id/text_circle_desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/ll_title" android:layout_marginHorizontal="@dimen/common_marginHorizontal" android:lineHeight="20.0dp" />
+                <com.qianjiang.baselib.customview.CustomLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_circle_friends" android:layout_width="match_parent" android:layout_height="64.0dp" android:layout_marginTop="@dimen/common_marginVertical" android:layout_below="@id/text_circle_desc" android:layout_marginHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/_1afcfcff" app:cornerRadius="16.0dp" app:cornerType="rounderAll">
+                    <ImageView android:id="@id/image_account" android:layout_width="40.0dp" android:layout_height="40.0dp" android:scaleType="centerCrop" android:layout_marginStart="@dimen/common_marginHorizontal" />
+                    <TextView android:textColor="@color/_cc9666" android:gravity="end" android:id="@id/text_number" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                    <TextView android:textColor="@color/_99ffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="圈友" android:layout_marginStart="4.0dp" android:layout_marginEnd="@dimen/common_marginHorizontal" />
+                </com.qianjiang.baselib.customview.CustomLinearLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_tag" android:layout_width="match_parent" android:layout_height="30.0dp" android:layout_below="@id/ll_circle_friends" android:layout_marginStart="@dimen/common_marginHorizontal" android:layout_marginVertical="@dimen/common_marginVertical" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rl_tab" android:background="@color/_ff1b1d26" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/rl_top">
+                <net.lucode.hackware.magicindicator.MagicIndicator android:id="@id/tab" android:background="@drawable/shape_soild_ffffff_radius_top_16" android:paddingTop="10.0dp" android:layout_width="match_parent" android:layout_height="52.0dp" />
+            </RelativeLayout>
+            <androidx.viewpager2.widget.ViewPager2 android:id="@id/viewPager" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/rl_tab" android:overScrollMode="never" />
+        </RelativeLayout>
+    </androidx.core.widget.NestedScrollView>
+    <View android:id="@id/status_bar" android:background="@color/page_bg_white" android:layout_width="match_parent" android:layout_height="@dimen/status_bar_height" />
+    <RelativeLayout android:id="@id/rl_head" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_below="@id/status_bar">
+        <View android:id="@id/view_head" android:background="@color/page_bg_white" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:id="@id/image_return" android:layout_width="30.0dp" android:layout_height="match_parent" android:layout_marginTop="10.0dp" android:src="@drawable/ic_title_nav_icon_return" android:scaleType="centerInside" android:layout_marginStart="@dimen/common_marginHorizontal" />
+        <ImageView android:id="@id/image_share" android:layout_width="30.0dp" android:layout_height="match_parent" android:layout_marginTop="10.0dp" android:src="@drawable/ic_title_nav_icon_share" android:scaleType="centerInside" android:layout_marginEnd="@dimen/common_marginHorizontal" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/image_publish" android:layout_width="52.0dp" android:layout_height="52.0dp" android:layout_marginBottom="64.0dp" android:src="@drawable/ic_dialog_publish" android:layout_alignParentBottom="true" android:layout_marginEnd="@dimen/common_marginHorizontal" android:layout_alignParentEnd="true" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/circle_empty" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_dynamic_empty" />
+        <TextView android:id="@id/text_empty" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</RelativeLayout>

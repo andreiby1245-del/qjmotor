@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="@dimen/x148">
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_content" android:layout_width="wrap_content" android:layout_height="@dimen/x120">
+            <TextView android:textSize="@dimen/x36" android:textColor="@color/black_0_8" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/title" android:background="@color/white" android:paddingLeft="@dimen/x20" android:paddingRight="@dimen/x20" android:layout_width="wrap_content" android:layout_height="match_parent" android:maxWidth="@dimen/x480" android:singleLine="true" />
+            <TextView android:textSize="@dimen/x36" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/snippet" android:layout_width="@dimen/x120" android:layout_height="match_parent" android:includeFontPadding="false" />
+        </LinearLayout>
+        <ImageView android:background="@drawable/cusp" android:visibility="visible" android:layout_width="@dimen/x48" android:layout_height="@dimen/x28" android:layout_below="@id/ll_content" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</LinearLayout>

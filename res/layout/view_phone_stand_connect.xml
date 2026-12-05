@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/ct_root" android:background="@drawable/home_img_st_con_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/iv_car" android:background="@drawable/home_img_st_con_txt" android:layout_width="296.0dp" android:layout_height="114.0dp" android:layout_marginTop="96.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textSize="@dimen/T_1" android:textColor="@drawable/theme_tv_stand_connect" android:gravity="center" android:id="@id/tv_connt" android:background="@drawable/home_title_button_ljcj_bg" android:layout_width="0.0dp" android:layout_height="56.0dp" android:layout_marginBottom="64.0dp" android:text="@string/connected_car" android:layout_marginStart="24.0dp" android:layout_marginEnd="24.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

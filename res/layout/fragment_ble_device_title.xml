@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_back" android:paddingLeft="@dimen/y30" android:layout_width="@dimen/y300" android:layout_height="match_parent" android:layout_alignParentLeft="true">
+        <ImageView android:id="@id/iv_back" android:background="@drawable/common_back_selector" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" />
+    </LinearLayout>
+    <TextView android:layout_gravity="center" android:id="@id/tv_title" style="@style/general_title_text_style" />
+    <FrameLayout android:layout_gravity="right|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/general_item_margin_size">
+        <TextView android:textSize="@dimen/x42" android:textColor="#1ea0ff" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_action" android:padding="@dimen/x16" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:layout_gravity="center" android:id="@id/iv_action" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </FrameLayout>
+</merge>

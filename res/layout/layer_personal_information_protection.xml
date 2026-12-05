@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.common.base.mirror.LayerStandardTitleView android:id="@id/title_view" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent" app:titleName="@string/personal_information_protection" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/title_view">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item_collected_information_manifest" android:background="@drawable/theme_selector_mirror_music_item" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+            <TextView android:textSize="@dimen/t_2" android:textColor="@color/c_t12" android:gravity="center_vertical" android:id="@id/collected_information_manifest" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/collected_information_manifest" android:layout_weight="1.0" />
+            <ImageView android:layout_width="12.0dp" android:layout_height="20.0dp" android:src="@drawable/theme_ivi_common_list_ic_enter" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item_shared_information_manifest" android:background="@drawable/theme_selector_mirror_music_item" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+            <TextView android:textSize="@dimen/t_2" android:textColor="@color/c_t12" android:gravity="center_vertical" android:id="@id/shared_information_manifest" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/shared_information_manifest" android:layout_weight="1.0" />
+            <ImageView android:layout_width="12.0dp" android:layout_height="20.0dp" android:src="@drawable/theme_ivi_common_list_ic_enter" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item_threed_sdk_dir" android:background="@drawable/theme_selector_mirror_music_item" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+            <TextView android:textSize="@dimen/t_2" android:textColor="@color/c_t12" android:gravity="center_vertical" android:id="@id/threed_sdk_dir" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/thread_sdk_dir" android:layout_weight="1.0" />
+            <ImageView android:layout_width="12.0dp" android:layout_height="20.0dp" android:src="@drawable/theme_ivi_common_list_ic_enter" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item_permission_request_used" android:background="@drawable/theme_selector_mirror_music_item" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+            <TextView android:textSize="@dimen/t_2" android:textColor="@color/c_t12" android:gravity="center_vertical" android:id="@id/permission_request_used" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/permission_request_used" android:layout_weight="1.0" />
+            <ImageView android:layout_width="12.0dp" android:layout_height="20.0dp" android:src="@drawable/theme_ivi_common_list_ic_enter" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item_reporter_email" android:background="@drawable/theme_selector_mirror_music_item" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+            <TextView android:textSize="@dimen/t_2" android:textColor="@color/c_t12" android:gravity="center_vertical" android:id="@id/reporter_email" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/reporter_email" />
+            <TextView android:textSize="@dimen/t_2" android:textColor="@color/c_t12" android:gravity="end|center" android:id="@id/reporter_email_addr" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/reporter_email_address" android:layout_weight="1.0" /> /> </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

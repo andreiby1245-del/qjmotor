@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/ac_scanQR_rim" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <RelativeLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="200.0dp">
+        <ImageView android:gravity="center" android:id="@id/ac_scanQR_flush_btn" android:visibility="gone" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/flashlight_off" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:background="#ff000000" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerInParent="true" android:layout_centerHorizontal="true" android:alpha="0.1" />
+        <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="#ffffff" android:layout_width="220.0dp" android:layout_height="20.0dp" android:layout_marginBottom="10.0dp" android:text="将码放入取景框，即可自动扫描" android:layout_above="@id/ac_scanQR_area" android:layout_centerHorizontal="true" android:textAllCaps="false" />
+        <ImageView android:id="@id/ac_scanQR_area" android:background="@drawable/shape_scan_cloors" android:layout_width="300.0dp" android:layout_height="300.0dp" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:id="@id/ac_scanQR_status_bar" android:background="@color/transparent_moto" android:layout_width="match_parent" android:layout_height="@dimen/dp_0" />
+        <RelativeLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="?actionBarSize">
+            <ImageView android:id="@id/ac_scanQR_back" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_title_back" android:scaleType="centerInside" android:layout_centerVertical="true" android:layout_alignParentStart="true" app:tint="@color/com_white" />
+        </RelativeLayout>
+    </LinearLayout>
+</FrameLayout>

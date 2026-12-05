@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/fl_root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/v_map_shadow_bg" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <net.easyconn.carman.navi.layer.MirrorNaviMap android:id="@id/navi_map" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/mirror_navi_info_port_height" />
+    <View android:id="@id/v_map_shadow" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <net.easyconn.carman.navi.layer.MirrorNaviView android:id="@id/navi_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+</FrameLayout>

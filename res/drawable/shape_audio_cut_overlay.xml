@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <stroke android:width="2.0dp" android:color="@color/com_black" />
+            <solid android:color="@color/transparent_moto" />
+        </shape>
+    </item>
+</layer-list>

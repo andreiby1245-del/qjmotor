@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="12.0dp" app:bgColor="@color/dialog_bg_white" app:cornerRadius="24.0dp" app:cornerType="rounderAll">
+        <TextView android:textSize="@dimen/font_pro" android:textColor="@color/font_bold" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:text="温馨提示" android:layout_marginHorizontal="36.0dp" />
+        <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_regular" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/note_user_share_location" android:layout_marginHorizontal="36.0dp" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginTop="30.0dp" android:layout_marginBottom="20.0dp" android:paddingHorizontal="16.0dp">
+            <com.qianjiang.baselib.customview.CustomTextView android:textSize="@dimen/font_big" android:textColor="@color/secondary_text_enable" android:gravity="center" android:id="@id/cancel" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="取消" android:layout_weight="1.0" app:bgColor="@color/secondary_btn_enable" app:cornerRadius="26.0dp" app:cornerType="rounderAll" />
+            <com.qianjiang.baselib.customview.CustomTextView android:textSize="@dimen/font_big" android:textColor="@color/main_text_enable" android:gravity="center" android:id="@id/sure" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="确认" android:layout_weight="1.0" android:layout_marginStart="8.0dp" app:bgColor="@color/main_btn_enable" app:cornerRadius="26.0dp" app:cornerType="rounderAll" />
+        </LinearLayout>
+    </com.qianjiang.baselib.customview.CustomLinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="16.0dp" />
+</LinearLayout>

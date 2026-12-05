@@ -1,0 +1,90 @@
+.class public Lcom/hjq/shape/view/ShapeView;
+.super Landroid/view/View;
+.source "ShapeView.java"
+
+
+# static fields
+.field private static final STYLEABLE:Lcom/hjq/shape/styleable/ShapeViewStyleable;
+
+
+# instance fields
+.field private final mShapeDrawableBuilder:Lcom/hjq/shape/builder/ShapeDrawableBuilder;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 20
+    new-instance v0, Lcom/hjq/shape/styleable/ShapeViewStyleable;
+
+    invoke-direct {v0}, Lcom/hjq/shape/styleable/ShapeViewStyleable;-><init>()V
+
+    sput-object v0, Lcom/hjq/shape/view/ShapeView;->STYLEABLE:Lcom/hjq/shape/styleable/ShapeViewStyleable;
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 25
+    invoke-direct {p0, p1, v0}, Lcom/hjq/shape/view/ShapeView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;)V
+    .locals 1
+
+    const/4 v0, 0x0
+
+    .line 29
+    invoke-direct {p0, p1, p2, v0}, Lcom/hjq/shape/view/ShapeView;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+
+    return-void
+.end method
+
+.method public constructor <init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+    .locals 0
+
+    .line 33
+    invoke-direct {p0, p1, p2, p3}, Landroid/view/View;-><init>(Landroid/content/Context;Landroid/util/AttributeSet;I)V
+
+    .line 35
+    sget-object p3, Lcom/hjq/shape/R$styleable;->ShapeView:[I
+
+    invoke-virtual {p1, p2, p3}, Landroid/content/Context;->obtainStyledAttributes(Landroid/util/AttributeSet;[I)Landroid/content/res/TypedArray;
+
+    move-result-object p1
+
+    .line 36
+    new-instance p2, Lcom/hjq/shape/builder/ShapeDrawableBuilder;
+
+    sget-object p3, Lcom/hjq/shape/view/ShapeView;->STYLEABLE:Lcom/hjq/shape/styleable/ShapeViewStyleable;
+
+    invoke-direct {p2, p0, p1, p3}, Lcom/hjq/shape/builder/ShapeDrawableBuilder;-><init>(Landroid/view/View;Landroid/content/res/TypedArray;Lcom/hjq/shape/styleable/IShapeDrawableStyleable;)V
+
+    iput-object p2, p0, Lcom/hjq/shape/view/ShapeView;->mShapeDrawableBuilder:Lcom/hjq/shape/builder/ShapeDrawableBuilder;
+
+    .line 37
+    invoke-virtual {p1}, Landroid/content/res/TypedArray;->recycle()V
+
+    .line 39
+    invoke-virtual {p2}, Lcom/hjq/shape/builder/ShapeDrawableBuilder;->intoBackground()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getShapeDrawableBuilder()Lcom/hjq/shape/builder/ShapeDrawableBuilder;
+    .locals 1
+
+    .line 43
+    iget-object v0, p0, Lcom/hjq/shape/view/ShapeView;->mShapeDrawableBuilder:Lcom/hjq/shape/builder/ShapeDrawableBuilder;
+
+    return-object v0
+.end method

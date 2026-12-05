@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/statusBarCustomFakeStatusBar" android:background="#ffb601" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toTopOf="@id/container" app:layout_constraintTop_toTopOf="parent" />
+    <com.eryanet.helper.widget.bottomnavigation.BottomNavigationBar android:id="@id/bottom_navigation_bar" android:layout_width="match_parent" android:layout_height="50.0dp" app:layout_constraintBottom_toBottomOf="parent" app:zbnbElevation="0.0dp" app:zbnbItemTextAppearanceActive="@style/bottom_selected_text" app:zbnbItemTextAppearanceInactive="@style/bottom_normal_text" app:zbnbLabelScaleEnable="false" background="@color/white" />
+    <FrameLayout android:id="@id/container" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toTopOf="@id/bottom_navigation_bar" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_weight="1.0" />
+    <FrameLayout android:id="@id/fl_main" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="@id/container">
+        <ViewStub android:id="@id/vs_main" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ViewStub android:id="@id/vs_connect_loading" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ViewStub android:id="@id/vs_network_error" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ViewStub android:id="@id/vs_connect_expire" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+    <com.google.android.material.floatingactionbutton.FloatingActionButton android:id="@id/micBtn" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="20.0dp" android:layout_marginEnd="30.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

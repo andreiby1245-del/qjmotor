@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_gray" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_account_safe_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="帐号与安全" />
+    <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/common_marginHorizontal" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+        <TextView android:textColor="@color/font_bold" android:id="@id/ac_my_setting_account_modify_pwd" android:padding="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="设置登录密码" app:drawableEndCompat="@drawable/ic_gray_arrow_right" />
+        <include layout="@layout/com_line_margin" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ac_my_setting_account_modify_mobile" android:padding="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textColor="@color/font_bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="修改手机号码" android:layout_weight="1.0" />
+            <TextView android:textColor="@color/font_medium" android:id="@id/ac_my_setting_account_modify_mobile_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="8.0dp" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_gray_arrow_right" />
+        </LinearLayout>
+    </com.qianjiang.baselib.customview.CustomLinearLayout>
+    <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ac_my_setting_account_bind_wx" android:padding="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textColor="@color/font_bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="微信绑定" android:layout_weight="1.0" />
+            <TextView android:textColor="@color/font_light" android:id="@id/ac_my_setting_account_bind_wx_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="未绑定" android:layout_marginEnd="8.0dp" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_gray_arrow_right" />
+        </LinearLayout>
+        <include layout="@layout/com_line_margin" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ac_my_setting_account_bind_qq" android:padding="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textColor="@color/font_bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="QQ绑定" android:layout_weight="1.0" />
+            <TextView android:textColor="@color/font_light" android:id="@id/ac_my_setting_account_bind_qq_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="8.0dp" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_gray_arrow_right" />
+        </LinearLayout>
+    </com.qianjiang.baselib.customview.CustomLinearLayout>
+    <com.qianjiang.baselib.customview.CustomTextView android:textColor="@color/font_bold" android:id="@id/ac_my_setting_account_cancel" android:padding="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="注销帐号" android:layout_marginHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll" app:drawableEndCompat="@drawable/ic_gray_arrow_right" />
+</LinearLayout>

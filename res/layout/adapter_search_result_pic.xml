@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingBottom="18.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv" android:visibility="visible" android:layout_width="63.0dp" android:layout_height="63.0dp" android:layout_marginLeft="16.0dp" android:layout_marginTop="20.0dp" android:scaleType="centerCrop" />
+        <RelativeLayout android:id="@id/rl_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="14.0dp" android:layout_marginTop="26.0dp" android:layout_toLeftOf="@id/rl_gothere" android:layout_toRightOf="@id/iv">
+            <TextView android:textSize="@dimen/big_size_18" android:textColor="@color/black_text" android:id="@id/tv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="奥体中心" android:singleLine="true" />
+            <TextView android:textSize="@dimen/small_size_14" android:textColor="@color/graytext" android:id="@id/tv_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="是记录新秀姐" android:singleLine="true" android:layout_below="@id/tv_name" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/rl_gothere" android:paddingLeft="15.0dp" android:paddingRight="15.0dp" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="25.0dp" android:layout_alignParentRight="true">
+            <TextView android:textSize="@dimen/small_size_12" android:id="@id/tv_gothere" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="去这里" android:drawableTop="@mipmap/icon_gohere" android:drawablePadding="4.0dp" android:layout_centerInParent="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</RelativeLayout>

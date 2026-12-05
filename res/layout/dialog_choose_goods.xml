@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" app:bgColor="@color/dialog_bg_white" app:cornerRadius="24.0dp" app:cornerType="rounderTopAll"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical">
+        <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_bold" android:id="@id/dialog_choose_goods_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="选择规格" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/image_close" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_dialog_close" android:layout_marginEnd="@dimen/common_marginHorizontal" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="104.0dp" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <ImageView android:id="@id/dialog_choose_goods_cover" android:layout_width="104.0dp" android:layout_height="104.0dp" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/dialog_choose_goods_price_ll" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_toEndOf="@id/dialog_choose_goods_cover">
+            <TextView android:textSize="@dimen/font_pro" android:textStyle="bold" android:textColor="@color/font_bold" android:id="@id/dialog_choose_goods_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12.0dp" />
+            <com.qianjiang.baselib.customview.CustomTextView android:textSize="10.0sp" android:textColor="@color/always_white" android:id="@id/dialog_choose_goods_line_discount" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="折后价" android:fontFamily="@font/harmony_sans_medium" android:layout_marginStart="4.0dp" android:paddingHorizontal="4.0dp" app:bgColor="@color/_d7000f" app:cornerRadius="4.0dp" app:cornerType="rounderAll" />
+            <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_medium" android:id="@id/dialog_choose_goods_org_price" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8.0dp" />
+        </LinearLayout>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/dialog_choose_goods_activities" android:visibility="visible" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginTop="4.0dp" android:layout_below="@id/dialog_choose_goods_price_ll" android:layout_toEndOf="@id/dialog_choose_goods_cover" android:layout_alignParentEnd="true" android:layout_marginHorizontal="12.0dp" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_alignParentBottom="true" android:layout_marginStart="12.0dp" android:layout_toEndOf="@id/dialog_choose_goods_cover">
+            <LinearLayout android:background="@drawable/shape_border_secondary_btn_enable_radius_12" android:layout_width="wrap_content" android:layout_height="24.0dp">
+                <ImageView android:id="@id/dialog_choose_goods_number_cut" android:layout_width="24.0dp" android:layout_height="match_parent" android:src="@drawable/ic_cut_able" android:scaleType="centerInside" />
+                <View android:background="@color/secondary_btn_enable" android:layout_width="1.0dp" android:layout_height="match_parent" />
+                <TextView android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/dialog_choose_goods_number" android:layout_width="24.0dp" style="@style/font_color_bold" />
+                <View android:background="@color/secondary_btn_enable" android:layout_width="1.0dp" android:layout_height="match_parent" />
+                <ImageView android:id="@id/dialog_choose_goods_number_add" android:layout_width="24.0dp" android:layout_height="match_parent" android:src="@drawable/ic_add_able" android:scaleType="centerInside" />
+            </LinearLayout>
+            <TextView android:textColor="@color/_d7000f" android:id="@id/dialog_choose_goods_number_limit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="8.0dp" />
+        </LinearLayout>
+    </RelativeLayout>
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="350.0dp" android:layout_weight="1.0" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:id="@id/dialog_choose_goods_type1" android:visibility="gone" android:layout_marginTop="24.0dp" style="@style/font_color_bold_small" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/dialog_choose_goods_type1_recycler" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" />
+            <TextView android:id="@id/dialog_choose_goods_type2" android:visibility="gone" android:layout_marginTop="24.0dp" style="@style/font_color_bold_small" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/dialog_choose_goods_type2_recycler" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" />
+            <TextView android:id="@id/dialog_choose_goods_type3" android:visibility="gone" android:layout_marginTop="24.0dp" style="@style/font_color_bold_small" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/dialog_choose_goods_type3_recycler" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <Button android:enabled="false" android:id="@id/dialog_choose_goods_sure" android:layout_width="match_parent" android:layout_height="48.0dp" android:layout_marginBottom="10.0dp" android:text="确定" android:layout_marginHorizontal="@dimen/common_marginHorizontal" style="@style/form_btn" />
+</com.qianjiang.baselib.customview.CustomLinearLayout>

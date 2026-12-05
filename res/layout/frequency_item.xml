@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/which_map_item_selector" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/black_0_2" android:layout_width="match_parent" android:layout_height="@dimen/x1" />
+    <RelativeLayout android:layout_gravity="center" android:id="@id/ll_which_map_item" android:layout_width="match_parent" android:layout_height="@dimen/x214">
+        <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/black" android:id="@id/tv_frequency" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/card_left_right_margin_54" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <CheckBox android:gravity="center_vertical" android:id="@id/cb_selected" android:focusableInTouchMode="false" android:clickable="false" android:layout_width="@dimen/x150" android:layout_height="@dimen/x150" android:layout_marginRight="@dimen/card_left_right_margin_54" android:button="@drawable/frequency_check" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</LinearLayout>

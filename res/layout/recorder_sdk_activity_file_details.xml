@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?recorderSdkBackgroundColor" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.hjq.bar.TitleBar android:id="@id/title_bar" android:background="?recorderSdkBackgroundColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_55" app:leftIcon="?recorderSdkIconLeft" app:leftIconHeight="@dimen/dp_24" app:leftIconWidth="@dimen/dp_24" app:lineVisible="false" app:title="" app:titleColor="?recorderSdktitleColor" app:titleSize="@dimen/sp_16" />
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/vp_video" android:layout_width="match_parent" android:layout_height="@dimen/dp_211" android:layout_below="@id/title_bar" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dp_56" android:layout_alignParentBottom="true" android:layout_marginHorizontal="@dimen/dp_4">
+        <com.example.mylibrary.base.base.widget.CenteredRecyclerView android:id="@id/rv_list" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_32">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_downloader" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:src="?recorderSdkXz" />
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkdialogBtnLayoutTextColor" android:gravity="center" android:layout_width="@dimen/dp_56" android:layout_height="@dimen/dp_22" android:layout_marginTop="@dimen/dp_8" android:text="下载" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_screenshot" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:src="?recorderSdkJt" />
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkdialogBtnLayoutTextColor" android:gravity="center" android:layout_width="@dimen/dp_56" android:layout_height="@dimen/dp_22" android:layout_marginTop="@dimen/dp_8" android:text="视频截图" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_delete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:src="?recorderSdkSc" />
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkdialogBtnLayoutTextColor" android:gravity="center" android:layout_width="@dimen/dp_56" android:layout_height="@dimen/dp_22" android:layout_marginTop="@dimen/dp_8" android:text="删除" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

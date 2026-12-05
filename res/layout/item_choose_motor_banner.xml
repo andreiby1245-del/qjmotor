@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:translationZ="@dimen/dp_12"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/ic_choose_motor_bg" android:scaleType="fitXY" />
+    <RelativeLayout android:id="@id/rl_title" android:layout_width="250.0dp" android:layout_height="wrap_content" android:layout_marginTop="72.0dp" android:layout_centerHorizontal="true">
+        <TextView android:textSize="@dimen/font_max" android:textStyle="bold" android:textColor="@color/font_bold" android:id="@id/item_choose_motor_banner_brand" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_regular" android:id="@id/item_choose_motor_banner_model" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:layout_below="@id/item_choose_motor_banner_brand" />
+        <ImageView android:id="@id/item_choose_motor_banner_status" android:visibility="visible" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_choose_black" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <ImageView android:id="@id/item_choose_motor_banner_image" android:layout_width="215.0dp" android:layout_height="142.0dp" android:layout_marginTop="@dimen/dp_64" android:scaleType="centerInside" android:layout_below="@id/rl_title" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="@dimen/font_max" android:textColor="@color/font_bold" android:id="@id/item_choose_motor_banner_license" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" android:drawableLeft="@drawable/ic_motor_license" android:drawablePadding="6.0dp" android:layout_below="@id/item_choose_motor_banner_image" android:layout_centerHorizontal="true" />
+</RelativeLayout>

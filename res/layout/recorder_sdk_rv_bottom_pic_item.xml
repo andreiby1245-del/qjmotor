@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/ll_select" android:background="@drawable/recorder_sdk_shape_rv_select" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.hjq.shape.layout.ShapeRelativeLayout android:layout_width="@dimen/dp_72" android:layout_height="@dimen/dp_72" android:layout_margin="@dimen/dp_2" app:shape_radius="@dimen/dp_4" app:shape_solidColor="@color/recorder_sdk_transparent">
+        <ImageView android:id="@id/img_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+    </com.hjq.shape.layout.ShapeRelativeLayout>
+</LinearLayout>

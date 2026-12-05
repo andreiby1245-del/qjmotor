@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="200" android:drawable="@mipmap/pic_progress_bar_p1" />
+    <item android:duration="200" android:drawable="@mipmap/pic_progress_bar_p2" />
+</animation-list>

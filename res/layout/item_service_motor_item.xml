@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.baselib.customview.CustomRelativeLayout android:layout_width="40.0dp" android:layout_height="40.0dp" app:bgColor="@color/weight_bg_gray" app:cornerRadius="8.0dp" app:cornerType="rounderAll">
+        <ImageView android:id="@id/item_service_motor_item_icon" android:layout_width="20.0dp" android:layout_height="20.0dp" android:scaleType="centerCrop" android:layout_centerInParent="true" />
+    </com.qianjiang.baselib.customview.CustomRelativeLayout>
+    <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_regular" android:id="@id/item_service_motor_item_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" />
+</LinearLayout>

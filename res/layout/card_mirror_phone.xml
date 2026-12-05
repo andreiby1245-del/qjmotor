@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.view.RoundImageView android:id="@id/iv_icon" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/theme_ivi_home_ic_phone_mirror" android:layout_marginStart="12.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textSize="@dimen/t_1" android:textColor="@color/c_t1" android:ellipsize="end" android:gravity="left" android:id="@id/tv_fac" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/phone_mirror" android:maxLines="1" android:layout_marginStart="12.0dp" android:layout_marginEnd="12.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/iv_icon" app:layout_constraintTop_toTopOf="@id/iv_icon" />
+    <TextView android:textSize="@dimen/t_2" android:textColor="@color/c_t2" android:ellipsize="end" android:id="@id/tv_phone" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:layout_marginStart="72.0dp" android:layout_marginEnd="12.0dp" app:layout_constraintStart_toEndOf="@id/iv_icon" app:layout_constraintTop_toBottomOf="@id/tv_fac" />
+</merge>

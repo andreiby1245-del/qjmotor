@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<level-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/bsdz_top_icon_battery_0" android:minLevel="0" android:maxLevel="10" />
+    <item android:drawable="@drawable/bsdz_top_icon_battery_1" android:minLevel="11" android:maxLevel="30" />
+    <item android:drawable="@drawable/bsdz_top_icon_battery_2" android:minLevel="31" android:maxLevel="60" />
+    <item android:drawable="@drawable/bsdz_top_icon_battery_3" android:minLevel="61" android:maxLevel="85" />
+    <item android:drawable="@drawable/bsdz_top_icon_battery_4" android:minLevel="86" android:maxLevel="100" />
+    <item android:drawable="@drawable/bsdz_top_icon_battery_5" android:minLevel="101" android:maxLevel="110" />
+</level-list>

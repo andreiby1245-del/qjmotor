@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_root_music" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.common.base.mirror.LayerStandardTitleView android:id="@id/title_view" android:layout_width="match_parent" android:layout_height="wrap_content" app:titleName="@string/qq_rank" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_qq_list" android:paddingTop="10.0dp" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="14.0dp" android:layout_marginRight="14.0dp" android:layout_below="@id/title_view" />
+    <net.easyconn.carman.view.MirrorCommonEmptyView android:id="@id/empty_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/title_view" />
+    <net.easyconn.carman.view.MirrorLoadingView android:id="@id/loading_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/title_view" />
+</RelativeLayout>

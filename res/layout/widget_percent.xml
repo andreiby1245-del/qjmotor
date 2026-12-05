@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qianjiang.baselib.customview.CustomLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/widget_percent_ll" android:layout_width="70.0dp" android:layout_height="30.0dp" app:bgColor="@color/com_white" app:cornerRadius="5.0dp" app:cornerType="rounderAll"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ProgressBar android:id="@id/widget_percent_bar" android:layout_width="20.0dp" android:layout_height="12.0dp" android:max="100" android:progressDrawable="@drawable/shape_percent_green" android:layout_marginStart="4.0dp" style="@android:style/Widget.ProgressBar.Horizontal" />
+    <TextView android:id="@id/widget_percent_text" android:fontFamily="@font/harmony_sans_medium" android:layout_marginStart="4.0dp" style="@style/font_color_bold" />
+</com.qianjiang.baselib.customview.CustomLinearLayout>

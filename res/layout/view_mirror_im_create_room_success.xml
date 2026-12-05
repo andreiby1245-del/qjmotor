@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#0e0e19" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_top" android:background="#0e0e19" style="@style/title_view_style">
+        <RelativeLayout android:id="@id/rl_back" android:layout_width="@dimen/all_layout_title_height" android:layout_height="match_parent">
+            <ImageView style="@style/title_back_key_image_view_style" />
+        </RelativeLayout>
+        <TextView android:textSize="@dimen/font_size_x64" android:textColor="@color/white" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/im_create_room" android:layout_centerInParent="true" />
+        <RelativeLayout android:id="@id/rl_title_action" android:visibility="gone" android:layout_width="@dimen/x320" android:layout_height="@dimen/x144" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+            <TextView android:textSize="@dimen/font_size_x56" android:textStyle="bold" android:textColor="@color/color_high_blue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/im_get_in_room" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <View android:background="#26ffffff" android:visibility="visible" android:layout_width="match_parent" android:layout_height="@dimen/x1" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x36" android:layout_below="@id/rl_top">
+        <ImageView android:background="@drawable/success_normal" android:layout_width="@dimen/x180" android:layout_height="@dimen/x180" />
+        <TextView android:textSize="@dimen/x42" android:textColor="@color/white_0_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x36" android:text="@string/create_group_success" />
+        <TextView android:textSize="@dimen/x72" android:textColor="@android:color/white" android:id="@id/tv_room_id" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x18" />
+        <TextView android:textSize="@dimen/x42" android:textColor="@color/selector_invite_button_text" android:gravity="center" android:id="@id/tv_invite" android:background="@drawable/bg_success_invite" android:layout_width="@dimen/y500" android:layout_height="@dimen/x96" android:layout_marginTop="@dimen/x54" android:text="@string/im_invite" />
+        <TextView android:textSize="@dimen/x40" android:textColor="@color/white_0_6" android:gravity="center" android:id="@id/tv_im_invite_descrip" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x30" android:text="@string/im_invite_descrip" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/font_size_x56" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_title_action" android:background="@drawable/btn_common_selector" android:layout_width="@dimen/x972" android:layout_height="@dimen/x150" android:layout_marginBottom="@dimen/x48" android:text="@string/im_get_in_room" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    <RelativeLayout android:background="#242529" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="@dimen/x400" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x48">
+                <ImageView android:layout_width="@dimen/x75" android:layout_height="@dimen/x75" android:layout_marginRight="@dimen/x32" android:src="@drawable/im_create_room_success" />
+                <TextView android:textSize="@dimen/font_size_x64" android:textColor="#00c6ff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/im_create_room_success" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/font_size_x40" android:textColor="@color/color_text_whiteB" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/im_join_room_order" />
+            <View android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+            <TextView android:textSize="@dimen/font_size_x40" android:textColor="@color/color_text_whiteC" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/im_invite_friends_join_room" />
+            <LinearLayout android:orientation="horizontal" android:background="@drawable/im_create_room_share_parent_bg" android:layout_width="@dimen/y1580" android:layout_height="@dimen/x304" android:layout_marginTop="@dimen/common_view_min_margin" android:layout_marginBottom="@dimen/x56">
+                <TextView android:id="@id/tv_wechat" android:text="@string/im_share_wechat" android:drawableTop="@drawable/im_share_wechat_173" style="@style/im_create_room_share_tv" />
+                <View style="@style/im_create_room_share_view" />
+                <TextView android:id="@id/tv_wechat_moments" android:text="@string/im_share_wechat_friends" android:drawableTop="@drawable/im_share_wechat_moments_173" style="@style/im_create_room_share_tv" />
+                <View style="@style/im_create_room_share_view" />
+                <TextView android:id="@id/tv_qq" android:text="@string/im_share_qq" android:drawableTop="@drawable/im_share_qq_173" style="@style/im_create_room_share_tv" />
+                <View style="@style/im_create_room_share_view" />
+                <TextView android:id="@id/tv_sms" android:text="@string/im_share_sms" android:drawableTop="@drawable/im_share_sms_173" style="@style/im_create_room_share_tv" />
+                <View style="@style/im_create_room_share_view" />
+                <TextView android:id="@id/tv_easyconn" android:text="@string/easyconn_friends" android:drawableTop="@drawable/im_share_easyconn_members_173" style="@style/im_create_room_share_tv" />
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

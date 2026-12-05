@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guideline_33" android:layout_width="match_parent" android:layout_height="1.0dp" app:layout_constraintGuide_percent="0.33" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="horizontal" android:id="@id/guideline_66" android:layout_width="match_parent" android:layout_height="1.0dp" app:layout_constraintGuide_percent="0.66" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guideline_port" android:layout_width="1.0dp" android:layout_height="match_parent" app:layout_constraintGuide_percent="0.5" />
+    <RelativeLayout android:id="@id/rl_time" android:background="@drawable/bg_virtual_navi_info_top" android:layout_width="0.0dp" android:layout_height="15.0dp" android:layout_marginLeft="@dimen/space_virtual_navi" android:layout_marginTop="@dimen/space_virtual_navi" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="@id/guideline_port" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:id="@id/iv_battery" android:layout_width="16.0dp" android:layout_height="9.0dp" android:layout_marginLeft="6.0dp" android:src="@drawable/battery_info_1" android:layout_centerVertical="true" />
+        <TextView android:textSize="10.0dp" android:textColor="#9b9b9b" android:id="@id/tv_current_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_toRightOf="@id/iv_battery" android:layout_centerVertical="true" />
+        <net.easyconn.carman.navi.driver.view.child.NavigationGpsSatelliteView android:id="@id/gps_view" android:layout_width="40.0dp" android:layout_height="10.0dp" android:layout_marginRight="5.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <RelativeLayout android:orientation="vertical" android:id="@id/ll_cross_enlarge" android:background="@color/bg_virtual_navi_info" android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_marginLeft="@dimen/space_virtual_navi" app:layout_constraintBottom_toTopOf="@id/guideline_33" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="@id/guideline_port" app:layout_constraintTop_toBottomOf="@id/rl_time">
+        <ImageView android:id="@id/iv_next_cross_enlarge" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_margin="10.0dp" android:scaleType="centerInside" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginRight="@dimen/space_virtual_navi" android:layout_toRightOf="@id/iv_next_cross_enlarge" android:layout_centerVertical="true">
+            <TextView android:textColor="@color/white" android:gravity="center|bottom" android:id="@id/tv_next_cross_distance_enlarge" android:layout_width="match_parent" android:layout_height="0.0dp" android:singleLine="true" android:layout_weight="1.0" />
+            <TextView android:textSize="22.0dp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_next_road_name_enlarge" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginBottom="4.0dp" android:singleLine="true" android:layout_weight="1.0" />
+        </LinearLayout>
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:background="@drawable/bg_virtual_navi_info_bottom" android:layout_width="0.0dp" android:layout_height="24.0dp" android:layout_marginLeft="@dimen/space_virtual_navi" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="@id/guideline_port" app:layout_constraintTop_toTopOf="@id/guideline_33">
+        <View android:background="#33bbbbbb" android:layout_width="match_parent" android:layout_height="2.0px" />
+        <TextView android:textSize="16.0dp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_surplus_distance_time" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </LinearLayout>
+    <ImageView android:id="@id/iv_cross_enlarge" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toTopOf="@id/guideline_66" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="@id/guideline_port" app:layout_constraintTop_toBottomOf="@id/ll_cross_enlarge" />
+    <RelativeLayout android:id="@id/rl_right" android:layout_width="300.0dp" android:layout_height="match_parent" android:layout_marginTop="@dimen/space_virtual_navi" android:layout_marginRight="@dimen/space_virtual_navi" app:layout_constraintRight_toRightOf="parent">
+        <net.easyconn.carman.navi.virtual.SpeedView android:id="@id/speed_view" android:layout_width="@dimen/virtual_speed_width" android:layout_height="@dimen/virtual_speed_height" android:layout_marginLeft="@dimen/space_virtual_navi" />
+        <FrameLayout android:id="@id/drive_way_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/space_virtual_navi" android:layout_toRightOf="@id/speed_view" />
+        <net.easyconn.carman.navi.virtual.VirtualServerAreaView android:id="@id/server_are_view" android:layout_width="128.0dp" android:layout_height="70.0dp" android:layout_marginLeft="@dimen/space_virtual_navi" android:layout_alignParentBottom="true" />
+        <net.easyconn.carman.navi.layer.view.TrafficStatusBar android:id="@id/navigation_road_status_view" android:layout_width="24.0dp" android:layout_height="200.0dp" android:layout_marginRight="@dimen/space_virtual_navi" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <RelativeLayout android:background="@drawable/theme_bg_navi_current_road" android:layout_width="110.0dp" android:layout_height="28.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+            <TextView android:textSize="16.0dp" android:textColor="@color/black" android:gravity="center" android:id="@id/tv_current_road_name" android:layout_width="match_parent" android:layout_height="match_parent" android:text="无名道路" android:singleLine="true" />
+        </RelativeLayout>
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

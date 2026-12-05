@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qianjiang.baselib.customview.CustomLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/item_dynamic_recommend_topic_bg" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginEnd="8.0dp" android:paddingHorizontal="10.0dp" app:bgColor="@color/weight_bg_gray" app:cornerRadius="8.0dp" app:cornerType="rounderAll"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/item_dynamic_recommend_topic_icon" android:layout_width="8.0dp" android:layout_height="8.0dp" android:src="@drawable/ic_publish_dynamic_topic" />
+    <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_medium" android:id="@id/item_dynamic_recommend_topic_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="2.0dp" />
+</com.qianjiang.baselib.customview.CustomLinearLayout>

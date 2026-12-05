@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="65.0dp" android:layout_marginBottom="15.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/item_choose_topic_icon" android:layout_width="65.0dp" android:layout_height="65.0dp" android:scaleType="centerCrop" android:layout_marginEnd="12.0dp" />
+    <ImageView android:id="@id/item_choose_topic_hot_image" android:visibility="visible" android:layout_width="44.0dp" android:layout_height="20.0dp" android:scaleType="centerInside" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    <TextView android:ellipsize="end" android:id="@id/item_choose_topic_title" android:maxLines="1" android:layout_toStartOf="@id/item_choose_topic_hot_image" android:layout_toEndOf="@id/item_choose_topic_icon" style="@style/font_color_bold" />
+    <TextView android:ellipsize="end" android:id="@id/item_choose_topic_desc" android:maxLines="1" android:layout_centerVertical="true" android:layout_toStartOf="@id/item_choose_topic_hot_image" android:layout_toEndOf="@id/item_choose_topic_icon" style="@style/font_color_medium" />
+    <TextView android:id="@id/item_choose_topic_hot" android:maxLines="1" android:layout_alignBottom="@id/item_choose_topic_icon" android:layout_toEndOf="@id/item_choose_topic_icon" style="@style/font_color_medium_small" />
+</RelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@drawable/anchor_bg_top" android:layout_width="@dimen/x420" android:layout_height="@dimen/y600"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/font_size_48" android:textColor="@color/white_0_6" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_anchor_name" android:layout_width="match_parent" android:layout_height="@dimen/y120" />
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_anchor_ava" android:layout_width="@dimen/y300" android:layout_height="@dimen/y300" android:layout_centerInParent="true" />
+    <TextView android:textSize="@dimen/font_size_30" android:textColor="@color/music_download_finish_text" android:gravity="center" android:id="@id/tv_attention" android:background="@drawable/attention_bg_bottom" android:layout_width="match_parent" android:layout_height="@dimen/y90" android:layout_marginTop="@dimen/y27" android:text="@string/user_follow" android:layout_alignParentBottom="true" />
+</RelativeLayout>

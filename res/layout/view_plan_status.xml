@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_plan_status" android:paddingLeft="@dimen/y10" android:paddingRight="@dimen/y10" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <RelativeLayout android:paddingLeft="@dimen/y5" android:paddingRight="@dimen/y5" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:id="@id/tv_all_distance" android:layout_marginLeft="@dimen/y32" android:layout_alignParentLeft="true" style="@style/tv_set_destination_setting" />
+            <TextView android:id="@id/tv_all_time" android:layout_marginRight="@dimen/y32" android:layout_alignParentRight="true" style="@style/tv_set_destination_setting" />
+        </RelativeLayout>
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_plan_status" android:layout_width="@dimen/set_des_traffic_width" android:layout_height="@dimen/set_des_traffic_height" android:layout_marginTop="@dimen/x10" />
+    </LinearLayout>
+</RelativeLayout>

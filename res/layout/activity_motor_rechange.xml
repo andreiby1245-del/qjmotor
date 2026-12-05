@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/page_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title=" " app:right_image="@drawable/ic_kefu" />
+    <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:padding="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" android:layout_marginHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/com_white" app:cornerRadius="8.0dp" app:cornerType="rounderAll">
+        <TextView android:textColor="@color/font_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="订单所有人信息：" />
+        <TextView android:id="@id/custom_name" android:layout_marginTop="12.0dp" style="@style/font_color_bold_big" />
+        <TextView android:id="@id/custom_model" android:layout_marginTop="12.0dp" style="@style/font_color_bold_big" />
+    </com.qianjiang.baselib.customview.CustomLinearLayout>
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/sku_covers" android:layout_width="200.0dp" android:layout_height="180.0dp" android:layout_marginTop="@dimen/common_marginVertical" android:scaleType="centerCrop" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/sku_indicator" android:background="@drawable/shape_solid_fafafa_radius_15" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginTop="32.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+    <TextView android:textStyle="bold" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/sku_tip" android:visibility="gone" android:layout_marginTop="32.0dp" style="@style/font_color_bold_big" />
+    <androidx.recyclerview.widget.RecyclerView android:layout_gravity="center_horizontal" android:id="@id/sku_recycler" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="@dimen/common_marginVertical" android:layout_weight="1.0" />
+    <TextView android:textColor="@color/_955400" android:gravity="center_vertical" android:id="@id/date_unsellable" android:background="@color/_FFF3E" android:visibility="gone" android:layout_width="match_parent" android:layout_height="36.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/price_ll" android:layout_width="match_parent" android:layout_height="60.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal">
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/font_pro" android:textStyle="bold" android:textColor="@color/font_bold" android:id="@id/ac_motor_choose_sku_price" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawablePadding="4.0dp" />
+            <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_light" android:id="@id/ac_motor_earnest_money" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <Button android:enabled="false" android:id="@id/create" android:visibility="gone" android:layout_width="114.0dp" android:layout_height="40.0dp" android:text="保存修改" style="@style/form_btn" />
+    </LinearLayout>
+</LinearLayout>

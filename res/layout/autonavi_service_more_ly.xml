@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="110.0dp" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@id/rest_front_info_more" android:background="@drawable/autonavi_corner" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:id="@id/rest_front_info_inner_more" android:background="@drawable/autonavi_corner_small" android:padding="2.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="2.0dp">
+            <LinearLayout android:orientation="vertical" android:id="@id/service_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="2.0dp">
+                <LinearLayout android:id="@id/service_more_ly_icon" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ImageView android:background="@drawable/navi_icon_rest" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" />
+                    <ImageView android:id="@id/service_area_navi_icon_petrol_more" android:background="@drawable/navi_icon_petrol" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" />
+                    <ImageView android:id="@id/service_area_navi_icon_catering_more" android:background="@drawable/navi_icon_catering" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" />
+                    <ImageView android:id="@id/service_area_navi_icon_toilet_more" android:background="@drawable/navi_icon_toilet" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" />
+                    <ImageView android:id="@id/service_area_navi_icon_repair_more" android:background="@drawable/navi_icon_repair" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" />
+                    <ImageView android:id="@id/service_area_navi_icon_shopping_more" android:background="@drawable/navi_icon_shopping" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" />
+                    <ImageView android:id="@id/service_area_navi_icon_hotel_more" android:background="@drawable/navi_icon_hotel" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/f_s_16" android:textStyle="bold" android:textColor="@color/f_c_1" android:ellipsize="end" android:gravity="right|bottom" android:id="@id/service_name_more" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginRight="2.0dp" android:text="永乐店" android:singleLine="true" />
+                <TextView android:textSize="@dimen/f_s_16" android:textStyle="bold" android:textColor="@color/f_c_1" android:ellipsize="end" android:gravity="right|center" android:id="@id/service_distance" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="2.0dp" android:text="2.5 公里" android:maxLines="1" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

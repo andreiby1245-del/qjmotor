@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/all_layout_bg" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_error" android:visibility="gone" android:layout_width="@dimen/x296" android:layout_height="@dimen/x296" android:layout_marginTop="@dimen/x400" android:src="@drawable/general_icon_data_null" android:layout_centerHorizontal="true" />
+    <ListView android:id="@id/lv_room_list" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:listSelector="@color/transparent" android:divider="#00ffffff" android:dividerHeight="@dimen/x1" />
+    <net.easyconn.carman.common.view.LoadingView android:id="@id/loading_view" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ImageView android:id="@id/iv_above" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+</RelativeLayout>

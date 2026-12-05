@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="224.0dp" android:layout_marginBottom="20.0dp" android:layout_marginHorizontal="12.0dp" app:bgColor="@color/page_bg_white" app:cornerRadius="24.0dp" app:cornerType="rounderAll">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginHorizontal="@dimen/activity_horizontal_margin">
+            <TextView android:textSize="@dimen/font_pro" android:textColor="@color/font_bold" android:id="@id/dialog_bottom_input_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" />
+            <ImageView android:id="@id/dialog_bottom_input_close" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_near_close" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <EditText android:id="@id/dialog_bottom_input_edit" android:background="@drawable/shape_solid_f5f7fa_radius_12" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginTop="30.0dp" android:hint="设置音效名" android:maxLength="10" android:inputType="text" android:layout_marginHorizontal="@dimen/activity_horizontal_margin" android:paddingHorizontal="@dimen/activity_horizontal_margin" style="@style/single_input" />
+        <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:paddingBottom="20.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" android:layout_marginHorizontal="16.0dp">
+            <com.qianjiang.baselib.customview.CustomTextView android:textColor="@color/secondary_text_enable" android:gravity="center" android:id="@id/dialog_bottom_input_cancel" android:layout_width="0.0dp" android:layout_height="52.0dp" android:text="取消" android:layout_weight="1.0" android:layout_marginEnd="8.0dp" app:bgColor="@color/secondary_btn_enable" app:cornerRadius="24.0dp" app:cornerType="rounderAll" />
+            <com.qianjiang.baselib.customview.CustomTextView android:textColor="@color/main_text_enable" android:gravity="center" android:id="@id/dialog_bottom_input_sure" android:layout_width="0.0dp" android:layout_height="52.0dp" android:text="取消" android:layout_weight="1.0" app:bgColor="@color/main_btn_enable" app:cornerRadius="24.0dp" app:cornerType="rounderAll" />
+        </LinearLayout>
+    </com.qianjiang.baselib.customview.CustomLinearLayout>
+</LinearLayout>

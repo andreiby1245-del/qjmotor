@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_child0" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_home" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+        <ImageView android:id="@id/iv_recent" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+        <ImageView android:id="@id/iv_back" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+        <TextView android:textSize="@dimen/t_3" android:textColor="@color/c_t14" android:gravity="center" android:id="@id/tv_dpi_first" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+        <TextView android:textSize="@dimen/t_3" android:textColor="@color/c_t14" android:gravity="center" android:id="@id/tv_resolution" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_child1" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_dpi_enlarge" android:layout_width="34.0dp" android:layout_height="34.0dp" android:layout_margin="3.0dp" />
+        <TextView android:textSize="@dimen/t_3" android:textColor="@color/c_t14" android:gravity="center" android:id="@id/tv_dpi" android:layout_width="40.0dp" android:layout_height="40.0dp" />
+        <ImageView android:id="@id/iv_dpi_reduce" android:layout_width="34.0dp" android:layout_height="34.0dp" android:layout_margin="3.0dp" />
+        <ImageView android:id="@id/iv_dpi_confirm" android:layout_width="34.0dp" android:layout_height="34.0dp" android:layout_margin="3.0dp" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_child2" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/t_3" android:textColor="@color/c_t14" android:gravity="center" android:id="@id/tv_resolution_fullscreen" android:layout_width="34.0dp" android:layout_height="34.0dp" android:layout_margin="3.0dp" />
+        <TextView android:textSize="@dimen/t_3" android:textColor="@color/c_t14" android:gravity="center" android:id="@id/tv_resolution_4x3" android:layout_width="34.0dp" android:layout_height="34.0dp" android:layout_margin="3.0dp" />
+    </LinearLayout>
+</merge>

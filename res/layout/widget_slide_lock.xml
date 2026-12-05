@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/widget_slide_lock_bg" android:background="@drawable/shape_slide_lock" android:layout_width="match_parent" android:layout_height="@dimen/dp_56" android:paddingHorizontal="2.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/font_big" android:textColor="@color/com_white" android:id="@id/widget_slide_left_text" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="滑动锁车" android:layout_centerVertical="true" android:layout_marginStart="@dimen/common_marginHorizontal" android:layout_alignParentStart="true" />
+    <ImageView android:id="@id/widget_slide_lock_arrow" android:background="@drawable/ic_slide_arrow_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    <TextView android:textSize="@dimen/font_big" android:textColor="#313b4d" android:id="@id/widget_slide_right_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="滑动开锁" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/common_marginHorizontal" />
+    <com.qianjiang.ranyoumotorcycle.widget.SlideBlockView android:id="@id/widget_slide_lock_block" android:layout_width="@dimen/dp_94" android:layout_height="@dimen/dp_54" android:layout_centerVertical="true" app:block_src="@drawable/ic_slide_lock" />
+</RelativeLayout>

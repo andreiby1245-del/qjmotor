@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/v_root" android:background="@drawable/favorite_update_item_bg" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="@dimen/x144">
+            <TextView android:textSize="@dimen/x48" android:textColor="@color/black_0_9" android:ellipsize="middle" android:gravity="center" android:id="@id/tv_name" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/x48" android:layout_marginRight="@dimen/x48" android:text="这是标题" android:singleLine="true" />
+        </LinearLayout>
+        <View android:id="@id/v_line1" android:background="@color/black_0_2" android:layout_width="match_parent" android:layout_height="1.0px" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_stick" android:background="@drawable/favorite_dialog_item_bg" android:layout_width="match_parent" android:layout_height="@dimen/x192">
+            <ImageView android:layout_width="@dimen/x90" android:layout_height="@dimen/x90" android:layout_marginLeft="@dimen/x48" android:src="@drawable/ic_top_bookmarks" />
+            <TextView android:textSize="@dimen/x48" android:textColor="@color/black_0_9" android:id="@id/tv_stick" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x48" android:text="置顶" />
+        </LinearLayout>
+        <View android:id="@id/v_line2" android:background="@color/black_0_2" android:layout_width="match_parent" android:layout_height="1.0px" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_rename" android:background="@drawable/favorite_dialog_item_bg" android:layout_width="match_parent" android:layout_height="@dimen/x192">
+            <ImageView android:layout_width="@dimen/x90" android:layout_height="@dimen/x90" android:layout_marginLeft="@dimen/x48" android:src="@drawable/ic_edit_bookmarks" />
+            <TextView android:textSize="@dimen/x48" android:textColor="@color/black_0_9" android:gravity="center" android:id="@id/tv_rename" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x48" android:text="重命名" />
+        </LinearLayout>
+        <View android:id="@id/v_line3" android:background="@color/black_0_2" android:layout_width="match_parent" android:layout_height="1.0px" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_delete" android:background="@drawable/favorite_dialog_item_bottom_bg" android:layout_width="match_parent" android:layout_height="@dimen/x192">
+            <ImageView android:layout_width="@dimen/x90" android:layout_height="@dimen/x90" android:layout_marginLeft="@dimen/x48" android:src="@drawable/icon_favorite_delete" />
+            <TextView android:textSize="@dimen/x48" android:textColor="@color/black_0_9" android:gravity="center" android:id="@id/tv_delete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x48" android:text="删除" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

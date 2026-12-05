@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:id="@id/fixed_bottom_navigation_container" android:paddingLeft="@dimen/fixed_width_padding" android:paddingTop="@dimen/fixed_height_top_padding_inactive" android:paddingRight="@dimen/fixed_width_padding" android:paddingBottom="@dimen/fixed_height_bottom_padding" android:focusable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_gravity="center|top" android:id="@id/fixed_bottom_navigation_icon_container" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center" android:id="@id/fixed_bottom_navigation_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="icon" android:layout_marginStart="@dimen/px_8" android:layout_marginEnd="@dimen/px_8" />
+        <com.eryanet.helper.widget.bottomnavigation.BadgeTextView android:gravity="center" android:layout_gravity="end|top" android:id="@id/fixed_bottom_navigation_badge" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/ZBadgeText" />
+    </FrameLayout>
+    <TextView android:textSize="@dimen/fixed_label_active" android:gravity="center" android:layout_gravity="center|bottom" android:id="@id/fixed_bottom_navigation_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:lines="1" android:includeFontPadding="false" />
+</LinearLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" app:bgColor="@color/dialog_bg_gray" app:cornerRadius="16.0dp" app:cornerType="rounderTopAll"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" android:layout_marginHorizontal="@dimen/common_marginHorizontal_new">
+        <TextView android:text="优惠券" android:layout_centerHorizontal="true" style="@style/font_color_bold_big" />
+        <ImageView android:id="@id/ic_close" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_dialog_close" android:scaleType="centerInside" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <net.lucode.hackware.magicindicator.MagicIndicator android:id="@id/tab" android:layout_width="match_parent" android:layout_height="38.0dp" android:layout_marginTop="8.0dp" />
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/viewPager" android:layout_width="match_parent" android:layout_height="470.0dp" android:overScrollMode="never" />
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_bottom" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <Button android:id="@id/sure" android:layout_marginTop="8.0dp" android:layout_marginBottom="@dimen/common_marginVertical" android:text="确定" android:layout_marginHorizontal="@dimen/common_marginHorizontal" style="@style/form_btn" />
+    </LinearLayout>
+</com.qianjiang.baselib.customview.CustomLinearLayout>

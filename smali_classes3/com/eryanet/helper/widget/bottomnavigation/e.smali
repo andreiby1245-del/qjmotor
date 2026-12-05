@@ -1,0 +1,294 @@
+.class public Lcom/eryanet/helper/widget/bottomnavigation/e;
+.super Lcom/eryanet/helper/widget/bottomnavigation/d;
+
+
+# instance fields
+.field public t:F
+
+
+# direct methods
+.method public constructor <init>(Landroid/content/Context;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/eryanet/helper/widget/bottomnavigation/d;-><init>(Landroid/content/Context;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()V
+    .locals 3
+
+    invoke-virtual {p0}, Landroid/widget/FrameLayout;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    sget v1, Lcom/eryanet/ite/R$dimen;->fixed_height_top_padding_active:I
+
+    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimension(I)F
+
+    move-result v0
+
+    float-to-int v0, v0
+
+    iput v0, p0, Lcom/eryanet/helper/widget/bottomnavigation/d;->b:I
+
+    invoke-virtual {p0}, Landroid/widget/FrameLayout;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    sget v1, Lcom/eryanet/ite/R$dimen;->fixed_height_top_padding_inactive:I
+
+    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimension(I)F
+
+    move-result v0
+
+    float-to-int v0, v0
+
+    iput v0, p0, Lcom/eryanet/helper/widget/bottomnavigation/d;->c:I
+
+    invoke-virtual {p0}, Landroid/widget/FrameLayout;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-static {v0}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
+
+    move-result-object v0
+
+    sget v1, Lcom/eryanet/ite/R$layout;->fixed_bottom_navigation_item:I
+
+    const/4 v2, 0x1
+
+    invoke-virtual {v0, v1, p0, v2}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;Z)Landroid/view/View;
+
+    move-result-object v0
+
+    sget v1, Lcom/eryanet/ite/R$id;->fixed_bottom_navigation_container:I
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    iput-object v1, p0, Lcom/eryanet/helper/widget/bottomnavigation/d;->o:Landroid/view/View;
+
+    sget v1, Lcom/eryanet/ite/R$id;->fixed_bottom_navigation_title:I
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/widget/TextView;
+
+    iput-object v1, p0, Lcom/eryanet/helper/widget/bottomnavigation/d;->p:Landroid/widget/TextView;
+
+    sget v1, Lcom/eryanet/ite/R$id;->fixed_bottom_navigation_icon:I
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/widget/ImageView;
+
+    iput-object v1, p0, Lcom/eryanet/helper/widget/bottomnavigation/d;->q:Landroid/widget/ImageView;
+
+    sget v1, Lcom/eryanet/ite/R$id;->fixed_bottom_navigation_icon_container:I
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/widget/FrameLayout;
+
+    iput-object v1, p0, Lcom/eryanet/helper/widget/bottomnavigation/d;->r:Landroid/widget/FrameLayout;
+
+    sget v1, Lcom/eryanet/ite/R$id;->fixed_bottom_navigation_badge:I
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/eryanet/helper/widget/bottomnavigation/BadgeTextView;
+
+    iput-object v0, p0, Lcom/eryanet/helper/widget/bottomnavigation/d;->s:Lcom/eryanet/helper/widget/bottomnavigation/BadgeTextView;
+
+    invoke-virtual {p0}, Landroid/widget/FrameLayout;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    sget v1, Lcom/eryanet/ite/R$dimen;->fixed_label_inactive:I
+
+    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimension(I)F
+
+    move-result v0
+
+    invoke-virtual {p0}, Landroid/widget/FrameLayout;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v1
+
+    sget v2, Lcom/eryanet/ite/R$dimen;->fixed_label_active:I
+
+    invoke-virtual {v1, v2}, Landroid/content/res/Resources;->getDimension(I)F
+
+    move-result v1
+
+    div-float/2addr v0, v1
+
+    iput v0, p0, Lcom/eryanet/helper/widget/bottomnavigation/e;->t:F
+
+    invoke-super {p0}, Lcom/eryanet/helper/widget/bottomnavigation/d;->a()V
+
+    return-void
+.end method
+
+.method public a(Landroid/widget/FrameLayout$LayoutParams;)V
+    .locals 2
+
+    invoke-virtual {p0}, Landroid/widget/FrameLayout;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    sget v1, Lcom/eryanet/ite/R$dimen;->fixed_no_title_icon_container_height:I
+
+    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v0
+
+    iput v0, p1, Landroid/widget/FrameLayout$LayoutParams;->height:I
+
+    invoke-virtual {p0}, Landroid/widget/FrameLayout;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    sget v1, Lcom/eryanet/ite/R$dimen;->fixed_no_title_icon_container_width:I
+
+    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v0
+
+    iput v0, p1, Landroid/widget/FrameLayout$LayoutParams;->width:I
+
+    return-void
+.end method
+
+.method public a(ZI)V
+    .locals 3
+
+    iget-boolean v0, p0, Lcom/eryanet/helper/widget/bottomnavigation/d;->n:Z
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lcom/eryanet/helper/widget/bottomnavigation/d;->p:Landroid/widget/TextView;
+
+    invoke-virtual {v0}, Landroid/widget/TextView;->animate()Landroid/view/ViewPropertyAnimator;
+
+    move-result-object v0
+
+    const/high16 v1, 0x3f800000    # 1.0f
+
+    invoke-virtual {v0, v1}, Landroid/view/ViewPropertyAnimator;->scaleX(F)Landroid/view/ViewPropertyAnimator;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v1}, Landroid/view/ViewPropertyAnimator;->scaleY(F)Landroid/view/ViewPropertyAnimator;
+
+    move-result-object v0
+
+    int-to-long v1, p2
+
+    invoke-virtual {v0, v1, v2}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/view/ViewPropertyAnimator;->start()V
+
+    :cond_0
+    invoke-super {p0, p1, p2}, Lcom/eryanet/helper/widget/bottomnavigation/d;->a(ZI)V
+
+    return-void
+.end method
+
+.method public b(Landroid/widget/FrameLayout$LayoutParams;)V
+    .locals 2
+
+    invoke-virtual {p0}, Landroid/widget/FrameLayout;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    sget v1, Lcom/eryanet/ite/R$dimen;->fixed_no_title_icon_height:I
+
+    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v0
+
+    iput v0, p1, Landroid/widget/FrameLayout$LayoutParams;->height:I
+
+    invoke-virtual {p0}, Landroid/widget/FrameLayout;->getContext()Landroid/content/Context;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    sget v1, Lcom/eryanet/ite/R$dimen;->fixed_no_title_icon_width:I
+
+    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getDimensionPixelSize(I)I
+
+    move-result v0
+
+    iput v0, p1, Landroid/widget/FrameLayout$LayoutParams;->width:I
+
+    return-void
+.end method
+
+.method public b(ZI)V
+    .locals 3
+
+    iget-boolean v0, p0, Lcom/eryanet/helper/widget/bottomnavigation/d;->n:Z
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lcom/eryanet/helper/widget/bottomnavigation/d;->p:Landroid/widget/TextView;
+
+    invoke-virtual {v0}, Landroid/widget/TextView;->animate()Landroid/view/ViewPropertyAnimator;
+
+    move-result-object v0
+
+    iget v1, p0, Lcom/eryanet/helper/widget/bottomnavigation/e;->t:F
+
+    invoke-virtual {v0, v1}, Landroid/view/ViewPropertyAnimator;->scaleX(F)Landroid/view/ViewPropertyAnimator;
+
+    move-result-object v0
+
+    iget v1, p0, Lcom/eryanet/helper/widget/bottomnavigation/e;->t:F
+
+    invoke-virtual {v0, v1}, Landroid/view/ViewPropertyAnimator;->scaleY(F)Landroid/view/ViewPropertyAnimator;
+
+    move-result-object v0
+
+    int-to-long v1, p2
+
+    invoke-virtual {v0, v1, v2}, Landroid/view/ViewPropertyAnimator;->setDuration(J)Landroid/view/ViewPropertyAnimator;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Landroid/view/ViewPropertyAnimator;->start()V
+
+    :cond_0
+    invoke-super {p0, p1, p2}, Lcom/eryanet/helper/widget/bottomnavigation/d;->b(ZI)V
+
+    return-void
+.end method

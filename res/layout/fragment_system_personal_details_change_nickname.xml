@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/all_layout_bg" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height" layout="@layout/layout_system_common_title" />
+    <RelativeLayout android:orientation="vertical" android:paddingLeft="@dimen/card_left_right_margin_54" android:paddingRight="@dimen/card_left_right_margin_54" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <EditText android:textSize="@dimen/T_2" android:textColor="@color/selector_custom_text" android:textColorHint="@color/color_9b9b9b" android:id="@id/et_nick_name" android:background="@drawable/fragment_system_user_login_input_bg" android:paddingLeft="@dimen/y50" android:longClickable="false" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height" android:layout_marginTop="@dimen/x180" android:hint="@string/please_input_nickname" android:singleLine="true" android:maxLength="11" android:imeOptions="flagNoExtractUi" />
+        <Button android:textSize="@dimen/T_2" android:textColor="@color/white" android:id="@id/btn_save" android:background="@drawable/fragment_system_user_login_btn_login_bg" android:layout_width="@dimen/x972" android:layout_height="@dimen/x150" android:layout_marginLeft="@dimen/y10" android:layout_marginTop="@dimen/x90" android:text="@string/text_save" android:layout_below="@id/et_nick_name" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</LinearLayout>

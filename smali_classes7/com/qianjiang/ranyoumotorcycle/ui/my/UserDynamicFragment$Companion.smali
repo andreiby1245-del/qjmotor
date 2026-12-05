@@ -1,0 +1,110 @@
+.class public final Lcom/qianjiang/ranyoumotorcycle/ui/my/UserDynamicFragment$Companion;
+.super Ljava/lang/Object;
+.source "UserDynamicFragment.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/qianjiang/ranyoumotorcycle/ui/my/UserDynamicFragment;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "Companion"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u001e\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0008\u0003\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u000b\n\u0000\u0008\u0086\u0003\u0018\u00002\u00020\u0001B\t\u0008\u0002\u00a2\u0006\u0004\u0008\u0002\u0010\u0003J\u0018\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00072\u0008\u0008\u0002\u0010\u0008\u001a\u00020\t\u00a8\u0006\n"
+    }
+    d2 = {
+        "Lcom/qianjiang/ranyoumotorcycle/ui/my/UserDynamicFragment$Companion;",
+        "",
+        "<init>",
+        "()V",
+        "getInstance",
+        "Lcom/qianjiang/ranyoumotorcycle/ui/my/UserDynamicFragment;",
+        "accountId",
+        "",
+        "canRefresh",
+        "",
+        "app_release"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x2,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method private constructor <init>()V
+    .locals 0
+
+    .line 28
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lkotlin/jvm/internal/DefaultConstructorMarker;)V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/qianjiang/ranyoumotorcycle/ui/my/UserDynamicFragment$Companion;-><init>()V
+
+    return-void
+.end method
+
+.method public static synthetic getInstance$default(Lcom/qianjiang/ranyoumotorcycle/ui/my/UserDynamicFragment$Companion;Ljava/lang/String;ZILjava/lang/Object;)Lcom/qianjiang/ranyoumotorcycle/ui/my/UserDynamicFragment;
+    .locals 0
+
+    and-int/lit8 p3, p3, 0x2
+
+    if-eqz p3, :cond_0
+
+    const/4 p2, 0x0
+
+    .line 29
+    :cond_0
+    invoke-virtual {p0, p1, p2}, Lcom/qianjiang/ranyoumotorcycle/ui/my/UserDynamicFragment$Companion;->getInstance(Ljava/lang/String;Z)Lcom/qianjiang/ranyoumotorcycle/ui/my/UserDynamicFragment;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public final getInstance(Ljava/lang/String;Z)Lcom/qianjiang/ranyoumotorcycle/ui/my/UserDynamicFragment;
+    .locals 4
+
+    const-string v0, "accountId"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 29
+    new-instance v1, Lcom/qianjiang/ranyoumotorcycle/ui/my/UserDynamicFragment;
+
+    invoke-direct {v1}, Lcom/qianjiang/ranyoumotorcycle/ui/my/UserDynamicFragment;-><init>()V
+
+    .line 30
+    new-instance v2, Landroid/os/Bundle;
+
+    invoke-direct {v2}, Landroid/os/Bundle;-><init>()V
+
+    .line 31
+    const-string v3, "canRefresh"
+
+    invoke-virtual {v2, v3, p2}, Landroid/os/Bundle;->putBoolean(Ljava/lang/String;Z)V
+
+    .line 32
+    invoke-virtual {v2, v0, p1}, Landroid/os/Bundle;->putString(Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 30
+    invoke-virtual {v1, v2}, Lcom/qianjiang/ranyoumotorcycle/ui/my/UserDynamicFragment;->setArguments(Landroid/os/Bundle;)V
+
+    return-object v1
+.end method

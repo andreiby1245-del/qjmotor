@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/foot_market_main_rl" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/common_marginVertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/foot_market_main_ll" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:id="@id/foot_market_main_title_ll" android:padding="@dimen/common_margin" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/font_pro" android:textStyle="bold" android:id="@id/foot_market_main_title" android:text="分期购车" android:layout_weight="1.0" style="@style/font_color_bold_big" />
+            <TextView android:textStyle="bold" android:id="@id/foot_market_main_arrow" android:text="了解更多" android:drawableRight="@drawable/ic_arrow_right_black" android:drawablePadding="4.0dp" style="@style/font_color_bold_small" />
+        </LinearLayout>
+        <ImageView android:id="@id/foot_market_main_icon" android:layout_width="match_parent" android:layout_height="@dimen/dp_160" android:layout_below="@id/foot_market_main_title_ll" />
+        <TextView android:textColor="@color/font_regular" android:gravity="center_vertical" android:id="@id/foot_market_main_content" android:background="@color/com_white" android:layout_width="match_parent" android:layout_height="@dimen/dp_52" android:text="定制您的个性化金融方案" android:layout_below="@id/foot_market_main_icon" android:paddingStart="@dimen/common_marginHorizontal" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+    </RelativeLayout>
+</RelativeLayout>

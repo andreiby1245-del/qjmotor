@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/bg_gray_lite" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="20.0sp" android:textColor="#fe9423" android:gravity="center" android:background="@color/white" android:layout_width="match_parent" android:layout_height="50.0dp" android:text="@string/photo_album" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="0.0dp" android:layout_height="200.0dp" android:layout_weight="1.0">
+            <FrameLayout android:layout_width="165.0dp" android:layout_height="121.0dp" android:layout_centerInParent="true">
+                <ImageView android:id="@id/recorder_album" android:paddingTop="18.0dp" android:paddingRight="14.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+                <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:background="#80000000" android:layout_width="151.0dp" android:layout_height="30.0dp">
+                    <TextView android:textColor="@color/white" android:gravity="center_vertical" android:paddingLeft="5.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/recorder_album" android:singleLine="true" android:layout_weight="1.0" />
+                    <TextView android:textColor="@color/white" android:gravity="right|center" android:id="@id/recorder_num" android:paddingRight="5.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" />
+                </LinearLayout>
+            </FrameLayout>
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="0.0dp" android:layout_height="200.0dp" android:layout_weight="1.0">
+            <FrameLayout android:layout_width="165.0dp" android:layout_height="121.0dp" android:layout_centerInParent="true">
+                <ImageView android:id="@id/downloaded" android:paddingTop="18.0dp" android:paddingRight="14.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+                <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:background="#80000000" android:layout_width="151.0dp" android:layout_height="30.0dp">
+                    <TextView android:textColor="@color/white" android:gravity="center_vertical" android:paddingLeft="5.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/downloaded" android:layout_weight="1.0" />
+                    <TextView android:textColor="@color/white" android:gravity="right|center" android:id="@id/downloaded_num" android:paddingRight="5.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" />
+                </LinearLayout>
+            </FrameLayout>
+        </RelativeLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:layout_width="0.0dp" android:layout_height="200.0dp" android:layout_weight="1.0">
+            <FrameLayout android:layout_width="165.0dp" android:layout_height="121.0dp" android:layout_centerInParent="true">
+                <ImageView android:id="@id/phone_ablum" android:paddingTop="18.0dp" android:paddingRight="14.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+                <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:background="#80000000" android:layout_width="151.0dp" android:layout_height="30.0dp">
+                    <TextView android:textColor="@color/white" android:gravity="center_vertical" android:paddingLeft="5.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/phone_ablum" android:layout_weight="1.0" />
+                    <TextView android:textColor="@color/white" android:gravity="right|center" android:id="@id/phone_photos_num" android:paddingRight="5.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" />
+                </LinearLayout>
+            </FrameLayout>
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="0.0dp" android:layout_height="200.0dp" android:layout_weight="1.0">
+            <FrameLayout android:layout_width="165.0dp" android:layout_height="121.0dp" android:layout_centerInParent="true">
+                <ImageView android:id="@id/montage_videos" android:paddingTop="18.0dp" android:paddingRight="14.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/bsdz_no_video" android:scaleType="centerCrop" />
+                <LinearLayout android:layout_gravity="bottom" android:orientation="horizontal" android:background="#80000000" android:layout_width="151.0dp" android:layout_height="30.0dp">
+                    <TextView android:textColor="@color/white" android:gravity="center_vertical" android:paddingLeft="5.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/clip_video" android:layout_weight="1.0" />
+                    <TextView android:textColor="@color/white" android:gravity="right|center" android:id="@id/montage_videos_num" android:paddingRight="5.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" />
+                </LinearLayout>
+            </FrameLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

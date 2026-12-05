@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="168.0dp" android:layout_height="224.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.baselib.customview.RoundImageView android:id="@id/item_recommend_advert_item_image" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" app:wswCornerRadius="4.0dp" />
+    <TextView android:textColor="@color/always_white" android:ellipsize="end" android:id="@id/item_recommend_advert_item_title" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:layout_alignParentBottom="true" android:lineSpacingMultiplier="1.2" />
+</RelativeLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:focusable="true" android:fitsSystemWindows="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/fl_container" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:id="@id/rim" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <net.easyconn.carman.qr.QrScanHintView android:id="@id/qr_scan_hint" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <net.easyconn.carman.qr.QrScanLine android:id="@id/qr_scan_line" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+    <RelativeLayout android:id="@id/rl_title" android:layout_width="match_parent" android:layout_height="@dimen/L_t">
+        <ImageView android:id="@id/iv_back" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_centerVertical="true" android:layout_marginStart="8.0dp" />
+        <TextView android:textSize="@dimen/text_size_middle54" android:gravity="center_vertical" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/qr_title" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</FrameLayout>

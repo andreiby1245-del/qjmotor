@@ -1,0 +1,2135 @@
+.class public Lcom/mobile/auth/gatewayauth/model/TerminalInfo;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/io/Serializable;
+
+
+# instance fields
+.field private accessCode:Ljava/lang/String;
+
+.field private apiCode:Ljava/lang/String;
+
+.field private appVersion:Ljava/lang/String;
+
+.field private certifyId:Ljava/lang/String;
+
+.field private channelCode:Ljava/lang/String;
+
+.field private csrf:Ljava/lang/String;
+
+.field private customId:Ljava/lang/String;
+
+.field private deviceBrand:Ljava/lang/String;
+
+.field private deviceName:Ljava/lang/String;
+
+.field private dispatchFlag:Z
+
+.field private iccid:Ljava/lang/String;
+
+.field private imei:Ljava/lang/String;
+
+.field private imsi:Ljava/lang/String;
+
+.field private innerIP:Ljava/lang/String;
+
+.field private mark:Ljava/lang/String;
+
+.field private metaInfo:Ljava/lang/String;
+
+.field private networkType:Ljava/lang/String;
+
+.field private operatorCode:Ljava/lang/String;
+
+.field private osType:Ljava/lang/String;
+
+.field private osVersion:Ljava/lang/String;
+
+.field private packageName:Ljava/lang/String;
+
+.field private phoneNumber:Ljava/lang/String;
+
+.field private sceneCode:Ljava/lang/String;
+
+.field private sdkVersion:Ljava/lang/String;
+
+.field private sign:Ljava/lang/String;
+
+.field private timeStamp:Ljava/lang/String;
+
+.field private uniqueId:Ljava/lang/String;
+
+.field private vendorKey:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    const-string v0, "Android"
+
+    iput-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->osType:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getAccessCode()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->accessCode:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getApiCode()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->apiCode:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getAppVersion()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->appVersion:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getCertifyId()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->certifyId:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getChannelCode()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->channelCode:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getCsrf()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->csrf:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getCustomId()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->customId:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getDeviceBrand()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->deviceBrand:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getDeviceName()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->deviceName:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getIccid()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->iccid:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getImei()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->imei:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getImsi()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->imsi:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getInnerIP()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->innerIP:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getMark()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->mark:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getMetaInfo()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->metaInfo:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getNetworkType()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->networkType:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getOperatorCode()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->operatorCode:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getOsType()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->osType:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getOsVersion()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->osVersion:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getPackageName()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->packageName:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getPhoneNumber()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->phoneNumber:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getSceneCode()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->sceneCode:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getSdkVersion()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->sdkVersion:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getSign()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->sign:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getTimeStamp()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->timeStamp:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getUniqueId()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->uniqueId:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public getVendorKey()Ljava/lang/String;
+    .locals 2
+
+    :try_start_0
+    iget-object v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->vendorKey:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v1
+.end method
+
+.method public isDispatchFlag()Z
+    .locals 2
+
+    :try_start_0
+    iget-boolean v0, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->dispatchFlag:Z
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v1, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return v1
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return v1
+.end method
+
+.method public setAccessCode(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->accessCode:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setApiCode(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->apiCode:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setAppVersion(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->appVersion:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setCertifyId(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->certifyId:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setChannelCode(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->channelCode:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setCsrf(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->csrf:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setCustomId(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->customId:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setDeviceBrand(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->deviceBrand:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setDeviceName(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->deviceName:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setDispatchFlag(Z)V
+    .locals 0
+
+    :try_start_0
+    iput-boolean p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->dispatchFlag:Z
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setIccid(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->iccid:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setImei(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->imei:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setImsi(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->imsi:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setInnerIP(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->innerIP:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setMark(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->mark:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setMetaInfo(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->metaInfo:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setNetworkType(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->networkType:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setOperatorCode(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->operatorCode:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setOsType(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->osType:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setOsVersion(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->osVersion:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setPackageName(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->packageName:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setPhoneNumber(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->phoneNumber:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setSceneCode(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->sceneCode:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setSdkVersion(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->sdkVersion:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setSign(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->sign:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setTimeStamp(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->timeStamp:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setUniqueId(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->uniqueId:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public setVendorKey(Ljava/lang/String;)V
+    .locals 0
+
+    :try_start_0
+    iput-object p1, p0, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->vendorKey:Ljava/lang/String;
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    goto :goto_0
+
+    :catchall_0
+    move-exception p1
+
+    :try_start_1
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    goto :goto_0
+
+    :catchall_1
+    move-exception p1
+
+    invoke-static {p1}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    :goto_0
+    return-void
+.end method
+
+.method public toString()Ljava/lang/String;
+    .locals 29
+
+    move-object/from16 v1, p0
+
+    const-string v0, "\'}"
+
+    const-string v2, "\', timeStamp=\'"
+
+    const-string v3, "\', channelCode=\'"
+
+    const-string v4, "\', dispatchFlag=\'"
+
+    const-string v5, "\', certifyId=\'"
+
+    const-string v6, "\', metaInfo=\'"
+
+    const-string v7, "\', customId=\'"
+
+    const-string v8, "\', uniqueId=\'"
+
+    const-string v9, "\', sceneCode=\'"
+
+    const-string v10, "\', osType=\'"
+
+    const-string v11, "\', csrf=\'"
+
+    const-string v12, "\', innerIP=\'"
+
+    const-string v13, "\', networkType=\'"
+
+    const-string v14, "\', deviceBrand=\'"
+
+    const-string v15, "\', sdkVersion=\'"
+
+    move-object/from16 v16, v0
+
+    const-string v0, "\', vendorKey=\'"
+
+    move-object/from16 v17, v2
+
+    const-string v2, "\', phoneNumber=\'"
+
+    move-object/from16 v18, v3
+
+    const-string v3, "\', osVersion=\'"
+
+    move-object/from16 v19, v4
+
+    const-string v4, "\', operatorCode=\'"
+
+    move-object/from16 v20, v5
+
+    const-string v5, "\', iccid=\'"
+
+    move-object/from16 v21, v6
+
+    const-string v6, "\', imei=\'"
+
+    move-object/from16 v22, v7
+
+    const-string v7, "\', imsi=\'"
+
+    move-object/from16 v23, v8
+
+    const-string v8, "\', deviceName=\'"
+
+    move-object/from16 v24, v9
+
+    const-string v9, "\', sign=\'"
+
+    move-object/from16 v25, v10
+
+    const-string v10, "\', appVersion=\'"
+
+    move-object/from16 v26, v11
+
+    const-string v11, "\', packageName=\'"
+
+    move-object/from16 v27, v12
+
+    const-string v12, "TerminalInfo{accessCode=\'"
+
+    move-object/from16 v28, v13
+
+    :try_start_0
+    new-instance v13, Ljava/lang/StringBuilder;
+
+    invoke-direct {v13, v12}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    iget-object v12, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->accessCode:Ljava/lang/String;
+
+    invoke-virtual {v13, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v12
+
+    invoke-virtual {v12, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v11
+
+    iget-object v12, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->packageName:Ljava/lang/String;
+
+    invoke-virtual {v11, v12}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v11
+
+    invoke-virtual {v11, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v10
+
+    iget-object v11, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->appVersion:Ljava/lang/String;
+
+    invoke-virtual {v10, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v10
+
+    invoke-virtual {v10, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v9
+
+    iget-object v10, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->sign:Ljava/lang/String;
+
+    invoke-virtual {v9, v10}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v9
+
+    invoke-virtual {v9, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v8
+
+    iget-object v9, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->deviceName:Ljava/lang/String;
+
+    invoke-virtual {v8, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v8
+
+    invoke-virtual {v8, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v7
+
+    iget-object v8, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->imsi:Ljava/lang/String;
+
+    invoke-virtual {v7, v8}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v7
+
+    invoke-virtual {v7, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v6
+
+    iget-object v7, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->imei:Ljava/lang/String;
+
+    invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v6
+
+    invoke-virtual {v6, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v5
+
+    iget-object v6, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->iccid:Ljava/lang/String;
+
+    invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v5
+
+    invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    iget-object v5, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->operatorCode:Ljava/lang/String;
+
+    invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v4
+
+    invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v3
+
+    iget-object v4, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->osVersion:Ljava/lang/String;
+
+    invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v3
+
+    invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    iget-object v3, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->phoneNumber:Ljava/lang/String;
+
+    invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v2
+
+    invoke-virtual {v2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    iget-object v2, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->vendorKey:Ljava/lang/String;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v15}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    iget-object v2, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->sdkVersion:Ljava/lang/String;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v14}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    iget-object v2, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->deviceBrand:Ljava/lang/String;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    move-object/from16 v2, v28
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    iget-object v2, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->networkType:Ljava/lang/String;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    move-object/from16 v2, v27
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    iget-object v2, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->innerIP:Ljava/lang/String;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    move-object/from16 v2, v26
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    iget-object v2, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->csrf:Ljava/lang/String;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    move-object/from16 v2, v25
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    iget-object v2, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->osType:Ljava/lang/String;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    move-object/from16 v2, v24
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    iget-object v2, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->sceneCode:Ljava/lang/String;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    move-object/from16 v2, v23
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    iget-object v2, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->uniqueId:Ljava/lang/String;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    move-object/from16 v2, v22
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    iget-object v2, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->customId:Ljava/lang/String;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    move-object/from16 v2, v21
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    iget-object v2, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->metaInfo:Ljava/lang/String;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    move-object/from16 v2, v20
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    iget-object v2, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->certifyId:Ljava/lang/String;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    move-object/from16 v2, v19
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    iget-boolean v2, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->dispatchFlag:Z
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    move-object/from16 v2, v18
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    iget-object v2, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->channelCode:Ljava/lang/String;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    move-object/from16 v2, v17
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    iget-object v2, v1, Lcom/mobile/auth/gatewayauth/model/TerminalInfo;->timeStamp:Ljava/lang/String;
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    move-object/from16 v2, v16
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    return-object v0
+
+    :catchall_0
+    move-exception v0
+
+    const/4 v2, 0x0
+
+    :try_start_1
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_1
+
+    return-object v2
+
+    :catchall_1
+    move-exception v0
+
+    invoke-static {v0}, Lcom/mobile/auth/gatewayauth/ExceptionProcessor;->processException(Ljava/lang/Throwable;)V
+
+    return-object v2
+.end method

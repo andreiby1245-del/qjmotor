@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center" android:id="@id/root_dialog_loading_view" android:background="@drawable/theme_bg_dialog_progress" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/apk/res-auto">
+    <View android:layout_width="1.0dp" android:layout_height="50.0dp" />
+    <ImageView android:id="@id/view_loading_progress" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/theme_ivi_common_loading_ic_cartoon1" tools:layout_constraintBottom_toBottomOf="parent" tools:layout_constraintLeft_toLeftOf="parent" tools:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textSize="@dimen/t_2" android:textColor="@color/P_Text_tst" android:layout_gravity="center" android:id="@id/tv_msg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dialog_loading" android:maxLines="1" android:layout_marginStart="12.0dp" tools:layout_constraintBottom_toBottomOf="parent" tools:layout_constraintLeft_toRightOf="@id/view_loading_progress" tools:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/dark_black" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/bsdz_layout_include_head" />
+    <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/white" android:paddingLeft="15.0dp" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dp">
+        <TextView android:textSize="16.0sp" android:textColor="@color/dark_black" android:gravity="fill_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/current_version" android:layout_alignParentLeft="true" />
+        <TextView android:textSize="16.0sp" android:textColor="@color/dark_black" android:gravity="fill_vertical" android:id="@id/txt_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:text="1.2.3.4" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_upgrade" android:background="@color/white" android:paddingLeft="15.0dp" android:paddingTop="12.0dp" android:paddingBottom="12.0dp" android:descendantFocusability="beforeDescendants" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp">
+        <TextView android:textSize="16.0sp" android:textColor="#ff00a0e9" android:gravity="fill_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/upgrade" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <TextView android:textSize="15.0sp" android:textColor="@color/red" android:gravity="fill_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="10.0dp" android:text="@string/reminder_upgrade" />
+</LinearLayout>

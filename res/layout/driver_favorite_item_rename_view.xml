@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/v_root" android:background="@drawable/favorite_update_item_bg" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="@dimen/x800" android:layout_height="@dimen/x480">
+        <TextView android:textSize="@dimen/x48" android:textColor="@color/black_0_9" android:gravity="center" android:id="@id/tv_title" android:background="@drawable/favorite_update_item_top_bg" android:layout_width="match_parent" android:layout_height="@dimen/x144" android:text="重命名" android:includeFontPadding="false" />
+        <RelativeLayout android:id="@id/rl_input" android:background="@drawable/favorite_dialog_item_bg" android:layout_width="match_parent" android:layout_height="@dimen/x192" android:layout_below="@id/tv_title">
+            <EditText android:textColor="@color/black" android:textColorHint="@color/black_0_3" android:gravity="left|center" android:id="@id/et_input" android:background="@drawable/driver_fav_edit_bg_night" android:paddingLeft="@dimen/x20" android:longClickable="false" android:layout_width="match_parent" android:layout_height="@dimen/x120" android:layout_marginLeft="@dimen/x48" android:layout_marginTop="@dimen/x12" android:layout_marginRight="@dimen/x48" android:singleLine="true" android:imeOptions="flagNoExtractUi" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_bottom" android:layout_width="match_parent" android:layout_height="@dimen/x144" android:layout_below="@id/rl_input">
+            <TextView android:textSize="@dimen/x48" android:textColor="#1ea0ff" android:gravity="center" android:id="@id/tv_cancel" android:background="@drawable/favorite_dialog_item_left_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:text="取消" android:layout_weight="1.0" />
+            <View android:id="@id/v_line" android:background="@color/black_0_2" android:layout_width="1.0px" android:layout_height="match_parent" />
+            <TextView android:textSize="@dimen/x48" android:textColor="#1ea0ff" android:gravity="center" android:id="@id/tv_save" android:background="@drawable/favorite_dialog_item_right_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:text="保存" android:layout_weight="1.0" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

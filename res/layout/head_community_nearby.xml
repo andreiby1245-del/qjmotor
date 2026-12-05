@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:id="@id/head_community_nearby_ll" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="88.0dp" android:layout_marginTop="8.0dp" android:layout_marginBottom="@dimen/common_marginVertical" />
+    </HorizontalScrollView>
+    <com.qianjiang.baselib.customview.CustomLinearLayout android:id="@id/head_community_nearby_top" android:visibility="gone" android:layout_width="match_parent" android:layout_height="12.0dp" app:bgColor="@color/page_bg_white" app:cornerRadius="24.0dp" app:cornerType="rounderTopAll" />
+</LinearLayout>

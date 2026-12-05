@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.easyconn.carman.view.SafeAreaView android:id="@id/sav_root" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:id="@id/ll_root" android:clickable="false" android:layout_width="match_parent" android:layout_height="match_parent">
+        <FrameLayout android:id="@id/fl_voice" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <androidx.cardview.widget.CardView android:id="@id/fps_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="-36.0dp" app:cardBackgroundColor="@color/color_4d0000" app:cardCornerRadius="46.0dp" app:cardElevation="5.0dp">
+                <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/v_top_content" android:background="@drawable/circle_screen_voice_bg" android:layout_width="140.0dp" android:layout_height="72.0dp">
+                    <ProgressBar android:id="@id/mirror_tittle" android:layout_width="56.0dp" android:layout_height="56.0dp" android:indeterminateDrawable="@drawable/theme_ivi_common_speech_state" android:layout_marginEnd="76.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
+        </FrameLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</net.easyconn.carman.view.SafeAreaView>

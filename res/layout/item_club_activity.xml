@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/common_marginHorizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="144.0dp" android:layout_marginTop="12.0dp">
+        <ImageView android:id="@id/image_cover" android:layout_width="108.0dp" android:layout_height="144.0dp" />
+        <com.qianjiang.baselib.customview.CustomTextView android:textSize="@dimen/font_small" android:textColor="@color/always_white" android:gravity="center" android:id="@id/text_status" android:layout_width="44.0dp" android:layout_height="20.0dp" android:text="进行中" app:bgColor="@color/_2ba471" app:cornerRadius="8.0dp" app:cornerType="rounderTopLeftBottomRight" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_name" android:layout_width="match_parent" android:layout_height="24.0dp" android:layout_marginStart="12.0dp" android:layout_toEndOf="@id/image_cover">
+            <com.qianjiang.baselib.customview.CustomTextView android:textSize="@dimen/font_min" android:textColor="@color/always_white" android:gravity="center" android:id="@id/text_type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="入门" android:paddingHorizontal="4.0dp" app:bgColor="@color/_cc9666" app:cornerRadius="4.0dp" app:cornerType="rounderAll" />
+            <TextView android:textColor="@color/font_bold" android:gravity="center_vertical" android:id="@id/text_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dp" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_medium" android:id="@id/text_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/ll_name" android:layout_marginStart="12.0dp" android:layout_toEndOf="@id/image_cover" android:lineHeight="20.0dp" />
+        <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_medium" android:ellipsize="end" android:id="@id/text_address" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_below="@id/text_time" android:layout_marginStart="12.0dp" android:layout_toEndOf="@id/image_cover" android:lineHeight="20.0dp" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler" android:layout_width="match_parent" android:layout_height="18.0dp" android:layout_marginTop="4.0dp" android:layout_below="@id/text_address" android:layout_marginStart="12.0dp" android:layout_toEndOf="@id/image_cover" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_marginStart="12.0dp" android:layout_toEndOf="@id/image_cover">
+            <LinearLayout android:orientation="horizontal" android:id="@id/ll_user" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_medium" android:id="@id/text_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dp" />
+        </LinearLayout>
+    </RelativeLayout>
+    <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="0.8000001dp" android:layout_marginTop="12.0dp" />
+</LinearLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_single_dealer_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="经销商位置" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.amap.api.maps.MapView android:id="@id/ac_single_dealer_map" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/ac_single_dealer_ll" android:background="@color/page_bg_white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/common_margin" android:paddingVertical="12.0dp" app:layout_constraintBottom_toBottomOf="parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textStyle="bold" android:id="@id/ac_single_dealer_nav_title" style="@style/font_color_bold" />
+                <TextView android:id="@id/ac_single_dealer_nav_distance" style="@style/font_color_bold_small" />
+                <TextView android:id="@id/ac_single_dealer_nav_address" android:paddingTop="@dimen/dp_3" android:layout_marginEnd="@dimen/dp_10" style="@style/font_color_regular_small" />
+                <TextView android:textColor="#17a64c" android:id="@id/ac_single_dealer_nav_phone" android:paddingTop="@dimen/dp_3" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/font_small" android:textStyle="bold" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/ac_single_dealer_nav_go" android:layout_width="@dimen/dp_80" android:layout_height="@dimen/dp_32" android:text="导航" style="@style/form_btn" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

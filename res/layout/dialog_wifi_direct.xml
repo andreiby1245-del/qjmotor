@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/theme_phone_dialog_base_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/x210">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <TextView android:textSize="@dimen/x54" android:textColor="@color/black" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/wifi_direct" />
+            <TextView android:textSize="@dimen/x36" android:textColor="@color/black_0_8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x20" android:text="@string/wifi_direct_desc" />
+        </LinearLayout>
+        <ImageView android:id="@id/iv_scan" android:padding="5.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x38" android:layout_marginRight="@dimen/x34" android:src="@drawable/ic_scan_wifi" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <View android:background="@color/one_pixel_divider" android:layout_width="match_parent" android:layout_height="1.0px" />
+    <RelativeLayout android:background="@color/white" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <TextView android:textSize="16.0dp" android:textColor="@color/black_0_8" android:id="@id/tv_no_result" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/wifi_direct_scanning" android:layout_centerInParent="true" />
+        <TextView android:textSize="12.0dp" android:textColor="#999999" android:id="@id/tv_restart_wifi" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/wifi_direct_restart_wifi" android:layout_below="@id/tv_no_result" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <View android:background="@color/one_pixel_divider" android:layout_width="match_parent" android:layout_height="1.0px" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/prompt_dialog_title_height">
+        <TextView android:id="@id/tv_cancel" android:background="@drawable/theme_phone_dialog_base_cancel_bg" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/easy_conn_dialog_cancel" android:layout_weight="1.0" style="@style/dialog_ble_base_cancel_action" />
+        <View android:background="@color/one_pixel_divider" android:layout_width="1.0px" android:layout_height="match_parent" />
+        <TextView android:id="@id/tv_enter" android:background="@drawable/theme_phone_dialog_base_ensure_bg" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/wifi_direct_help" android:layout_weight="1.0" style="@style/dialog_ble_base_action" />
+    </LinearLayout>
+</LinearLayout>

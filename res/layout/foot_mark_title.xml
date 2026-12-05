@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/all_layout_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_system_back" android:background="@drawable/common_back_selector" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:layout_centerVertical="true" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_title_text" android:layout_width="@dimen/x500" android:layout_height="@dimen/all_layout_title_height" android:layout_centerInParent="true">
+        <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/white" android:gravity="center" android:id="@id/cb_mileage_ranking" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="match_parent" android:button="@null" android:text="@string/mileage_ranking" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/white" android:gravity="center" android:id="@id/cb_my_foot_mark" android:layout_width="0.0dp" android:layout_height="match_parent" android:button="@null" android:text="@string/my_foot_mark" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_indicator" android:visibility="gone" android:layout_width="@dimen/x500" android:layout_height="wrap_content" android:layout_alignBottom="@id/ll_title_text" android:layout_centerInParent="true">
+        <View android:gravity="center" android:id="@id/view_rank" android:background="@drawable/system_offline_arrow_tab1" android:layout_width="0.0dp" android:layout_height="@dimen/x8" android:layout_weight="1.0" />
+        <View android:gravity="center" android:id="@id/view_footmark" android:background="@drawable/system_offline_arrow_tab1" android:layout_width="0.0dp" android:layout_height="@dimen/x8" android:layout_weight="1.0" />
+    </LinearLayout>
+    <View android:layout_alignParentBottom="true" style="@style/general_land_line_1px" />
+</RelativeLayout>

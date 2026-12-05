@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="24.0dp" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.amap.api.navi.view.TmcBarView android:id="@id/navi_sdk_apiTmcBarView" android:layout_width="8.0dp" android:layout_height="match_parent" android:layout_centerHorizontal="true" />
+    <View android:id="@id/navi_sdk_tmc_bar_container" android:background="@drawable/lbs_navi_tmcbar_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/navi_sdk_apiTmcBarCar" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginTop="2.0dp" android:src="@drawable/lbs_navi_tmcbar_cursor_moto" android:layout_centerHorizontal="true" />
+</RelativeLayout>

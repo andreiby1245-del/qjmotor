@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="12.0sp" android:textColor="@color/C_Text_Main" android:gravity="center" android:id="@id/tv_permission_dot" android:background="@drawable/theme_home_float_permission_dot_bg" android:layout_width="70.0dp" android:layout_height="26.0dp" android:text="互联权限"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

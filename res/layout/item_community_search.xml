@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_light" android:gravity="center_vertical" android:id="@id/item_community_search_text" android:layout_width="match_parent" android:layout_height="22.0dp" android:text="大家都在搜： 赛600" />
+</RelativeLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/rl_title" style="@style/fragment_moto.title"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:ellipsize="end" android:id="@id/tv_title" android:lines="1" android:maxEms="10" android:singleLine="true" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/fragment_moto.title.text_1" />
+    <LinearLayout android:id="@id/ll_bar" app:layout_constraintStart_toStartOf="parent" style="@style/fragment_moto.title.bar">
+        <ImageView android:id="@id/iv_back" style="@style/fragment_moto.title.back" />
+        <LinearLayout android:id="@id/ll_slot_start" style="@style/fragment_moto.title.slot_start" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/ll_slot_end" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/fragment_moto.title.slot_end" />
+    <View android:layout_width="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/fragment_moto.title.split" />
+</androidx.constraintlayout.widget.ConstraintLayout>

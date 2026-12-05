@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/C_Main_BG" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_dial_title" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height">
+        <ImageView android:id="@id/dial_iv_back" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:src="@drawable/common_back_selector" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/text_size_middle54" android:textColor="@color/white" android:id="@id/tv_title" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dial" android:layout_toRightOf="@id/dial_iv_back" android:layout_centerVertical="true" />
+        <RelativeLayout android:id="@id/ll_phone_dial_search_top" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_toRightOf="@id/dial_iv_back">
+            <ImageView android:id="@id/iv_phone_dial_search_delete" android:layout_width="@dimen/x150" android:layout_height="match_parent" android:layout_marginRight="@dimen/x30" android:src="@drawable/phone_dial_delete_selector" android:scaleType="centerInside" android:layout_alignParentRight="true" android:layout_centerInParent="true" />
+            <EditText android:textSize="@dimen/text_size_middle" android:textColor="@color/C_Text_Focus" android:gravity="center_vertical" android:id="@id/et_phone_dial_search_input" android:background="@color/transparent" android:longClickable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:maxLength="16" android:layout_toLeftOf="@id/iv_phone_dial_search_delete" android:layout_centerVertical="true" android:imeOptions="flagNoExtractUi" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/rl_phone_dial_t9" android:layout_width="@dimen/x900" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_centerInParent="true">
+            <LinearLayout android:id="@id/ll_dial_line1" android:visibility="visible" android:layout_alignParentTop="true" style="@style/phone_dial_ll_center">
+                <ImageView android:id="@id/tv_phone_dial_num1" android:tag="1" android:src="@drawable/dial_1" style="@style/phone_dial_num_item" />
+                <ImageView android:id="@id/tv_phone_dial_num2" android:tag="2" android:src="@drawable/dial_2" style="@style/phone_dial_num_item" />
+                <ImageView android:id="@id/tv_phone_dial_num3" android:tag="3" android:src="@drawable/dial_3" style="@style/phone_dial_num_item" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/ll_dial_line2" android:visibility="visible" android:layout_below="@id/ll_dial_line1" style="@style/phone_dial_ll_center">
+                <ImageView android:id="@id/tv_phone_dial_num4" android:tag="4" android:src="@drawable/dial_4" style="@style/phone_dial_num_item" />
+                <ImageView android:id="@id/tv_phone_dial_num5" android:tag="5" android:src="@drawable/dial_5" style="@style/phone_dial_num_item" />
+                <ImageView android:id="@id/tv_phone_dial_num6" android:tag="6" android:src="@drawable/dial_6" style="@style/phone_dial_num_item" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/ll_dial_line3" android:visibility="visible" android:layout_below="@id/ll_dial_line2" style="@style/phone_dial_ll_center">
+                <ImageView android:id="@id/tv_phone_dial_num7" android:tag="7" android:src="@drawable/dial_7" style="@style/phone_dial_num_item" />
+                <ImageView android:id="@id/tv_phone_dial_num8" android:tag="8" android:src="@drawable/dial_8" style="@style/phone_dial_num_item" />
+                <ImageView android:id="@id/tv_phone_dial_num9" android:tag="9" android:src="@drawable/dial_9" style="@style/phone_dial_num_item" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/ll_dial_line4" android:visibility="visible" android:layout_below="@id/ll_dial_line3" style="@style/phone_dial_ll_center">
+                <ImageView android:id="@id/tv_phone_dial_numstar" android:tag="*" android:src="@drawable/dial_x" style="@style/phone_dial_num_item" />
+                <ImageView android:id="@id/tv_phone_dial_numzero" android:tag="0" android:src="@drawable/dial_0" style="@style/phone_dial_num_item" />
+                <ImageView android:id="@id/tv_phone_dial_numjing" android:tag="#" android:src="@drawable/dial_sharp" style="@style/phone_dial_num_item" />
+            </LinearLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/x132" android:layout_marginTop="@dimen/x20" android:layout_below="@id/ll_dial_line4">
+                <ImageView android:id="@id/iv_phone_dial_search_dial" android:background="@drawable/home_phone_call" android:layout_width="@dimen/x480" android:layout_height="@dimen/x120" android:src="@drawable/phone" android:scaleType="centerInside" android:layout_centerInParent="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/rl_pd_list" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_toRightOf="@id/rl_phone_dial_t9" android:layout_centerInParent="true">
+            <ListView android:scrollbarStyle="outsideOverlay" android:id="@id/lv_phone_dial_search_contacts" android:background="@color/transparent" android:paddingLeft="@dimen/card_left_right_margin_54" android:paddingRight="@dimen/card_left_right_margin_54" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="@dimen/x20" android:divider="@null" android:dividerHeight="0.0px" />
+            <ProgressBar android:id="@id/pb_phone_dial" style="@style/phone_progress_bar" />
+            <TextView android:id="@id/tv_phone_dial_notice" style="@style/phone_textview_notice" />
+        </RelativeLayout>
+        <net.easyconn.carman.phone.PhonePermissionView android:id="@id/ppv_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_toRightOf="@id/rl_phone_dial_t9" />
+    </RelativeLayout>
+</LinearLayout>

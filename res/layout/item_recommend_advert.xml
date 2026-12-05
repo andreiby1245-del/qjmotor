@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/region_bg_gray" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="@dimen/common_marginVertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textStyle="bold" android:id="@id/item_recommend_advert_title" android:layout_marginStart="@dimen/common_marginHorizontal" style="@style/font_color_bold_big" />
+    <TextView android:id="@id/item_recommend_advert_more" android:visibility="gone" android:text="查看更多" android:drawablePadding="2.0dp" android:layout_marginEnd="@dimen/common_marginHorizontal" android:layout_alignParentEnd="true" app:drawableEndCompat="@drawable/ic_gray_arrow_right" style="@style/font_color_medium_small" />
+    <com.qianjiang.ranyoumotorcycle.widget.RecyclerViewAtViewPager2 android:id="@id/item_recommend_advert_recycler" android:layout_width="match_parent" android:layout_height="224.0dp" android:layout_marginTop="12.0dp" android:layout_below="@id/item_recommend_advert_title" />
+</RelativeLayout>

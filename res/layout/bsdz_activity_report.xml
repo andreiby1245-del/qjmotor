@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/bsdz_layout_include_head" />
+    <RadioGroup android:orientation="vertical" android:id="@id/resons" android:padding="@dimen/left_margin" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RadioButton android:textSize="20.0sp" android:textColor="@color/gray" android:id="@id/reson1" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:button="@null" android:text="@string/obscene" android:drawableRight="@drawable/bsdz_bg_radio_select" />
+        <RadioButton android:textSize="20.0sp" android:textColor="@color/gray" android:id="@id/reson2" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:button="@null" android:text="@string/intrusive_advertising" android:drawableRight="@drawable/bsdz_bg_radio_select" />
+        <RadioButton android:textSize="20.0sp" android:textColor="@color/gray" android:id="@id/reson3" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:button="@null" android:text="@string/rumor" android:drawableRight="@drawable/bsdz_bg_radio_select" />
+        <RadioButton android:textSize="20.0sp" android:textColor="@color/gray" android:id="@id/reson4" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:button="@null" android:text="@string/olitical_sensitivities" android:drawableRight="@drawable/bsdz_bg_radio_select" />
+        <RadioButton android:textSize="20.0sp" android:textColor="@color/gray" android:id="@id/reson5" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:button="@null" android:text="@string/report_illegal" android:drawableRight="@drawable/bsdz_bg_radio_select" />
+        <RadioButton android:textSize="20.0sp" android:textColor="@color/gray" android:id="@id/reson6" android:padding="15.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:button="@null" android:text="@string/other" android:drawableRight="@drawable/bsdz_bg_radio_select" />
+    </RadioGroup>
+</LinearLayout>

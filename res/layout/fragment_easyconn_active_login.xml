@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/all_layout_bg" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/rl_top_title" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height" layout="@layout/layout_system_common_title" />
+    <ScrollView android:id="@id/sv_main_login" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/ll_login_container" android:paddingLeft="@dimen/x30" android:paddingRight="@dimen/x30" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_phone_login" android:padding="@dimen/x24" android:focusable="false" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <EditText android:textSize="@dimen/text_size_middle54" android:textColor="@color/color_ffffff" android:textColorHint="@color/color_9b9b9b" android:id="@id/et_memo" android:background="@drawable/fragment_system_user_login_input_bg" android:paddingLeft="@dimen/card_left_right_margin_54" android:longClickable="false" android:layout_width="match_parent" android:layout_height="@dimen/x144" android:hint="@string/system_easyconn_active_hint_text_input_memo" android:maxLength="30" />
+                    <EditText android:textSize="@dimen/text_size_middle54" android:textColor="@color/color_ffffff" android:textColorHint="@color/color_9b9b9b" android:id="@id/et_phone" android:background="@drawable/fragment_system_user_login_input_bg" android:paddingLeft="@dimen/card_left_right_margin_54" android:longClickable="false" android:layout_width="match_parent" android:layout_height="@dimen/x144" android:layout_marginTop="@dimen/x24" android:hint="@string/system_user_login_hint_text_input_phone" android:maxLength="11" android:inputType="number" android:imeOptions="flagNoExtractUi" />
+                    <LinearLayout android:orientation="horizontal" android:id="@id/ll_verification_code" android:background="@drawable/fragment_system_user_login_input_bg" android:focusable="false" android:layout_width="match_parent" android:layout_height="@dimen/x144" android:layout_marginTop="@dimen/x24">
+                        <EditText android:textSize="@dimen/text_size_middle54" android:textColor="@color/color_ffffff" android:textColorHint="@color/color_9b9b9b" android:id="@id/et_verification_code" android:background="@color/transparent" android:paddingLeft="@dimen/card_left_right_margin_54" android:longClickable="false" android:layout_width="match_parent" android:layout_height="match_parent" android:hint="@string/system_user_login_hint_text_verification_code" android:maxLength="6" android:layout_weight="1.0" android:inputType="number" android:imeOptions="flagNoExtractUi" />
+                        <View android:background="#55ffffff" android:layout_width="@dimen/x1" android:layout_height="match_parent" android:layout_marginTop="@dimen/x20" android:layout_marginBottom="@dimen/x20" />
+                        <Button android:textSize="@dimen/text_size_middle54" android:textColor="@color/white_text_selector" android:id="@id/btn_get" android:background="@null" android:layout_width="@dimen/x210" android:layout_height="match_parent" android:text="@string/system_user_login_text_get" android:layout_weight="0.0" />
+                    </LinearLayout>
+                    <Button android:textSize="@dimen/text_size_middle54" android:textColor="@color/white" android:id="@id/btn_login" android:background="@drawable/fragment_system_user_login_btn_login_bg" android:layout_width="match_parent" android:layout_height="@dimen/x150" android:layout_marginTop="@dimen/x86" android:layout_marginBottom="@dimen/x48" android:text="@string/system_user_login_text" />
+                </LinearLayout>
+                <net.easyconn.carman.view.NumberKeyboardView android:id="@id/number_keyboard" android:padding="@dimen/x24" android:layout_width="@dimen/x816" android:layout_height="@dimen/x696" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_active_success" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="18.0dp">
+            <TextView android:textSize="16.0sp" android:textColor="@color/white" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="手机号:" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/white" android:layout_gravity="center_vertical" android:id="@id/tv_success_phone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="18.0dp">
+            <TextView android:textSize="16.0sp" android:textColor="@color/white" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="备注:" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/white" android:layout_gravity="center_vertical" android:id="@id/tv_success_memo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="18.0dp">
+            <TextView android:textSize="16.0sp" android:textColor="@color/white" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="授权剩余时长:" />
+            <TextView android:textSize="16.0sp" android:textColor="@color/white" android:layout_gravity="center_vertical" android:id="@id/tv_success_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:text="" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="18.0dp" android:layout_marginTop="20.0dp" android:layout_marginRight="18.0dp">
+            <LinearLayout android:gravity="top" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="match_parent">
+                <TextView android:textSize="16.0sp" android:textColor="@color/white" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="注意事项:" />
+            </LinearLayout>
+            <LinearLayout android:gravity="top" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="5.0dp">
+                <TextView android:textSize="16.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1.授权过期后请重新登录" />
+                <TextView android:textSize="16.0sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="2.请勿卸载或清除APP数据" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

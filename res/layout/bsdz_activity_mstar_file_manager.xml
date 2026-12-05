@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/dark_black" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/bsdz_layout_include_center_head" />
+    <com.google.android.material.tabs.TabLayout android:layout_gravity="top" android:id="@id/tabs" android:background="@color/hui" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginRight="16.0dp" app:tabIndicatorColor="@color/red" app:tabSelectedTextColor="@color/red" app:tabTextAppearance="@style/BSDZ_MyTabLayoutTextAppearance" app:tabTextColor="@color/white" />
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/viewpager" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

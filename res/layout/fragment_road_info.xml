@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <net.easyconn.carman.common.view.CommonTitleView android:id="@id/ctv_title" android:clickable="true" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height" />
+    <ScrollView android:background="#242529" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x30">
+                <TextView android:textSize="@dimen/text_size_middle58" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/road_info_name" />
+                <EditText android:textSize="@dimen/text_size_middle52" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/et_name" android:background="@drawable/edittext_bg_custom_keywords" android:paddingLeft="@dimen/y40" android:longClickable="false" android:layout_width="@dimen/y1300" android:layout_height="@dimen/x190" android:layout_marginLeft="@dimen/y74" android:hint="@string/road_info_name_desc" android:imeOptions="flagNoExtractUi" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x30">
+                <TextView android:textSize="@dimen/text_size_middle58" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/road_info_number" />
+                <EditText android:textSize="@dimen/text_size_middle52" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/et_number" android:background="@drawable/edittext_bg_custom_keywords" android:paddingLeft="@dimen/y40" android:longClickable="false" android:layout_width="@dimen/y1300" android:layout_height="@dimen/x190" android:layout_marginLeft="@dimen/y74" android:hint="@string/road_info_number_desc" android:imeOptions="flagNoExtractUi" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x30">
+                <TextView android:textSize="@dimen/text_size_middle58" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/road_info_license" />
+                <EditText android:textSize="@dimen/text_size_middle52" android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/et_license" android:background="@drawable/edittext_bg_custom_keywords" android:paddingLeft="@dimen/y40" android:longClickable="false" android:layout_width="@dimen/y1300" android:layout_height="@dimen/x190" android:layout_marginLeft="@dimen/y74" android:hint="@string/road_info_license_desc" android:imeOptions="flagNoExtractUi" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/text_size_middle54" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_save" android:background="@drawable/button_bg_custom_keywords" android:layout_width="@dimen/y1300" android:layout_height="@dimen/x190" android:layout_marginTop="@dimen/x60" android:text="@string/text_save" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

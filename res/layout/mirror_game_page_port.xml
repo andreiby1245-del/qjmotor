@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <WebView android:orientation="vertical" android:id="@id/game_view" android:fitsSystemWindows="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ImageView android:id="@id/iv_back" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginTop="8.0dp" android:src="@drawable/theme_ivi_common_game_close" android:scaleType="centerInside" android:layout_marginStart="8.0dp" />
+</FrameLayout>

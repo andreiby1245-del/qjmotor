@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/status_bar" android:background="@color/transparent_moto" android:layout_width="match_parent" android:layout_height="@dimen/dp_0" />
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/rl_title" android:background="@color/transparent_moto" android:layout_width="match_parent" android:layout_height="?actionBarSize">
+        <ImageView android:id="@id/image_back" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/ic_title_back" android:scaleType="centerInside" android:layout_centerVertical="true" android:layout_alignParentStart="true" />
+        <TextView android:id="@id/ac_motor_introduce_title_text" android:text="i Show配置" android:layout_centerInParent="true" style="@style/font_color_bold_big" />
+    </RelativeLayout>
+    <net.lucode.hackware.magicindicator.MagicIndicator android:id="@id/indicator" android:layout_width="match_parent" android:layout_height="38.0dp" />
+    <androidx.viewpager2.widget.ViewPager2 android:id="@id/vp" android:layout_width="match_parent" android:layout_height="460.0dp" android:layout_marginTop="@dimen/common_marginVertical" android:overScrollMode="never" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+</LinearLayout>

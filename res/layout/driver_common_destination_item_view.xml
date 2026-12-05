@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/x240" android:layout_marginLeft="@dimen/general_item_margin_size" android:layout_marginRight="@dimen/general_item_margin_size" android:layout_marginBottom="8.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_left_action" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+        <ImageView android:id="@id/iv_type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/common_view_large_margin" android:layout_marginRight="@dimen/common_view_large_margin" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/font_size_x56" android:textColor="@android:color/white" android:id="@id/tv_address" android:layout_width="match_parent" android:layout_height="wrap_content" android:singleLine="true" />
+            <TextView android:textSize="@dimen/font_size_x36" android:textColor="#80ffffff" android:id="@id/tv_district" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x16" android:singleLine="true" />
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout android:layout_width="@dimen/x180" android:layout_height="match_parent">
+        <TextView android:textSize="@dimen/x30" android:textColor="#80ffffff" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_navigation" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/x120" android:layout_marginTop="@dimen/x12" android:text="@string/go_here" android:includeFontPadding="false" android:drawableTop="@drawable/general_icon_search_item_go" />
+        <ImageView android:gravity="center" android:layout_gravity="center" android:id="@id/iv_nearby_search" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/driver_search_result_layer_action_right" android:scaleType="center" />
+    </FrameLayout>
+</LinearLayout>

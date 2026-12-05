@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/all_layout_bg" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:id="@id/top" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height" layout="@layout/layout_system_common_title" />
+        <net.easyconn.carman.system.view.custom.ClipImageView android:id="@id/clipImageView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/top" />
+        <net.easyconn.carman.system.view.custom.ClipView android:id="@id/clipView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/top" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_suggest_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="意见反馈" app:right_text="反馈列表" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+        <EditText android:textColor="@color/font_regular" android:textColorHint="#bfbfbf" android:gravity="start" android:id="@id/etContent" android:background="@color/page_bg_white" android:padding="@dimen/common_margin" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="140.0dp" android:hint="请描述您的问题或建议..." android:maxLength="200" />
+        <TextView android:layout_gravity="right|bottom" android:id="@id/tvNum" android:layout_margin="@dimen/dp_7" android:text="0/200" style="@style/font_color_medium_small" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_20" android:overScrollMode="never" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+    <CheckBox android:id="@id/ac_suggest_check" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" android:text="同时发送本地日志" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+    <View android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <Button android:enabled="false" android:textColor="@android:color/white" android:id="@id/ac_suggest_commit" android:background="@drawable/bt_login_white" android:layout_marginBottom="@dimen/common_marginVertical" android:text="提交" android:layout_marginStart="@dimen/common_margin" android:layout_marginEnd="@dimen/common_margin" style="@style/bt_login" />
+</LinearLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/C_Pop_Mask" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="0.0dp" android:layout_height="0.0dp" android:layout_marginLeft="24.0dp" android:layout_marginRight="24.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintHeight_percent="0.62" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_content" android:background="@color/C_Pop_Bg" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <TextView android:textSize="@dimen/t_1" android:textColor="@color/C_Pop_Text_Title" android:gravity="center" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="18.0dp" android:text="@string/user_agreement_and_privacy_policy" />
+            <ScrollView android:id="@id/content_wapper" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/t_2" android:textColor="@color/C_Pop_Text_Main" android:id="@id/content" android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </ScrollView>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/bottom" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/t_1" android:textColor="@color/C_Pop_Text_Main" android:gravity="center" android:id="@id/not_agree" android:background="@drawable/theme_phone_dialog_close_bg" android:layout_width="0.0dp" android:layout_height="50.0dp" android:text="@string/disagree" android:layout_weight="1.0" />
+                <View android:id="@id/v_divider" android:background="@color/C_Pop_Line" android:layout_width="1.0dp" android:layout_height="30.0dp" />
+                <TextView android:textSize="@dimen/t_1" android:textColor="@color/C_Pop_Text_Focus" android:gravity="center" android:id="@id/agree" android:background="@drawable/theme_phone_dialog_close_bg" android:layout_width="0.0dp" android:layout_height="50.0dp" android:text="@string/agree" android:layout_weight="1.0" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

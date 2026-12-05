@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_gray" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="12.0dp" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/common_marginHorizontal">
+            <TextView android:textColor="@color/font_bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="当前手机号" android:layout_weight="1.0" />
+            <TextView android:gravity="center_vertical" android:id="@id/fg_modify_phone_check_mobile" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <include layout="@layout/com_line_margin" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/common_marginHorizontal">
+            <TextView android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="登录密码" />
+            <EditText android:gravity="end|center" android:id="@id/fg_modify_phone_check_pwd" android:layout_height="wrap_content" android:hint="请输入登录密码" android:maxLength="12" android:layout_weight="1.0" android:inputType="textPassword" style="@style/single_input" />
+        </LinearLayout>
+        <include layout="@layout/com_line_margin" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/common_marginHorizontal">
+            <TextView android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="验证码" />
+            <EditText android:gravity="end|center" android:id="@id/fg_modify_phone_check_code" android:layout_height="wrap_content" android:hint="@string/hint_input_code" android:maxLength="6" android:layout_weight="1.0" android:inputType="number" style="@style/single_input" />
+            <TextView android:textColor="@color/_cc9666" android:gravity="center" android:id="@id/fg_modify_phone_check_code_get" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/tip_get_code" android:paddingStart="@dimen/common_marginHorizontal" />
+        </LinearLayout>
+    </com.qianjiang.baselib.customview.CustomLinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <Button android:enabled="false" android:id="@id/fg_modify_phone_check_next" android:layout_marginBottom="@dimen/common_margin" android:text="@string/next_step" android:layout_marginHorizontal="@dimen/common_marginHorizontal" style="@style/form_btn" />
+</LinearLayout>

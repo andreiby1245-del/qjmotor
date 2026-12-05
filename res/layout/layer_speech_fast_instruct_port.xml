@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.common.base.mirror.LayerStandardTitleView android:id="@id/title_view" android:layout_width="match_parent" android:layout_height="wrap_content" app:titleName="支持的指令" />
+    <TextView android:textSize="@dimen/t_2" android:textColor="@color/c_t12" android:id="@id/tv_common_tag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x36" android:text="所有场景下，可以使用的快捷指令: " android:layout_marginStart="@dimen/x60" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rcv_item" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+    <TextView android:textSize="@dimen/t_2" android:textColor="@color/c_t12" android:id="@id/tv_navi_tag" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x60" android:text="导航场景下，可以使用的快捷指令: " android:layout_marginStart="@dimen/x60" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rcv_nav" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginStart="20.0dp" android:layout_marginEnd="20.0dp" />
+</LinearLayout>

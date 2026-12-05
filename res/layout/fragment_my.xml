@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/fg_my_scroll" android:background="@color/page_bg_gray" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/fg_my_head_bg" android:background="@drawable/ic_my_bg" android:layout_width="match_parent" android:layout_height="300.0dp" android:scaleType="centerCrop" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="end" android:id="@id/fg_my_set" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginTop="40.0dp" android:src="@drawable/ic_my_set" android:layout_marginEnd="@dimen/common_marginHorizontal" app:tint="@color/font_bold" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/fg_my_head_rl" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+                <ImageView android:id="@id/fg_my_head" android:layout_width="56.0dp" android:layout_height="56.0dp" android:src="@drawable/icon_head_default" android:scaleType="centerCrop" />
+                <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:scrollbars="none" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                            <TextView android:textSize="@dimen/font_max" android:textColor="@color/font_bold" android:id="@id/fg_my_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12.0dp" />
+                            <com.qianjiang.baselib.customview.CustomTextView android:textSize="8.0sp" android:textColor="@color/always_white" android:id="@id/fg_my_level" android:padding="4.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dp" app:bgColor="@color/_cc9666" app:cornerRadius="4.0dp" app:cornerType="rounderAll" />
+                        </LinearLayout>
+                    </HorizontalScrollView>
+                    <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_regular" android:id="@id/fg_my_signature" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:lineSpacingMultiplier="1.2" android:layout_marginStart="12.0dp" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/fg_my_count_ll" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+                <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/fg_my_follow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/font_pro" android:id="@id/fg_my_follow_count" android:layout_marginTop="4.0dp" android:fontFamily="@font/harmony_sans_medium" style="@style/font_color_bold" />
+                    <TextView android:layout_marginTop="2.0dp" android:text="关注" style="@style/font_color_medium" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/fg_my_fans" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/font_pro" android:id="@id/fg_my_fans_count" android:layout_marginTop="4.0dp" android:fontFamily="@font/harmony_sans_medium" style="@style/font_color_bold" />
+                    <TextView android:layout_marginTop="2.0dp" android:text="粉丝" style="@style/font_color_medium" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/fg_my_collect" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/font_pro" android:id="@id/fg_my_collect_count" android:layout_marginTop="4.0dp" android:fontFamily="@font/harmony_sans_medium" style="@style/font_color_bold" />
+                    <TextView android:layout_marginTop="2.0dp" android:text="收藏" style="@style/font_color_medium" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/fg_my_points" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <TextView android:textSize="@dimen/font_pro" android:id="@id/fg_my_points_count" android:layout_marginTop="4.0dp" android:fontFamily="@font/harmony_sans_medium" style="@style/font_color_bold" />
+                    <TextView android:layout_marginTop="2.0dp" android:text="积分" style="@style/font_color_medium" />
+                </LinearLayout>
+            </LinearLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal">
+                <ImageView android:id="@id/fg_my_paid_service_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/ic_my_service_bg" android:scaleType="fitXY" />
+                <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="horizontal" android:id="@id/fg_my_kingKong" android:padding="12.0dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="96.0dp" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll" />
+            </RelativeLayout>
+            <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:id="@id/fg_my_msg_block" android:padding="@dimen/common_marginHorizontal_new" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/region_bg_white" app:cornerRadius="10.0dp" app:cornerType="rounderAll">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textColor="@color/font_regular" android:id="@id/fg_my_msg_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="最新消息" android:layout_weight="1.0" />
+                    <View android:layout_gravity="center_vertical" android:id="@id/fg_my_msg_point" android:background="@drawable/shape_circle_ff3232" android:visibility="gone" android:layout_width="6.0dp" android:layout_height="6.0dp" android:layout_toLeftOf="@id/fg_my_msg_number" android:layout_marginEnd="10.0dp" />
+                    <TextView android:textColor="@color/font_bold" android:gravity="center" android:id="@id/fg_my_msg_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableRight="@drawable/ic_gray_arrow_right" android:drawablePadding="6.0dp" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/fg_my_msg_1_ll" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+                    <TextView android:textColor="@color/font_bold" android:ellipsize="end" android:id="@id/fg_my_msg_1_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="全新赛921限时首销权益将于..." android:maxLines="1" android:drawablePadding="10.0dp" android:layout_weight="1.0" />
+                    <TextView android:textColor="@color/font_medium" android:gravity="center" android:id="@id/fg_my_msg_1_data" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/fg_my_msg_2_ll" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp">
+                    <TextView android:textColor="@color/font_bold" android:ellipsize="end" android:id="@id/fg_my_msg_2_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="全新赛921限时首销权益将于..." android:maxLines="1" android:drawablePadding="10.0dp" android:layout_weight="1.0" />
+                    <TextView android:textColor="@color/font_medium" android:gravity="center" android:id="@id/fg_my_msg_2_data" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/fg_my_msg_empty" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="20.0dp" android:layout_centerHorizontal="true">
+                    <ImageView android:layout_gravity="center_horizontal" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/ic_msg_history" android:scaleType="centerCrop" />
+                    <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_light" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="暂无消息" />
+                </LinearLayout>
+            </com.qianjiang.baselib.customview.CustomLinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/fg_my_option_recycler" android:background="@drawable/shape_solid_fff_radius_12" android:paddingTop="@dimen/common_marginVertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" android:paddingHorizontal="14.0dp" />
+            <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/common_marginHorizontal" android:layout_marginVertical="8.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                <LinearLayout android:gravity="center_vertical" android:id="@id/fg_my_option_invite" android:layout_width="match_parent" android:layout_height="@dimen/dp_55">
+                    <TextView android:text="邀请好友" android:layout_weight="1.0" style="@style/font_color_bold" />
+                    <ImageView android:layout_width="@dimen/dp_16" android:layout_height="@dimen/dp_16" android:src="@drawable/ic_gray_arrow_right" android:scaleType="centerInside" />
+                </LinearLayout>
+                <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="0.5dp" />
+                <LinearLayout android:gravity="center_vertical" android:id="@id/fg_my_option_feedback" android:layout_width="match_parent" android:layout_height="@dimen/dp_55">
+                    <TextView android:text="意见反馈" android:layout_weight="1.0" style="@style/font_color_bold" />
+                    <ImageView android:layout_width="@dimen/dp_16" android:layout_height="@dimen/dp_16" android:src="@drawable/ic_gray_arrow_right" android:scaleType="centerInside" />
+                </LinearLayout>
+            </com.qianjiang.baselib.customview.CustomLinearLayout>
+            <TextView android:layout_gravity="center_horizontal" android:id="@id/text_service_phone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="24.0dp" />
+        </LinearLayout>
+    </RelativeLayout>
+</ScrollView>

@@ -1,0 +1,1146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="34" android:compileSdkVersionCodename="14" package="com.qianjiang.ranyoumotorcycle" platformBuildVersionCode="34" platformBuildVersionName="14">
+    <permission android:name="com.qianjiang.ranyoumotorcycle.permission.JPUSH_MESSAGE" android:protectionLevel="signature"/>
+    <uses-permission android:name="android.permission.MOUNT_UNMOUNT_FILESYSTEMS"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_LOCATION_EXTRA_COMMANDS"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_MULTICAST_STATE"/>
+    <uses-permission android:maxSdkVersion="30" android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:maxSdkVersion="30" android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" android:usesPermissionFlags="neverForLocation"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_ADVERTISE"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="android.permission.DISABLE_KEYGUARD"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.MEDIA_CONTENT_CONTROL"/>
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
+    <uses-permission android:name="com.android.alarm.permission.SET_ALARM"/>
+    <uses-permission android:name="android.permission.REORDER_TASKS"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="com.qianjiang.ranyoumotorcycle.permission.JPUSH_MESSAGE"/>
+    <uses-permission android:name="android.permission.RECEIVE_USER_PRESENT"/>
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO"/>
+    <uses-permission android:minSdkVersion="34" android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_MEDIA_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission-group.CALL_LOG"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="com.vivo.notification.permission.BADGE_ICON"/>
+    <uses-permission android:name="com.huawei.android.launcher.permission.CHANGE_BADGE"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.PACKAGE_USAGE_STATS"/>
+    <uses-permission android:name="android.permission.FLASHLIGHT"/>
+    <uses-feature android:name="android.hardware.usb.accessory"/>
+    <uses-feature android:name="android.hardware.wifi.direct"/>
+    <uses-feature android:name="android.hardware.camera"/>
+    <uses-feature android:name="android.hardware.camera.autofocus"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.NEARBY_WIFI_DEVICES" android:usesPermissionFlags="neverForLocation"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE"/>
+    <uses-feature android:name="android.hardware.bluetooth_le" android:required="true"/>
+    <permission android:name="com.qianjiang.ranyoumotorcycle.permission.RECEIVE_MSG" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.qianjiang.ranyoumotorcycle.permission.RECEIVE_MSG"/>
+    <queries>
+        <package android:name="com.tencent.mm"/>
+        <package android:name="com.tencent.mobileqq"/>
+        <package android:name="com.heytap.market"/>
+        <intent>
+            <action android:name="com.getui.sdk.action"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE"/>
+        </intent>
+        <package android:name="com.xingin.xhs"/>
+        <intent>
+            <action android:name="android.media.action.IMAGE_CAPTURE"/>
+        </intent>
+        <intent>
+            <action android:name="android.media.action.ACTION_VIDEO_CAPTURE"/>
+        </intent>
+        <intent>
+            <action android:name="android.media.action.VIDEO_CAPTURE"/>
+        </intent>
+        <intent>
+            <action android:name="com.android.camera.action.CROP"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.DIAL"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.SEND"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.GET_CONTENT"/>
+        </intent>
+        <package android:name="com.eg.android.AlipayGphone"/>
+        <package android:name="hk.alipay.wallet"/>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+        </intent>
+        <intent>
+            <action android:name="*"/>
+            <data android:scheme="tbopen"/>
+        </intent>
+        <package android:name="com.eg.android.AlipayGphoneRC"/>
+        <package android:name="hk.alipay.walletRC"/>
+        <package android:name="com.huawei.android.pushagent"/>
+        <package android:name="com.huawei.hff"/>
+        <package android:name="com.huawei.hms"/>
+        <package android:name="com.huawei.hwid"/>
+        <package android:name="com.huawei.hwid.tv"/>
+        <intent>
+            <action android:name="com.huawei.hms.core.aidlservice"/>
+        </intent>
+        <intent>
+            <action android:name="com.huawei.hms.core"/>
+        </intent>
+        <package android:name="com.huawei.works"/>
+    </queries>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-feature android:name="android.hardware.location.gps" android:required="true"/>
+    <uses-feature android:name="android.hardware.location" android:required="false"/>
+    <uses-feature android:name="android.hardware.location.network" android:required="false"/>
+    <uses-feature android:name="android.hardware.telephony" android:required="false"/>
+    <uses-feature android:name="android.hardware.wifi" android:required="false"/>
+    <uses-feature android:name="android.hardware.bluetooth" android:required="false"/>
+    <uses-permission android:name="android.permission.READ_CALL_LOG"/>
+    <uses-permission android:name="android.permission.PROCESS_OUTGOING_CALLS"/>
+    <uses-permission android:name="android.permission.ANSWER_PHONE_CALLS"/>
+    <uses-permission android:name="android.permission.SYSTEM_OVERLAY_WINDOW"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"/>
+    <uses-permission android:name="android.permission.project_media"/>
+    <uses-permission android:name="android.permission.NETWORK_SETTINGS"/>
+    <uses-permission android:name="android.permission.NETWORK_STACK"/>
+    <uses-permission android:name="android.permission.OVERRIDE_WIFI_CONFIG"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <permission android:name="com.qianjiang.ranyoumotorcycle.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.qianjiang.ranyoumotorcycle.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="com.coloros.mcs.permission.RECIEVE_MCS_MESSAGE"/>
+    <uses-permission android:name="com.heytap.mcs.permission.RECIEVE_MCS_MESSAGE"/>
+    <uses-permission android:name="android.permission.GET_TASKS"/>
+    <uses-permission android:name="android.permission.CHANGE_CONFIGURATION"/>
+    <supports-screens android:anyDensity="true" android:largeScreens="true" android:normalScreens="true" android:resizeable="true" android:smallScreens="true"/>
+    <uses-permission android:name="getui.permission.GetuiService.com.qianjiang.ranyoumotorcycle"/>
+    <permission android:name="getui.permission.GetuiService.com.qianjiang.ranyoumotorcycle" android:protectionLevel="signature"/>
+    <permission android:name="com.qianjiang.ranyoumotorcycle.permission.MIPUSH_RECEIVE" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.qianjiang.ranyoumotorcycle.permission.MIPUSH_RECEIVE"/>
+    <permission android:name="com.qianjiang.ranyoumotorcycle.permission.PROCESS_PUSH_MSG" android:protectionLevel="signature"/>
+    <permission android:name="com.qianjiang.ranyoumotorcycle.permission.PUSH_PROVIDER" android:protectionLevel="signature"/>
+    <permission android:name="com.qianjiang.ranyoumotorcycle.permission.PUSH_WRITE_PROVIDER" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.qianjiang.ranyoumotorcycle.permission.PROCESS_PUSH_MSG"/>
+    <uses-permission android:name="com.qianjiang.ranyoumotorcycle.permission.PUSH_PROVIDER"/>
+    <uses-permission android:name="com.hihonor.push.permission.READ_PUSH_NOTIFICATION_INFO"/>
+    <uses-permission android:name="android.permission.USB_PERMISSION"/>
+    <application android:allowBackup="false" android:allowNativeHeapPointerTagging="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:configChanges="uiMode" android:extractNativeLibs="true" android:hardwareAccelerated="true" android:icon="@mipmap/icon_launcher" android:label="@string/app_name" android:largeHeap="true" android:maxAspectRatio="2.4" android:name="com.qianjiang.ranyoumotorcycle.app.MotorcycleApp" android:networkSecurityConfig="@xml/network_security_config" android:requestLegacyExternalStorage="true" android:supportsRtl="true" android:theme="@style/AppTheme" android:usesCleartextTraffic="true">
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.xingin.xhssharesdk.core.XhsShareActivity" android:screenOrientation="behind" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.FamilySharingActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.market.motor.MotorBookSkuActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.my.ThemeModeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.market.motor.MotorCatalogActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/motorMarketCatalog" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.community.club.ClubMemberManageActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.community.club.ClubDetailActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/clubDetail" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.community.circle.CircleDetailActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/circleDetail" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.community.NearbyPersonActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/nearbyPerson" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.IShowActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.NearbyBlueActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/nearbyBlue" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.SoundManageActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/soundManageBlue" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.LightSetActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/lightSetBlue" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.market.motor.MotorSalesActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/motorCommodityTopic" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.MobilePanelActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.OtaActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/ota" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.DefendBlueActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/carDefendBlue" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.MotorHealthActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/motorHealth" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.MotorSetActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/motorSetBlue" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.market.motor.MotorDescActivity"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.market.SearchGoodsActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.market.GoodsCommentListActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/goodsComment" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.market.motor.MotorMallActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/motorMall" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.NfcKeyActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/addNfcKey" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.my.PersonPhotoActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.community.DynamicVideoListActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.login.NickNameActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustPan"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.DrivingRecordsActivity">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/drivingRecords" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.market.motor.MotoGalleryActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.market.motor.MotoGalleryListActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.market.motor.MotorReChangeActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/motorOrderChange" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.MaintenanceTypeActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.MaintenanceSubmitActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustPan"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.MaintenanceCreateActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/maintenanceAppointment" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.CarInternetActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/motorInternetService" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.NavigationActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.ChooseNavigatePointActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.RouteActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/blueSimpleNavi" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.dealer.DealerMarketMainActivity" android:screenOrientation="portrait" android:theme="@style/mainActivity_theme">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/dealerMarket" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.market.ShoppingCartActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/shoppingCart" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.SingleRouteCalculateActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.dealer.MaterialSearchActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/searchMaterial" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.dealer.VideoDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.dealer.MaterialImageScanActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.dealer.MaterialPageActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/materialPage" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:hardwareAccelerated="true" android:name="com.qianjiang.ranyoumotorcycle.ui.community.PreviewArticleActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.community.PublishArticleActivity" android:screenOrientation="portrait" android:theme="@style/mainActivity_theme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:hardwareAccelerated="true" android:name="com.qianjiang.ranyoumotorcycle.ui.community.ArticleEditActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/publishArticle" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.ShakeMapActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/shakeMap" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.market.ChooseCouponActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.community.SearchCommunityActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|fontScale" android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.MobileKeyActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/mobileKey" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.market.motor.MotorChooseSkuActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/chooseMotorSku" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.market.motor.MotorIntroduceActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/motorIntroduce" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.market.motor.MotorBookActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/mallBookMotor" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.market.motor.MotorEarnestActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/mallEarnestMotor" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="connectedDevice" android:name="com.qianjiang.ranyoumotorcycle.services.BleService">
+            <intent-filter>
+                <action android:name="com.qianjiang.ranyoumotorcycle.mobileKey"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </service>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.SingleDealerActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:launchMode="singleTop" android:name="com.qianjiang.ranyoumotorcycle.wxapi.WXPayEntryActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.market.OrderPayActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/orderPay" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.market.ConfirmOrderActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/createOrder" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.market.GoodsDetailActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/goodsDetail" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.my.EventPhotoActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/qjCamera" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.common.VideoFullActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/playVideo" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.my.NotifySetActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.login.BoundMobileActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.login.ForgetPwdActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.login.PasswordLoginActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.login.VerificationLoginActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.common.ScanQRActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/scanQR" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.my.FriendBillActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.my.InviteFriendActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:name="com.qianjiang.ranyoumotorcycle.ui.start.SplashActivity" android:screenOrientation="portrait" android:theme="@style/splash_theme">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/splash" android:scheme="qjmotor"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.hardware.usb.action.USB_ACCESSORY_ATTACHED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <data android:mimeType="text/plain"/>
+            </intent-filter>
+            <meta-data android:name="android.hardware.usb.action.USB_ACCESSORY_ATTACHED" android:resource="@xml/accessory_filter"/>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.ActiveCardHistoryActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.ImitateCardKeyActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.AddCardKeyActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/addCardKey" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.CardKeyDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.my.MsgInteractActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/msgInteract" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.my.MsgFansActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/msgFans" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.community.TopicDetailActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/topicDetail" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.ScreenScanQRActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.community.InformationNavigationActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/infoDetail" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.BlueConnectActivity" android:screenOrientation="portrait"/>
+        <meta-data android:name="ScopedStorage" android:value="true"/>
+        <meta-data android:name="com.amap.api.v2.apikey" android:value="b951821bec016b095e50d40855c6452e"/>
+        <meta-data android:name="SCHEME_QQ_MUSIC" android:value="scheme_qq_music"/>
+        <meta-data android:name="design_width_in_dp" android:value="375"/>
+        <meta-data android:name="android.webkit.WebView.EnableSafeBrowsing" android:value="true"/>
+        <meta-data android:name="android.notch_support" android:value="true"/>
+        <meta-data android:name="notch.config" android:value="portrait|landscape"/>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.CarMapActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/nearbyMap" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.community.ChooseTopicActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/topicList" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.ExperienceActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.my.MyDynamicActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.community.PersonalHomeActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/userCenter" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.community.ChooseLocationActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/chooseMapPoi" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.common.BigImagePageActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.common.DialogWebActivity" android:screenOrientation="portrait" android:theme="@style/ActivityDialogTheme" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/comDialogWebview" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="com.qianjiang.ranyoumotorcycle.comDialogWeb"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.common.ComWebActivity" android:screenOrientation="portrait" android:theme="@style/mainActivity_theme" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/comWebview" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="com.qianjiang.ranyoumotorcycle.comWeb"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:label="工作台" android:launchMode="singleTask" android:name="com.qianjiang.ranyoumotorcycle.ui.common.DealerWebActivity" android:screenOrientation="portrait" android:taskAffinity="com.qianjiang.ranyoumotorcycle.dealer" android:theme="@style/mainActivity_theme" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/dealerWebview" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.start.PrivacyActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.market.FinanceConsultActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.market.FinanceCalculatorActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/financeCalculator" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|fontScale" android:exported="false" android:launchMode="singleTask" android:name="com.qianjiang.ranyoumotorcycle.ui.MainActivity" android:screenOrientation="portrait" android:theme="@style/mainActivity_theme" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <data android:scheme="qjmotor.n.weimob.com"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.qianjiang.ranyoumotorcycle.ui.login.LoginActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/login" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.qianjiang.ranyoumotorcycle.ui.my.SettingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.qianjiang.ranyoumotorcycle.ui.my.AccountSafeActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.qianjiang.ranyoumotorcycle.ui.my.ModifyPasswordActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.my.SuggestActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/feedback" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.qianjiang.ranyoumotorcycle.ui.my.ModifyPhoneActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.qianjiang.ranyoumotorcycle.ui.my.AboutUsActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.qianjiang.ranyoumotorcycle.ui.my.PersonDataActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.ElectronicFenceActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateVisible">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/electronicFence" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.community.PublishDynamicActivity" android:screenOrientation="portrait" android:theme="@style/mainActivity_theme" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/publishDynamic" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.CarDefendActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/carDefend" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.CardKeyListActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/cardKeyList" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.community.DynamicDetailActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/dynamicDetail" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.ChooseDealerActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/chooseDealer" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.start.IndexActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.login.BoundActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.qianjiang.ranyoumotorcycle.ui.my.MessageCenterActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.qianjiang.ranyoumotorcycle.ui.community.FollowAndFansActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.qianjiang.ranyoumotorcycle.ui.community.CollectActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.community.NearbyFriendsActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/nearbyFriends" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.amap.api.navi.AmapRouteActivity"/>
+        <activity android:name="com.qianjiang.ranyoumotorcycle.ui.common.TransparentActivity" android:screenOrientation="portrait" android:theme="@style/dialog_activity"/>
+        <service android:exported="true" android:foregroundServiceType="location" android:name="com.amap.api.location.APSService"/>
+        <provider android:authorities="com.qianjiang.ranyoumotorcycle.fileProvider" android:exported="false" android:grantUriPermissions="true" android:name="com.qianjiang.ranyoumotorcycle.utils.MyFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/my_file_paths"/>
+        </provider>
+        <provider android:authorities="com.qianjiang.ranyoumotorcycle.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/my_file_paths"/>
+        </provider>
+        <activity android:exported="true" android:label="@string/app_name" android:launchMode="singleTask" android:name="com.qianjiang.ranyoumotorcycle.wxapi.WXEntryActivity" android:taskAffinity="com.qianjiang.ranyoumotorcycle" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize" android:exported="true" android:launchMode="singleTask" android:name="net.easyconn.carman.EcActivity" android:screenOrientation="portrait" android:theme="@style/Theme.AppCompat.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="net.easyconn.carman.action.home"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:launchMode="singleTask" android:name="com.huawei.hms.hmsscankit.ScanKitActivity"/>
+        <meta-data android:name="net.easyconn.carman.utils.GlideCache" android:value="AppGlideModule"/>
+        <service android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.easyconn.MyCallScreeningService" android:permission="android.permission.BIND_SCREENING_SERVICE">
+            <intent-filter>
+                <action android:name="android.telecom.CallScreeningService"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:foregroundServiceType="mediaProjection" android:name="com.eryanet.ite.recorder.ScreenRecorderService"/>
+        <service android:exported="true" android:foregroundServiceType="mediaProjection" android:name="com.eryanet.ite.recorder.ScreenRecorder"/>
+        <service android:exported="true" android:name="com.eryanet.ite.mine.rotate.WindowRotateService"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.mobile.auth.gatewayauth.LoginAuthActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.mobile.auth.gatewayauth.activity.AuthWebVeiwActivity" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.mobile.auth.gatewayauth.PrivacyDialogActivity" android:screenOrientation="behind" android:theme="@style/authsdk_activity_dialog"/>
+        <receiver android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.widget.MotorWidget">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/motor_widget_info"/>
+        </receiver>
+        <service android:exported="false" android:label="PushService" android:name="com.qianjiang.ranyoumotorcycle.services.GtPushService"/>
+        <service android:exported="false" android:label="NotificationCenter" android:name="com.qianjiang.ranyoumotorcycle.services.GtIntentService"/>
+        <service android:enabled="true" android:exported="true" android:name="com.xiaomi.mipush.sdk.PushMessageHandler"/>
+        <service android:enabled="true" android:name="com.xiaomi.mipush.sdk.MessageHandleService"/>
+        <receiver android:exported="true" android:name="com.igexin.sdk.MiuiPushReceiver">
+            <intent-filter>
+                <action android:name="com.xiaomi.mipush.RECEIVE_MESSAGE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.xiaomi.mipush.MESSAGE_ARRIVED"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="com.xiaomi.mipush.ERROR"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.igexin.sdk.HmsPushMessageService">
+            <intent-filter>
+                <action android:name="com.huawei.push.action.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:name="com.igexin.sdk.OppoPushService" android:permission="com.coloros.mcs.permission.SEND_MCS_MESSAGE">
+            <intent-filter>
+                <action android:name="com.coloros.mcs.action.RECEIVE_MCS_MESSAGE"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:name="com.igexin.sdk.OppoAppPushService" android:permission="com.heytap.mcs.permission.SEND_PUSH_MESSAGE">
+            <intent-filter>
+                <action android:name="com.heytap.mcs.action.RECEIVE_MCS_MESSAGE"/>
+                <action android:name="com.heytap.msp.push.RECEIVE_MCS_MESSAGE"/>
+            </intent-filter>
+        </service>
+        <receiver android:exported="false" android:name="com.igexin.sdk.VivoPushMessageReceiver">
+            <intent-filter>
+                <action android:name="com.vivo.pushclient.action.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="true" android:name="com.vivo.push.sdk.service.CommandClientService" android:permission="com.push.permission.UPSTAGESERVICE"/>
+        <service android:exported="false" android:name="com.igexin.sdk.HonorPushMessageService">
+            <intent-filter>
+                <action android:name="com.hihonor.push.action.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:enabled="true" android:exported="false" android:name="com.zlw.main.recorderlib.recorder.RecordService"/>
+        <activity android:exported="false" android:name="com.qianjiang.ranyoumotorcycle.ui.car.RoadsideServiceActivity" android:screenOrientation="portrait" android:theme="@style/mainActivity_theme" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <data android:host="motorcycle" android:path="/roadsideService" android:scheme="qjmotor"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="android.intent.action.VIEW"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="com.google.android.geo.API_KEY" android:value="@string/google_maps_key"/>
+        <meta-data android:name="WEIBO_APPKEY" android:value="832311129"/>
+        <meta-data android:name="WEIBO_CHANNEL" android:value="weibo"/>
+        <activity android:name="com.boshi.gkdnavi.PrivacyActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.boshi.gkdnavi.GuanyuActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.ijk.media.activity.VideoActivity" android:screenOrientation="landscape" android:theme="@style/Theme.AppCompat.Light.NoActionBar"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:hardwareAccelerated="true" android:label="@string/app_name" android:launchMode="singleTask" android:name="com.boshi.gkdnavi.MainTabActivity" android:screenOrientation="portrait"/>
+        <activity android:label="@string/share_title" android:name="com.boshi.gkdnavi.EditVideoActivity" android:screenOrientation="portrait"/>
+        <activity android:label="@string/title_activity_picture_browse" android:name="com.filepicker.imagebrowse.PictureBrowseActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.filepicker.imagebrowse.RemotePictureBrowseActivity" android:screenOrientation="portrait"/>
+        <activity android:label="@string/title_activity_local_album" android:name="com.boshi.gkdnavi.LocalAlbumActivity" android:screenOrientation="portrait"/>
+        <activity android:label="@string/title_activity_file_grid" android:name="com.boshi.gkdnavi.FileGridActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.boshi.gkdnavi.WebviewActivity" android:screenOrientation="portrait"/>
+        <activity android:label="@string/title_activity_share_layout" android:name="com.boshi.gkdnavi.ShareLayoutActivity" android:screenOrientation="landscape" android:theme="@style/AlertDialog.AppCompat"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.boshi.gkdnavi.VideoPreviewActivity" android:screenOrientation="portrait" android:theme="@style/BSDZ_AppFullScreenTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.boshi.gkdnavi.PanoVideoPreviewActivity" android:screenOrientation="portrait" android:theme="@style/BSDZ_AppFullScreenTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.gkdnavi.FileGridNewActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.boshi.gkdnavi.UserAgreementActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="singleTask" android:name="com.boshi.camera.novatek.preview.NovatekPreviewActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.novatek.settting.NovatekSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.novatek.settting.subsetting.NovatekPasswordSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.novatek.settting.subsetting.NovatekSubSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.novatek.filemanager.remote.NovatekVideoFileActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.novatek.filemanager.remote.NovatekPhotoFileActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.boshi.camera.novatek.settting.NovatekWifiNameActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="singleTask" android:name="com.boshi.camera.mstar.preview.MstarPreviewActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.mstar.setting.MstarSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.mstar.setting.subsetting.MstarSubSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.mstar.setting.subsetting.MstarPasswordSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.mstar.filemanager.MstarFileVideoActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.mstar.filemanager.MstarFilePhotoActivity" android:screenOrientation="portrait"/>
+        <service android:name="com.jieli.running2.ui.service.CommunicationService"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="singleTask" android:name="com.jieli.running2.ui.activity.JieliPreviewActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.jieli.running2.ui.activity.JieliSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.jieli.running2.ui.activity.JieliWifiNameActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.jieli.running2.ui.activity.DevicePhotoQualityActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.jieli.running2.ui.activity.JieliVideoLoopSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.jieli.running2.ui.activity.JieliTimeLapselFrameRateSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.jieli.running2.ui.activity.JieliGsensorLevelSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.jieli.running2.ui.activity.JieliTimeLapselSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.jieli.running2.ui.activity.RecordQualityActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.jieli.running2.ui.activity.JieliPasswordSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.jieli.running2.ui.activity.JieliPhotoFileActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.jieli.running2.ui.activity.JieliVideoFileActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:launchMode="singleTop" android:name="com.boshi.camera.yizhi.preview.YizhiPreviewActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.yizhi.filemanager.YizhiPhotoFileActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.yizhi.filemanager.YizhiVideoFileActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.yizhi.setting.YizhiSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.yizhi.setting.subsetting.YizhiPasswordSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.yizhi.setting.subsetting.YizhiSubSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.mstar.setting.subsetting.MstarWifiNameSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.DeviceUpgradeActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.gkdnavi.question.ReportTypeActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.gkdnavi.question.ReportQuestionActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:launchMode="singleTask" android:name="com.boshi.camera.hisi.preview.HisiPreViewActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|screenLayout|screenSize" android:exported="true" android:name="com.boshi.camera.hisi.setting.HisiSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|screenLayout|screenSize" android:exported="true" android:name="com.boshi.camera.hisi.setting.subsetting.HisiWifiInfoActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|screenLayout|screenSize" android:exported="true" android:name="com.boshi.camera.hisi.file.HisiFileActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|screenLayout|screenSize" android:exported="true" android:name="com.boshi.camera.hisi.setting.subsetting.HisiSubSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="singleTask" android:name="com.boshi.camera.lingtong.preview.GPPreviewActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.lingtong.setting.GpNewCameraSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.lingtong.setting.GpCameraSubSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.lingtong.filemanager.GPVideoFileActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.lingtong.filemanager.GPPhotoFileActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.lingtong.GpWifiPasswordActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:name="com.boshi.camera.lingtong.GpWifissidActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="generalplus.com.GPCamDemo.FileViewController" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:launchMode="singleTop" android:name="com.eryanet.ite.EYPermissionActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:name="com.eryanet.ite.MainActivity"/>
+        <activity android:exported="true" android:name="com.eryanet.ite.navi.activity.IntroductionActivity"/>
+        <activity android:exported="true" android:name="com.eryanet.ite.navi.activity.MapChooseActivity"/>
+        <activity android:exported="true" android:name="com.eryanet.ite.navi.activity.MoreNearbyActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:name="com.eryanet.ite.mine.activity.LoginActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.eryanet.ite.mine.activity.CheckNumActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="locale|keyboardHidden|orientation|screenSize|layoutDirection" android:exported="true" android:name="com.eryanet.ite.navi.activity.NaviMainActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="locale|keyboardHidden|orientation|screenSize|layoutDirection" android:exported="true" android:launchMode="singleTop" android:name="com.eryanet.ite.navi.activity.NaviPossibleActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="locale|keyboardHidden|orientation|screenSize|layoutDirection" android:exported="true" android:launchMode="singleTop" android:name="com.eryanet.ite.navi.activity.NearbyMainActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="locale|keyboardHidden|orientation|screenSize|layoutDirection" android:exported="true" android:launchMode="singleTop" android:name="com.eryanet.ite.navi.activity.PicGridShowActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="locale|keyboardHidden|orientation|screenSize|layoutDirection" android:exported="true" android:launchMode="singleTop" android:name="com.eryanet.ite.navi.activity.PicViewPagerActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="locale|keyboardHidden|orientation|screenSize|layoutDirection" android:exported="true" android:launchMode="singleTop" android:name="com.eryanet.ite.navi.activity.RoutechooseActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="locale|keyboardHidden|orientation|screenSize|layoutDirection" android:exported="true" android:launchMode="singleTop" android:name="com.eryanet.ite.navi.activity.SearchActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="locale|keyboardHidden|orientation|screenSize|layoutDirection" android:exported="true" android:launchMode="singleTop" android:name="com.eryanet.ite.navi.activity.SetAddressDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="locale|keyboardHidden|orientation|screenSize|layoutDirection" android:exported="true" android:launchMode="singleTop" android:name="com.eryanet.ite.navi.activity.SetHomeAndcompanyActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="locale|keyboardHidden|orientation|screenSize|layoutDirection" android:exported="true" android:launchMode="singleTop" android:name="com.eryanet.ite.navi.activity.TripPlanActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:name="com.eryanet.ite.WakeUpActivity" android:theme="@style/translucent"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:launchMode="singleTask" android:name="com.eryanet.ite.Main2Activity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:name="com.eryanet.ite.mine.activity.SettingActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:name="com.eryanet.ite.mine.activity.LabActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:name="com.eryanet.ite.mine.activity.AppAddActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:name="com.eryanet.ite.mine.activity.PhoneAppActivity" android:screenOrientation="portrait"/>
+        <service android:exported="true" android:name="com.eryanet.ite.BlueService"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:name="com.eryanet.ite.link.ModifyCarNameActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:name="com.eryanet.ite.navi.activity.GPSGuideActivity"/>
+        <provider android:authorities="com.qianjiang.ranyoumotorcycle.clipimg.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.eryanet.ite.mine.bean.MyProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/clipimage_paths"/>
+        </provider>
+        <service android:exported="true" android:name="com.eryanet.ite.wifi.WifiServer"/>
+        <service android:exported="true" android:name="com.eryanet.ite.service.NewVoiceService"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.mdd.motoropensdk.receive.AuthActivity" android:theme="@android:style/Theme.Translucent"/>
+        <activity android:exported="true" android:launchMode="singleTop" android:name="com.example.mylibrary.ui.RecorderActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:name="com.example.mylibrary.ui.download.DownloadActivity"/>
+        <activity android:exported="true" android:name="com.example.mylibrary.ui.file.details.ImagePreviewRecorderActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:name="com.example.mylibrary.ui.details.DetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:name="com.example.mylibrary.ui.file.details.FileDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:name="com.example.mylibrary.ui.file.FileActivity"/>
+        <activity android:exported="true" android:name="com.example.mylibrary.ui.setting.RecorderSettingActivity"/>
+        <receiver android:exported="true" android:name="com.example.mylibrary.base.listener.WifiStateReceiver">
+            <intent-filter>
+                <action android:name="android.net.wifi.WIFI_STATE_CHANGED"/>
+                <action android:name="android.net.wifi.STATE_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="android.max_aspect" android:value="2.4"/>
+        <meta-data android:name="com.qianjiang.baselib.utils.GlideConfig.OkHttpAppGlideModule" android:value="AppGlideModule"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.huantansheng.easyphotos.ui.EasyPhotosActivity" android:screenOrientation="portrait" android:theme="@style/EasyPhotosTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.huantansheng.easyphotos.ui.PreviewActivity" android:screenOrientation="portrait" android:theme="@style/EasyPhotosFullscreenTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.huantansheng.easyphotos.ui.PuzzleActivity" android:screenOrientation="portrait" android:theme="@style/EasyPhotosTheme" android:windowSoftInputMode="adjustPan"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.huantansheng.easyphotos.ui.PuzzleSelectorActivity" android:screenOrientation="portrait" android:theme="@style/EasyPhotosTheme"/>
+        <activity android:name="com.lxj.xpopup.util.XPermission$PermissionActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:name="com.ximalaya.ting.android.opensdk.auth.component.XmlyBrowserComponent" android:windowSoftInputMode="adjustResize"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="true" android:launchMode="singleTask" android:name="net.easyconn.carman.system.Login360AccountActivity" android:theme="@android:style/Theme.NoTitleBar"/>
+        <activity android:exported="true" android:name="net.easyconn.carman.view.BrowserWebViewActivity" android:screenOrientation="portrait"/>
+        <service android:enabled="true" android:exported="true" android:name="net.easyconn.carman.NotificationService" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService"/>
+            </intent-filter>
+        </service>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="mediaProjection" android:name="net.easyconn.carman.TrueMirrorService"/>
+        <activity android:exported="true" android:name="net.easyconn.carman.system.EcDebugActivity" android:screenOrientation="portrait"/>
+        <service android:exported="false" android:name="net.easyconn.carman.phone.ContactIntentService"/>
+        <service android:exported="false" android:name="net.easyconn.carman.common.UpdateApkService"/>
+        <service android:enabled="true" android:exported="true" android:name="net.easyconn.carman.common.SendService" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService"/>
+            </intent-filter>
+            <meta-data android:name="android.accessibilityservice" android:resource="@xml/accessibility"/>
+        </service>
+        <service android:enabled="true" android:exported="true" android:name="net.easyconn.carman.im.ImService"/>
+        <service android:exported="false" android:name="net.easyconn.carman.ecsocksserver.SocksService" android:process=":socks"/>
+        <activity android:configChanges="keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="true" android:launchMode="singleTask" android:name="net.easyconn.carman.PermissionRequestActivity" android:theme="@style/EasyConnTransparent"/>
+        <activity android:name="com.helper.utils.PermissionUtils$PermissionActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <provider android:authorities="com.qianjiang.ranyoumotorcycle.utilcode.provider" android:exported="false" android:grantUriPermissions="true" android:name="com.helper.utils.UtilsFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/util_code_provider_paths"/>
+        </provider>
+        <service android:exported="false" android:name="com.helper.utils.MessengerUtils$ServerService">
+            <intent-filter>
+                <action android:name="com.qianjiang.ranyoumotorcycle.messenger"/>
+            </intent-filter>
+        </service>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.motor.utillibrary.util.UtilsTransActivity4MainProcess" android:theme="@style/ActivityTranslucent" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:multiprocess="true" android:name="com.motor.utillibrary.util.UtilsTransActivity" android:theme="@style/ActivityTranslucent" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <provider android:authorities="com.qianjiang.ranyoumotorcycle.utilcode.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.motor.utillibrary.util.UtilsFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/util_code_provider_paths"/>
+        </provider>
+        <service android:exported="false" android:name="util.MessengerUtils$ServerService">
+            <intent-filter>
+                <action android:name="com.qianjiang.ranyoumotorcycle.messenger"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:name="net.easyconn.carman.sdk.DataService" android:permission="easyconn.sdk.permission.DATA_SERVICE" android:protectionLevel="dangerous">
+            <intent-filter>
+                <action android:name="net.easyconn.carman.aidl.remote"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </service>
+        <service android:exported="true" android:foregroundServiceType="connectedDevice" android:name="net.easyconn.carman.sdk_communication.PXCKeepAliveService" android:stopWithTask="true"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="net.easyconn.carman.BackgroundStartActivity" android:theme="@style/BackgroundNoTitleBar"/>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="microphone" android:name="net.easyconn.carman.group.intercom.TencentInterService" android:stopWithTask="true"/>
+        <service android:enabled="false" android:exported="false" android:name="androidx.camera.core.impl.MetadataHolderService">
+            <meta-data android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER" android:value="androidx.camera.camera2.Camera2Config$DefaultProvider"/>
+        </service>
+        <activity android:name="com.github.dfqin.grantor.PermissionActivity" android:theme="@style/GrantorNoDisplay"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:name="com.blankj.utilcode.util.UtilsTransActivity4MainProcess" android:theme="@style/ActivityTranslucent" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="false" android:multiprocess="true" android:name="com.blankj.utilcode.util.UtilsTransActivity" android:theme="@style/ActivityTranslucent" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <provider android:authorities="com.qianjiang.ranyoumotorcycle.utilcode.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.blankj.utilcode.util.UtilsFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/util_code_provider_paths"/>
+        </provider>
+        <service android:exported="false" android:name="com.blankj.utilcode.util.MessengerUtils$ServerService">
+            <intent-filter>
+                <action android:name="com.qianjiang.ranyoumotorcycle.messenger"/>
+            </intent-filter>
+        </service>
+        <meta-data android:name="com.bumptech.glide.integration.okhttp3.OkHttpGlideModule" android:value="GlideModule"/>
+        <provider android:authorities="com.qianjiang.ranyoumotorcycle.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.work.WorkManagerInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_OKAY"/>
+                <action android:name="android.intent.action.BATTERY_LOW"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+                <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver">
+            <intent-filter>
+                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="true" android:foregroundServiceType="connectedDevice" android:name="net.easyconn.carman.bluetooth.BleService">
+            <intent-filter>
+                <action android:name="net.easyconn.carman_action_carman_service_ble_phone"/>
+            </intent-filter>
+        </service>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <meta-data android:name="OPPOPUSH_APPKEY" android:value="OP_07dc3465a13a42448c7b7749b32cc1f2"/>
+        <meta-data android:name="OPPOPUSH_APPSECRET" android:value="OP_1f08d795e85f45229c40c2895c419768"/>
+        <meta-data android:name="sdkVersion" android:value="3503"/>
+        <service android:exported="false" android:name="no.nordicsemi.android.support.v18.scanner.ScannerService"/>
+        <receiver android:exported="true" android:name="no.nordicsemi.android.support.v18.scanner.PendingIntentReceiver">
+            <intent-filter>
+                <action android:name="no.nordicsemi.android.support.v18.ACTION_FOUND"/>
+            </intent-filter>
+        </receiver>
+        <service android:name="com.liulishuo.filedownloader.services.FileDownloadService$SeparateProcessService" android:process=":filedownloader"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:launchMode="singleTask" android:name="cn.jiguang.share.android.ui.JiguangShellActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme.Translucent.NoTitleBar" android:windowSoftInputMode="stateHidden|adjustResize">
+            <intent-filter>
+                <data android:scheme="tencent101889063"/>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="JPUSH_CHANNEL" android:value="developer-default"/>
+        <meta-data android:name="JPUSH_APPKEY" android:value="67c50478824b6735e85cf895"/>
+        <meta-data android:name="JCORE_VT" android:value="r5500"/>
+        <meta-data android:name="JCORE_MD5" android:value="1:550:7ef9ee88:296:r:"/>
+        <provider android:authorities="com.qianjiang.ranyoumotorcycle.autosize-init-provider" android:exported="false" android:multiprocess="true" android:name="me.jessyan.autosize.InitProvider"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="com.alipay.sdk.app.H5PayActivity" android:theme="@android:style/Theme.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="com.alipay.sdk.app.H5AuthActivity" android:theme="@android:style/Theme.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="true" android:launchMode="singleInstance" android:name="com.alipay.sdk.app.PayResultActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="true" android:launchMode="singleTask" android:name="com.alipay.sdk.app.AlipayResultActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="com.alipay.sdk.app.H5OpenAuthActivity" android:screenOrientation="behind" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="com.alipay.sdk.app.APayEntranceActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <meta-data android:name="huawei_module_scankit_local" android:value="21500301"/>
+        <meta-data android:name="huawei_module_scankit_sdk_version" android:value="scanplus:2.15.0.301"/>
+        <meta-data android:name="com.huawei.hms.client.service.name:scanplus" android:value="scanplus:2.15.0.301"/>
+        <meta-data android:name="com.huawei.hms.min_api_level:scanplus:huawei_module_scankit" android:value="1"/>
+        <meta-data android:name="com.huawei.hms.min_api_level:scanplus:hmscore" android:value="1"/>
+        <meta-data android:name="GETUI_APPID" android:value="9pKZghEx0Z8ZHyvq5Bk7i"/>
+        <meta-data android:name="GT_INSTALL_CHANNEL" android:value="android"/>
+        <meta-data android:name="ZX_CHANNEL_ID" android:value="C01-GEztJH0JLdBC"/>
+        <meta-data android:name="ZX_APPID_GETUI" android:value="913e6a50-c3b6-4989-8ac6-1ecb53649be3"/>
+        <service android:exported="false" android:label="NotificationCenter" android:name="com.igexin.sdk.PushService" android:process=":pushservice"/>
+        <service android:exported="true" android:name="com.igexin.sdk.GTIntentService"/>
+        <service android:exported="true" android:name="com.igexin.sdk.GService" android:process=":pushservice">
+            <intent-filter>
+                <action android:name="com.getui.sdk.action"/>
+            </intent-filter>
+        </service>
+        <activity android:exported="true" android:name="com.igexin.sdk.GetuiActivity" android:process=":pushservice" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <intent-filter>
+                <action android:name="com.getui.sdk.action"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:name="com.igexin.sdk.PopupActivity" android:process=":pushservice" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <meta-data android:name="GTSDK_VERSION" android:value="3.3.7.0"/>
+        <service android:exported="false" android:name="com.getui.gtc.GtcService">
+            <intent-filter>
+                <action android:name="com.getui.gtc.sdk.service.action"/>
+            </intent-filter>
+        </service>
+        <provider android:authorities="com.qianjiang.ranyoumotorcycle.getui.gtc.provider" android:exported="false" android:name="com.getui.gtc.base.GtcProvider"/>
+        <meta-data android:name="com.huawei.hms.client.appid" android:value="105243901"/>
+        <meta-data android:name="MIPUSH_SDK_ONE_PUSH" android:value="true"/>
+        <meta-data android:name="OP_CHANNEL_GROUP" android:value="true"/>
+        <meta-data android:name="MIPUSH_SDK_VERSION_CODE" android:value="70124"/>
+        <meta-data android:name="MIPUSH_SDK_VERSION_NAME" android:value="7_12_4-C"/>
+        <meta-data android:name="MIPUSH_APPID" android:value="XM_2882303761520125884"/>
+        <meta-data android:name="MIPUSH_APPKEY" android:value="XM_5382012543884"/>
+        <service android:exported="true" android:name="com.xiaomi.push.service.UploadLogSDKService" android:permission="miui.permission.USE_INTERNAL_GENERAL_API" android:process=":uploadLogProcess">
+            <intent-filter>
+                <action android:name="com.xiaomi.push.UPLOAD_LOG_SDK_SERVICE"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </service>
+        <provider android:authorities="com.qianjiang.ranyoumotorcycle.push.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.xiaomi.push.service.logupload.LogUploadFileProvider"/>
+        <activity android:enabled="true" android:excludeFromRecents="true" android:exported="true" android:launchMode="singleInstance" android:name="com.xiaomi.mipush.sdk.NotificationClickedActivity" android:permission="com.xiaomi.xmsf.permission.MIPUSH_RECEIVE" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <meta-data android:name="supportStyle" android:value="scene|voip"/>
+        </activity>
+        <meta-data android:name="api_key" android:value="99eba516d4336784e12c0fd8dad8194b"/>
+        <meta-data android:name="app_id" android:value="105532464"/>
+        <meta-data android:name="sdk_version_vivo" android:value="506"/>
+        <meta-data android:name="local_iv" android:value="MzMsMzQsMzUsMzYsMzcsMzgsMzksNDAsNDEsMzIsMzgsMzcsMzYsMzUsMzQsMzMsI0AzNCwzMiwzMywzNywzMywzNCwzMiwzMywzMywzMywzNCw0MSwzNSwzNSwzMiwzMiwjQDMzLDM0LDM1LDM2LDM3LDM4LDM5LDQwLDQxLDMyLDM4LDM3LDMzLDM1LDM0LDMzLCNAMzQsMzIsMzMsMzcsMzMsMzQsMzIsMzMsMzMsMzMsMzQsNDEsMzUsMzIsMzIsMzI"/>
+        <meta-data android:name="com.vivo.push.support_monitor" android:value="1"/>
+        <meta-data android:name="com.hihonor.push.app_id" android:value="104408389"/>
+        <receiver android:directBootAware="true" android:exported="true" android:name="com.huawei.hms.support.api.push.PushMsgReceiver" android:permission="com.qianjiang.ranyoumotorcycle.permission.PROCESS_PUSH_MSG">
+            <intent-filter>
+                <action android:name="com.huawei.intent.action.PUSH_DELAY_NOTIFY"/>
+                <action android:name="com.huawei.intent.action.PUSH"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="true" android:exported="true" android:name="com.huawei.hms.support.api.push.PushReceiver" android:permission="com.qianjiang.ranyoumotorcycle.permission.PROCESS_PUSH_MSG">
+            <intent-filter>
+                <action android:name="com.huawei.android.push.intent.REGISTRATION"/>
+                <action android:name="com.huawei.android.push.intent.RECEIVE"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="true" android:enabled="true" android:exported="true" android:name="com.huawei.hms.support.api.push.service.HmsMsgService" android:process=":pushservice">
+            <intent-filter>
+                <action android:name="com.huawei.push.msg.NOTIFY_MSG"/>
+                <action android:name="com.huawei.push.msg.PASSBY_MSG"/>
+            </intent-filter>
+        </service>
+        <provider android:authorities="com.qianjiang.ranyoumotorcycle.huawei.push.provider" android:exported="true" android:name="com.huawei.hms.support.api.push.PushProvider" android:readPermission="com.qianjiang.ranyoumotorcycle.permission.PUSH_PROVIDER" android:writePermission="com.qianjiang.ranyoumotorcycle.permission.PUSH_WRITE_PROVIDER"/>
+        <meta-data android:name="com.huawei.hms.client.service.name:push" android:value="push:6.12.0.300"/>
+        <meta-data android:name="com.huawei.hms.min_api_level:push:push" android:value="1"/>
+        <activity android:exported="false" android:name="com.huawei.hms.support.api.push.TransActivity"/>
+        <meta-data android:name="com.hihonor.push.sdk_version" android:value="7.0.61.303"/>
+        <provider android:authorities="com.qianjiang.ranyoumotorcycle.MLInitializerProvider" android:exported="false" android:name="com.huawei.hms.mlsdk.common.provider.MLInitializerProvider"/>
+        <meta-data android:name="networkservice_netdiag" android:value="com.huawei.hms.network.netdiag.NetDiagnosisService"/>
+        <meta-data android:name="com.huawei.hms.min_api_level:null:huawei_module_quic_pro" android:value="-1"/>
+        <meta-data android:name="com.huawei.hms.min_api_level:null:huawei_module_quic" android:value="-1"/>
+        <meta-data android:name="networkservice_config" android:value="com.huawei.hms.network.conf.api.ConfigService"/>
+        <meta-data android:name="networkservice_dns" android:value="com.huawei.hms.network.dns.DNSService"/>
+        <provider android:authorities="com.qianjiang.ranyoumotorcycle.aaidinitprovider" android:exported="false" android:initOrder="500" android:name="com.huawei.hms.aaid.InitProvider"/>
+        <meta-data android:name="com.huawei.hms.client.service.name:opendevice" android:value="opendevice:6.12.0.300"/>
+        <meta-data android:name="com.huawei.hms.min_api_level:opendevice:push" android:value="1"/>
+        <meta-data android:name="com.huawei.hms.client.service.name:base" android:value="base:6.11.0.302"/>
+        <meta-data android:name="com.huawei.hms.min_api_level:base:hmscore" android:value="1"/>
+        <meta-data android:name="availableLoaded" android:value="yes"/>
+        <meta-data android:name="com.huawei.hms.client.service.name:network-api" android:value="network-api:8.0.1.316"/>
+        <meta-data android:name="com.huawei.hms.client.service.name:dynamic-api" android:value="dynamic-api:1.0.25.300"/>
+        <meta-data android:name="com.huawei.hms.min_api_level:dynamic-api:huawei_module_dynamicloader" android:value="11"/>
+        <provider android:authorities="com.qianjiang.ranyoumotorcycle.AGCInitializeProvider" android:exported="false" android:name="com.huawei.agconnect.core.provider.AGConnectInitializeProvider"/>
+        <service android:exported="false" android:name="com.huawei.agconnect.core.ServiceDiscovery"/>
+        <meta-data android:name="networkservice_ai" android:value="com.huawei.hms.network.ai.AIPolicyService"/>
+        <activity android:configChanges="locale|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|layoutDirection|fontScale" android:excludeFromRecents="true" android:exported="false" android:hardwareAccelerated="true" android:name="com.huawei.hms.activity.BridgeActivity" android:screenOrientation="behind" android:theme="@style/Base_Translucent">
+            <meta-data android:name="hwc-theme" android:value="androidhwext:style/Theme.Emui.Translucent"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.huawei.hms.activity.EnableServiceActivity"/>
+    </application>
+</manifest>

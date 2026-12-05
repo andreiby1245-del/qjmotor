@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ac_topic_detail_backGround" android:layout_width="match_parent" android:layout_height="282.0dp" android:src="@drawable/ic_personal_home" android:scaleType="centerCrop" />
+    <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="253.0dp" app:bgColor="@color/page_bg_white" app:cornerRadius="0.0dp" app:cornerType="rounderTopAll">
+        <TextView android:textSize="20.0sp" android:textColor="@color/font_bold" android:id="@id/ac_topic_detail_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" android:paddingHorizontal="@dimen/common_marginHorizontal" />
+        <TextView android:textColor="@color/font_regular" android:id="@id/ac_topic_detail_content" android:layout_marginTop="8.0dp" android:lineSpacingMultiplier="1.2" android:paddingHorizontal="@dimen/common_marginHorizontal" style="@style/font_color_light" />
+        <TextView android:id="@id/ac_topic_detail_hot" android:layout_marginTop="8.0dp" android:layout_marginBottom="@dimen/common_marginVertical" android:paddingHorizontal="@dimen/common_marginHorizontal" style="@style/font_color_medium" />
+        <include layout="@layout/com_line_margin" />
+        <net.lucode.hackware.magicindicator.MagicIndicator android:id="@id/ac_topic_detail_tab" android:layout_width="match_parent" android:layout_height="44.0dp" />
+    </com.qianjiang.baselib.customview.CustomLinearLayout>
+</RelativeLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qianjiang.baselib.customview.SwipeMenuLayout android:id="@id/swipe_layout" android:layout_width="match_parent" android:layout_height="80.0dp" android:layout_marginTop="12.0dp" android:layout_marginHorizontal="12.0dp" app:isClickMenuAndClose="false" app:isEnableLeftMenu="false" app:isEnableSwipe="true" app:isOpenChoke="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.baselib.customview.CustomRelativeLayout android:id="@id/item_msg_fans_rl" android:layout_width="match_parent" android:layout_height="match_parent" app:bgColor="@color/region_bg_gray" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+        <ImageView android:id="@id/item_msg_fans_head" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/icon_head_default" android:scaleType="centerCrop" android:layout_centerVertical="true" android:layout_marginStart="@dimen/common_marginHorizontal" />
+        <TextView android:ellipsize="end" android:id="@id/item_msg_fans_name" android:layout_width="match_parent" android:singleLine="true" android:layout_alignTop="@id/item_msg_fans_head" android:layout_marginStart="@dimen/dp_12" android:layout_toEndOf="@id/item_msg_fans_head" style="@style/font_color_bold_big" />
+        <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_light" android:id="@id/item_msg_fans_state" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/item_msg_fans_name" android:layout_alignStart="@id/item_msg_fans_name" />
+    </com.qianjiang.baselib.customview.CustomRelativeLayout>
+    <com.qianjiang.baselib.customview.CustomTextView android:textColor="@color/always_white" android:gravity="center" android:id="@id/menu_delete" android:background="@color/_d7000f" android:layout_width="62.0dp" android:layout_height="match_parent" android:text="删除" android:layout_marginStart="12.0dp" app:bgColor="@color/_d7000f" app:cornerRadius="12.0dp" app:cornerType="rounderAll" />
+</com.qianjiang.baselib.customview.SwipeMenuLayout>

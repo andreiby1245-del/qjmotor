@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.easyconn.carman.navi.driver.view.child.NearbyItemContainer android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/list_view_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_icon" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_marginStart="20.0dp" />
+    <TextView android:textSize="@dimen/x60" android:gravity="center_vertical" android:id="@id/tv_description" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="20.0dp" />
+</net.easyconn.carman.navi.driver.view.child.NearbyItemContainer>

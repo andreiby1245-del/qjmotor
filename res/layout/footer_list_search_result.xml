@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/showList" android:layout_width="match_parent" android:layout_height="60.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/gray_mainBg" android:layout_width="match_parent" android:layout_height="1.0dp" />
+    <LinearLayout android:gravity="center" android:id="@id/firstLoadLinear" android:padding="20.0dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:id="@id/firstLoadTV" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="点击查看全部--条结果" />
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/arrow_down" android:layout_marginStart="5.0dp" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:id="@id/loadingLinear" android:padding="20.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ProgressBar android:layout_width="20.0dp" android:layout_height="20.0dp" android:indeterminateDrawable="@anim/loading" />
+        <TextView android:id="@id/loadingTV" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="加载中" android:layout_marginStart="5.0dp" />
+    </LinearLayout>
+    <TextView android:gravity="center" android:id="@id/noMoreText" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:text="到底了，没有更多结果了" />
+</RelativeLayout>

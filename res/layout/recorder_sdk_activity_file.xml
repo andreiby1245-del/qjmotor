@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_page" android:background="?recorderSdkBackgroundColor" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/ll_bottom" android:layout_alignParentTop="true">
+        <com.hjq.bar.TitleBar android:id="@id/tb_title_bar" android:background="?recorderSdkBackgroundColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_55" app:leftIcon="?recorderSdkIconLeft" app:leftIconHeight="@dimen/dp_24" app:leftIconWidth="@dimen/dp_24" app:lineVisible="false" app:rightTitle="" app:rightTitleColor="#1a1a1a" app:rightTitleSize="@dimen/sp_14" app:title="" app:titleColor="?recorderSdktitleColor" app:titleSize="@dimen/sp_16" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_top_title" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_xh" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextColor" android:id="@id/tv_xh" android:layout_width="wrap_content" android:layout_height="@dimen/dp_22" android:text="循环视频" />
+                <ImageView android:id="@id/img_xh" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_3" android:layout_marginTop="@dimen/dp_3" android:src="@drawable/recorder_sdk_parallelogram" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_zp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/sp_14" android:textColor="?recorderSdkFileTextFalseColor" android:id="@id/tv_zp" android:layout_width="wrap_content" android:layout_height="@dimen/dp_22" android:text="抓拍事件" />
+                <ImageView android:id="@id/img_zp" android:visibility="gone" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_3" android:layout_marginTop="@dimen/dp_3" android:src="@drawable/recorder_sdk_parallelogram" />
+            </LinearLayout>
+        </LinearLayout>
+        <TextView android:textSize="@dimen/sp_12" android:textColor="?recorderSdkFileTextFalseColor" android:gravity="center" android:id="@id/tv_top_tips" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_10" android:text="已下载文件会自动保存在本地相册" />
+        <com.scwang.smart.refresh.layout.SmartRefreshLayout android:id="@id/sr_refresh_tab" android:layout_width="match_parent" android:layout_height="match_parent" app:srlEnableLoadMoreWhenContentNotFull="false">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_tab" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <com.scwang.smart.refresh.footer.ClassicsFooter android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+        <com.scwang.smart.refresh.layout.SmartRefreshLayout android:id="@id/sr_refresh_pic" android:layout_width="match_parent" android:layout_height="match_parent" app:srlEnableLoadMoreWhenContentNotFull="false">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_tab_pic" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <com.scwang.smart.refresh.footer.ClassicsFooter android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_bottom" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:src="@drawable/recorder_sdk_icon_xz" />
+            <TextView android:textSize="@dimen/sp_14" android:textColor="@color/recorder_sdk_black40" android:gravity="center" android:layout_width="@dimen/dp_56" android:layout_height="@dimen/dp_22" android:layout_marginTop="@dimen/dp_8" android:text="下载" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:src="@drawable/recorder_sdk_icon_sc" />
+            <TextView android:textSize="@dimen/sp_14" android:textColor="@color/recorder_sdk_black40" android:gravity="center" android:layout_width="@dimen/dp_56" android:layout_height="@dimen/dp_22" android:layout_marginTop="@dimen/dp_8" android:text="删除" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

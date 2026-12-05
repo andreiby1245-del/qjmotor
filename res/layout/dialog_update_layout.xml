@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/v_root" android:background="@drawable/theme_phone_dialog_base_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/update_title" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height" android:text="@string/update_title" style="@style/prompt_dialog_title_font" />
+    <ImageView android:id="@id/update_cancel" android:background="@drawable/update_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    <View android:id="@id/update_seperator" android:background="@color/one_pixel_divider" android:layout_width="match_parent" android:layout_height="@dimen/x1" android:layout_below="@id/update_title" />
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_sure" android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height" android:layout_alignParentBottom="true">
+        <View android:id="@id/sure_sperator" android:background="@color/one_pixel_divider" android:layout_width="match_parent" android:layout_height="@dimen/x1" android:layout_below="@id/update_title" />
+        <TextView android:textSize="@dimen/text_size_normal" android:textColor="#1ea0ff" android:gravity="center" android:id="@id/update_enter" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/version_update" />
+    </LinearLayout>
+    <ScrollView android:id="@id/update_content_scrollview" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/ll_sure" android:layout_below="@id/update_seperator">
+        <TextView android:textSize="@dimen/text_size_small" android:textColor="@color/black_0_8" android:id="@id/update_content" android:paddingLeft="@dimen/x48" android:paddingTop="@dimen/x18" android:paddingRight="@dimen/x48" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </ScrollView>
+    <RelativeLayout android:id="@id/update_wifi_btn" android:paddingLeft="@dimen/y94" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/y30" android:layout_marginBottom="@dimen/y30" android:layout_below="@id/update_content_scrollview" android:layout_centerVertical="true">
+        <ImageView android:textSize="@dimen/x32" android:textColor="@color/white" android:id="@id/update_wifi_checkbox" android:layout_width="@dimen/x56" android:layout_height="@dimen/x56" android:layout_marginLeft="@dimen/y16" android:src="@drawable/statement_radio_unselect" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/theme_color" android:id="@id/update_wifi_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/y20" android:text="@string/auto_downoad_wifi" android:layout_toRightOf="@id/update_wifi_checkbox" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</RelativeLayout>

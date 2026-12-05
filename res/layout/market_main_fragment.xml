@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="@color/page_bg_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.baselib.customview.ViewPager2Container android:id="@id/fg_market_main_container" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/fg_market_main_viewPager" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" />
+    </com.qianjiang.baselib.customview.ViewPager2Container>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:id="@id/fg_market_main_head_bg" android:background="@color/transparent_moto" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <View android:id="@id/fg_market_main_head_cover" android:background="@drawable/shape_market_head_bg" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <View android:id="@id/fg_market_main_status_bar" android:layout_width="match_parent" android:layout_height="@dimen/status_bar_height" />
+            <LinearLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="48.0dp" android:paddingStart="@dimen/common_marginHorizontal_new">
+                <com.qianjiang.baselib.customview.CustomLinearLayout android:gravity="center_vertical" android:id="@id/ll_search" android:layout_width="0.0dp" android:layout_height="36.0dp" android:layout_weight="1.0" app:bgColor="@color/weight_bg_gray" app:cornerRadius="18.0dp" app:cornerType="rounderAll">
+                    <ImageView android:layout_gravity="center_vertical" android:id="@id/image_search" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_gray_search" android:layout_marginStart="@dimen/common_marginHorizontal" app:tint="@color/_99ffffff" />
+                    <com.qianjiang.baselib.customview.CusAdapterViewFlipper android:id="@id/flipper" android:layout_width="match_parent" android:layout_height="22.0dp" android:flipInterval="5000" android:autoStart="true" android:layout_marginStart="3.0dp" />
+                </com.qianjiang.baselib.customview.CustomLinearLayout>
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/fg_market_main_kefu" android:layout_width="wrap_content" android:layout_height="22.0dp" android:src="@drawable/ic_mall_kefu" android:scaleType="centerInside" android:layout_marginStart="@dimen/common_marginHorizontal" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/fg_market_main_cart" android:layout_width="wrap_content" android:layout_height="22.0dp" android:src="@drawable/ic_shopping_cart" android:scaleType="centerInside" android:layout_marginStart="@dimen/common_marginHorizontal" android:layout_marginEnd="@dimen/common_marginHorizontal" />
+            </LinearLayout>
+            <net.lucode.hackware.magicindicator.MagicIndicator android:id="@id/fg_market_main_tab" android:layout_width="match_parent" android:layout_height="44.0dp" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

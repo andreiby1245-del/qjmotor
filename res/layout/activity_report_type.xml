@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/bsdz_layout_include_head" />
+    <TextView android:textSize="15.0dp" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/select_question_type" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

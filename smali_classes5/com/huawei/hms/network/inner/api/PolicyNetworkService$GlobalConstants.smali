@@ -1,0 +1,130 @@
+.class public final Lcom/huawei/hms/network/inner/api/PolicyNetworkService$GlobalConstants;
+.super Ljava/lang/Object;
+.source ""
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/huawei/hms/network/inner/api/PolicyNetworkService;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "GlobalConstants"
+.end annotation
+
+
+# static fields
+.field public static final AB_ALLOWED_LIST:Ljava/lang/String; = "core_ab_allowed_list"
+
+.field public static final AB_EXPIRED_TIME:Ljava/lang/String; = "core_ab_expired_time"
+
+.field public static final CONFIG_EXPIRED_TIME:Ljava/lang/String; = "core_config_expired_time"
+
+.field public static final CONNECT_KEEP_ALIVE_DURATION:Ljava/lang/String; = "core_connect_keep_alive_duration"
+
+.field public static final CONNECT_POOL_SIZE:Ljava/lang/String; = "core_connect_pool_size"
+
+.field public static final DNS_RESULT_TTL:Ljava/lang/String; = "core_dns_result_ttl"
+
+.field public static final ENABLE_ALLLINK_DELAY_ANALYSIS:Ljava/lang/String; = "core_enable_alllink_delay_analysis"
+
+.field public static final ENABLE_DETECT_WITH_HTTP:Ljava/lang/String; = "core_enable_detect_with_http"
+
+.field public static final ENABLE_HTTPDNS:Ljava/lang/String; = "core_enable_httpdns"
+
+.field public static final ENABLE_IPV6:Ljava/lang/String; = "core_enable_ipv6"
+
+.field public static final ENABLE_PRIVACY_POLICY:Ljava/lang/String; = "core_enable_privacy_policy"
+
+.field public static final ENABLE_SITE_DETECT:Ljava/lang/String; = "core_enable_site_detect"
+
+.field public static final GLOBAL_CONSTANTS:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Ljava/lang/String;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public static final HA_TAG:Ljava/lang/String; = "core_ha_tag"
+
+.field public static final INDEPENDENT_CONFIGS:Ljava/lang/String; = "independent_configs"
+
+.field public static final PREFERRED:Ljava/lang/String; = "_preferred"
+
+.field public static final PROFILE_CONFIGS:Ljava/lang/String; = "profile_configs"
+
+.field public static final QUIC_REPORT_RATE:Ljava/lang/String; = "core_quic_report_rate"
+
+.field public static final REPORT_RATE:Ljava/lang/String; = "core_report_rate"
+
+.field public static final SITE_DETECT_THRESHOLD:Ljava/lang/String; = "core_site_detect_threshold"
+
+
+# direct methods
+.method public static constructor <clinit>()V
+    .locals 3
+
+    const/4 v0, 0x6
+
+    new-array v0, v0, [Ljava/lang/String;
+
+    const/4 v1, 0x0
+
+    const-string v2, "core_enable_httpdns"
+
+    aput-object v2, v0, v1
+
+    const/4 v1, 0x1
+
+    const-string v2, "core_dns_result_ttl"
+
+    aput-object v2, v0, v1
+
+    const/4 v1, 0x2
+
+    const-string v2, "core_enable_detect_with_http"
+
+    aput-object v2, v0, v1
+
+    const/4 v1, 0x3
+
+    const-string v2, "core_enable_ipv6_preferred"
+
+    aput-object v2, v0, v1
+
+    const/4 v1, 0x4
+
+    const-string v2, "core_enable_site_detect"
+
+    aput-object v2, v0, v1
+
+    const/4 v1, 0x5
+
+    const-string v2, "core_site_detect_threshold"
+
+    aput-object v2, v0, v1
+
+    invoke-static {v0}, Ljava/util/Arrays;->asList([Ljava/lang/Object;)Ljava/util/List;
+
+    move-result-object v0
+
+    invoke-static {v0}, Ljava/util/Collections;->unmodifiableList(Ljava/util/List;)Ljava/util/List;
+
+    move-result-object v0
+
+    sput-object v0, Lcom/huawei/hms/network/inner/api/PolicyNetworkService$GlobalConstants;->GLOBAL_CONSTANTS:Ljava/util/List;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

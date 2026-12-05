@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="group_error_code_.1">Sinkronisasi akun gagal. Harap masuk dan coba lagi</string>
+    <string name="group_error_code_.10">Jumlah grup telah mencapai batas, tidak ada lagi grup yang dapat dibuat</string>
+    <string name="group_error_code_.104">Gagal mendapatkan nama grup</string>
+    <string name="group_error_code_.106">Silakan masukkan kode sandi terlebih dahulu</string>
+    <string name="group_error_code_.107">format kode sandi salah</string>
+    <string name="group_error_code_.109">Kata sandi salah, silakan masukkan kembali</string>
+    <string name="group_error_code_.11">Jumlah anggota grup telah mencapai batas dan tidak dapat bergabung</string>
+    <string name="group_error_code_.17">parameter hilang</string>
+    <string name="group_error_code_.18">Parameter salah</string>
+    <string name="group_error_code_.2">Sinkronisasi akun gagal. Harap masuk dan coba lagi</string>
+    <string name="group_error_code_.208">Sinkronisasi akun gagal. Harap masuk dan coba lagi</string>
+    <string name="group_error_code_.300">Server sedang sibuk, silakan coba lagi nanti</string>
+    <string name="group_error_code_.301">Pengecualian koneksi server silakan coba lagi nanti</string>
+    <string name="group_error_code_.32">Gagal mendapatkan tujuan grup, silakan coba lagi</string>
+    <string name="group_error_code_.33">Gagal mendapatkan tujuan grup, silakan coba lagi</string>
+    <string name="group_error_code_.5">Grup ini tidak ada, silakan cari lagi</string>
+    <string name="group_error_code_.65">Gagal mendapatkan tujuan grup, silakan coba lagi</string>
+    <string name="group_error_code_.8">Saat ini tidak di ruangan ini</string>
+    <string name="group_error_code_.999">kesalahan server internal silakan coba lagi nanti</string>
+    <string name="group_error_code_1015">Informasi akun telah kedaluwarsa</string>
+</resources>

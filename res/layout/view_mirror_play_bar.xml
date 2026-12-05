@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/view_root_mirror_play_bar" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/img_playtool_cover" android:layout_width="@dimen/L_t" android:layout_height="@dimen/L_t" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" />
+    <ImageView android:id="@id/view_progress" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/img_playtool_cover" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guide_h_2" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.50121653" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="0.0dp" android:layout_height="match_parent" app:layout_constraintEnd_toEndOf="@id/guide_h_2" app:layout_constraintStart_toEndOf="@id/img_playtool_cover">
+        <FrameLayout android:id="@id/fl_playtool_pre" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center" android:id="@id/img_playtool_pre" android:layout_width="40.0dp" android:layout_height="40.0dp" android:scaleType="centerInside" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/fl_playtool_playpause" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center" android:id="@id/img_playtool_playpause" android:layout_width="40.0dp" android:layout_height="40.0dp" android:scaleType="centerInside" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/fl_playtool_next" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <ImageView android:layout_gravity="center" android:id="@id/img_playtool_next" android:layout_width="40.0dp" android:layout_height="40.0dp" android:scaleType="centerInside" />
+        </FrameLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/guide_h_2" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="@dimen/t_2" android:textColor="@color/c_t1" android:ellipsize="end" android:id="@id/tv_audio_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        <TextView android:textSize="@dimen/t_4" android:textColor="@color/c_t2" android:ellipsize="end" android:id="@id/tv_audio_author" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:maxLines="1" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

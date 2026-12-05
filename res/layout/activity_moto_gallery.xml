@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/com_black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="?actionBarSize">
+        <ImageView android:id="@id/ac_moto_gallery_return" android:layout_width="50.0dp" android:layout_height="match_parent" android:src="@drawable/ic_title_back_white" android:scaleType="centerInside" android:layout_centerVertical="true" />
+        <TextView android:textColor="@color/com_white" android:id="@id/ac_moto_gallery_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/ac_moto_gallery_vp" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <TextView android:textColor="@color/com_white" android:id="@id/ac_moto_gallery_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="100.0dp" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</LinearLayout>

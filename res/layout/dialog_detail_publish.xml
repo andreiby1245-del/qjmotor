@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="92.0dp">
+        <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="horizontal" android:id="@id/ll_dynamic" android:layout_width="0.0dp" android:layout_height="92.0dp" android:layout_weight="1.0" android:layout_marginStart="@dimen/common_marginHorizontal" app:bgColor="@color/dialog_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+            <TextView android:textStyle="bold" android:textColor="@color/font_bold" android:gravity="center" android:layout_gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="发动态" android:drawableTop="@drawable/ic_dialog_publish_dynamic" android:drawablePadding="4.0dp" />
+        </com.qianjiang.baselib.customview.CustomLinearLayout>
+        <com.qianjiang.baselib.customview.CustomRelativeLayout android:id="@id/ll_article" android:layout_width="0.0dp" android:layout_height="92.0dp" android:layout_weight="1.0" android:layout_marginStart="8.0dp" android:layout_marginEnd="@dimen/common_marginHorizontal" app:bgColor="@color/dialog_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+            <TextView android:textStyle="bold" android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="写文章" android:drawableTop="@drawable/ic_dialog_publish_article" android:layout_centerInParent="true" />
+        </com.qianjiang.baselib.customview.CustomRelativeLayout>
+    </LinearLayout>
+    <ImageView android:layout_gravity="end" android:id="@id/image_close" android:layout_width="52.0dp" android:layout_height="52.0dp" android:layout_marginTop="24.0dp" android:layout_marginBottom="60.0dp" android:src="@drawable/ic_dialog_publish_press" android:layout_marginEnd="@dimen/common_marginHorizontal" />
+</LinearLayout>

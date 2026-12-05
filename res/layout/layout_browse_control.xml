@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_close" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/theme_ivi_float_ic_exit" />
+    <ImageView android:id="@id/iv_back" android:layout_width="40.0dp" android:layout_height="40.0dp" android:src="@drawable/theme_ivi_float_ic_back" />
+</merge>

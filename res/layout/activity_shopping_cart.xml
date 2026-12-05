@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_gray" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_shopping_cart_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="购物车" />
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ac_shopping_cart_mall_ll" android:visibility="gone" android:layout_width="match_parent" android:layout_height="54.0dp">
+                <ImageView android:id="@id/ac_shopping_cart_mall_choose" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_unchoose_gray" android:scaleType="centerInside" android:layout_marginStart="8.0dp" />
+                <TextView android:textColor="@color/font_bold" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="商城实物" android:layout_marginStart="8.0dp" />
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/ac_shopping_cart_mall_recycler" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ac_shopping_cart_accessory_ll" android:visibility="gone" android:layout_width="match_parent" android:layout_height="54.0dp">
+                <ImageView android:id="@id/ac_shopping_cart_accessory_choose" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_unchoose_gray" android:scaleType="centerInside" android:layout_marginStart="8.0dp" />
+                <TextView android:textColor="@color/font_bold" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="到店安装" android:layout_marginStart="8.0dp" />
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/ac_shopping_cart_accessory_recycler" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" />
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ac_shopping_cart_empty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="220.0dp">
+                <ImageView android:layout_gravity="center" android:visibility="visible" android:layout_width="160.0dp" android:layout_height="160.0dp" android:src="@drawable/ic_cart_empty" />
+                <TextView android:textColor="@color/font_medium" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="购物车空空如也~" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ac_shopping_cart_settlement_ll" android:background="@color/region_bg_white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="60.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal">
+        <Button android:enabled="false" android:id="@id/ac_shopping_cart_settlement" android:layout_width="114.0dp" android:layout_height="40.0dp" android:text="结算" android:layout_centerVertical="true" android:layout_alignParentEnd="true" style="@style/form_btn" />
+        <LinearLayout android:id="@id/ac_shopping_cart_total_ll" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="26.0dp" android:layout_centerVertical="true" android:layout_toStartOf="@id/ac_shopping_cart_settlement" android:layout_alignParentStart="true">
+            <TextView android:textStyle="bold" android:gravity="center" android:layout_height="match_parent" android:text="合计" style="@style/font_color_bold" />
+            <TextView android:textSize="@dimen/font_max" android:textStyle="bold" android:textColor="@color/_d7000f" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/ac_shopping_cart_total_price" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginStart="2.0dp" />
+            <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_medium" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/ac_shopping_cart_total_num" android:background="@drawable/shape_border_a8abb3_radius_4" android:layout_width="wrap_content" android:layout_height="20.0dp" android:layout_marginStart="10.0dp" android:paddingHorizontal="4.0dp" app:drawableEndCompat="@drawable/ic_arrow_up_back_hint" app:drawableTint="@color/font_medium" />
+        </LinearLayout>
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ac_shopping_cart_delete_ll" android:visibility="gone" android:layout_width="match_parent" android:layout_height="60.0dp">
+        <ImageView android:id="@id/ac_shopping_cart_delete_choose" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_unchoose_gray" android:scaleType="centerInside" android:layout_marginStart="8.0dp" />
+        <TextView android:text="全选" android:layout_weight="1.0" style="@style/font_color_bold" />
+        <TextView android:textSize="@dimen/font_big" android:textColor="@color/always_white" android:gravity="center" android:id="@id/ac_shopping_cart_delete" android:background="@drawable/shape_soild_d7000f_radius_20" android:layout_width="114.0dp" android:layout_height="40.0dp" android:text="删除" android:layout_marginEnd="@dimen/common_marginHorizontal" />
+    </LinearLayout>
+</LinearLayout>

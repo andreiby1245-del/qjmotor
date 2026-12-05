@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/item_ishow_banner_image" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+    <ImageView android:id="@id/item_ishow_banner_play" android:layout_width="60.0dp" android:layout_height="60.0dp" android:src="@drawable/ic_ishow_play" android:layout_centerInParent="true" />
+    <com.airbnb.lottie.LottieAnimationView android:id="@id/item_ishow_banner_lottie" android:layout_width="16.0dp" android:layout_height="16.0dp" android:layout_marginTop="@dimen/common_marginVertical" android:layout_marginEnd="@dimen/common_marginHorizontal" android:layout_alignParentEnd="true" />
+</RelativeLayout>

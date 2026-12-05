@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_loading" android:background="@drawable/theme_ivi_common_loading_ic_cartoon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:contentDescription="@string/app_name" />
+            <TextView android:textSize="16.0dp" android:textColor="#fff" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/tv_loading_message" android:paddingLeft="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="加载中..." />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_loading_failure" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/general_icon_data_null" />
+            <TextView android:textSize="@dimen/font_size_40" android:textColor="#9b9b9b" android:id="@id/tv_failure_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x64" android:layout_marginBottom="@dimen/x80" android:text="@string/load_failure_please_check_network" />
+            <TextView android:textSize="@dimen/font_size_48" android:textColor="#9b9b9b" android:gravity="center" android:id="@id/tv_retry" android:background="@drawable/view_loading_retry_bg" android:layout_width="@dimen/x320" android:layout_height="@dimen/x160" android:text="@string/click_retry" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_loading_null" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/general_icon_data_null" />
+            <TextView android:textSize="@dimen/font_size_40" android:textColor="@color/white" android:id="@id/tv_null_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x64" android:layout_marginBottom="@dimen/x80" android:text="@string/data_is_null" />
+        </LinearLayout>
+    </RelativeLayout>
+</RelativeLayout>

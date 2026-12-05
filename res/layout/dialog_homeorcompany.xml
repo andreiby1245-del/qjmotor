@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="bottom" android:orientation="vertical" android:id="@id/m_dialog_list_layout" android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <LinearLayout android:orientation="vertical" android:background="@drawable/qd_shape_white_conner_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="10.0dp">
+        <View android:background="@color/gray_mainBg" android:layout_width="match_parent" android:layout_height="8.0dp" />
+        <RelativeLayout android:background="@color/gray_mainBg" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0sp" android:textColor="@color/navitextGrayBlack" android:gravity="center" android:id="@id/m_dialog_header_tv" android:layout_width="wrap_content" android:layout_height="20.0dp" android:text="取消" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <View android:background="@color/gray_mainBg" android:layout_width="match_parent" android:layout_height="8.0dp" />
+        <ListView android:id="@id/m_dialog_list_lv" android:layout_width="match_parent" android:layout_height="wrap_content" android:listSelector="@color/transport" android:divider="@color/gray_mainBg" android:dividerHeight="0.30000007dp" android:headerDividersEnabled="false" android:footerDividersEnabled="false" />
+    </LinearLayout>
+    <TextView android:textSize="16.0sp" android:textColor="@color/graytext" android:gravity="center" android:id="@id/m_dialog_qx_tv" android:background="@drawable/listdialog" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="10.0dp" android:text="取消" />
+    <TextView android:textSize="16.0sp" android:textColor="@color/graytext" android:gravity="center" android:id="@id/m_dialog_m_tv" android:background="@drawable/listdialog" android:padding="12.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginTop="10.0dp" android:layout_marginRight="15.0dp" android:text="确定" />
+    <View android:layout_width="match_parent" android:layout_height="10.0dp" />
+</LinearLayout>

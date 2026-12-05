@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:layout_marginTop="16.0dp" android:layout_marginRight="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/t_2" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tv_energy_strategy_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/background_energy_strategy_title" />
+    <TextView android:textSize="@dimen/t_2" android:textStyle="bold" android:textColor="@color/c_navy" android:id="@id/tv_energy_strategy_jump" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/click_to_jump" app:layout_constraintLeft_toRightOf="@id/tv_energy_strategy_title" />
+    <TextView android:textSize="@dimen/t_2" android:textColor="@color/white" android:id="@id/tv_energy_strategy_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/background_energy_strategy_text" app:layout_constraintTop_toBottomOf="@id/tv_energy_strategy_title" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="group_error_code_.1">סנכרון החשבון נכשל. אנא היכנס ונסה שוב</string>
+    <string name="group_error_code_.10">מספר הקבוצות הגיע למגבלה, לא ניתן ליצור קבוצות נוספות</string>
+    <string name="group_error_code_.104">קבלת שם הקבוצה נכשלה</string>
+    <string name="group_error_code_.106">אנא הזן תחילה את קוד הגישה</string>
+    <string name="group_error_code_.107">פורמט קוד הסיסמה שגוי</string>
+    <string name="group_error_code_.109">סיסמה שגויה, נא להזין מחדש</string>
+    <string name="group_error_code_.11">מספר חברי הקבוצה הגיע למגבלה ולא ניתן להצטרף אליהם</string>
+    <string name="group_error_code_.17">חסר פרמטר</string>
+    <string name="group_error_code_.18">הפרמטר שגוי</string>
+    <string name="group_error_code_.2">סנכרון החשבון נכשל. אנא היכנס ונסה שוב</string>
+    <string name="group_error_code_.208">סנכרון החשבון נכשל. אנא היכנס ונסה שוב</string>
+    <string name="group_error_code_.300">השרת תפוס, אנא נסה שוב מאוחר יותר</string>
+    <string name="group_error_code_.301">חריג חיבור שרת, אנא נסה שוב מאוחר יותר</string>
+    <string name="group_error_code_.32">השגת יעד הקבוצה נכשלה, אנא נסה שוב</string>
+    <string name="group_error_code_.33">השגת יעד הקבוצה נכשלה, אנא נסה שוב</string>
+    <string name="group_error_code_.5">קבוצה זו לא קיימת, אנא חפש שוב</string>
+    <string name="group_error_code_.65">השגת יעד הקבוצה נכשלה, אנא נסה שוב</string>
+    <string name="group_error_code_.8">לא בחדר הזה כרגע</string>
+    <string name="group_error_code_.999">שגיאת שרת פנימית, אנא נסה שוב מאוחר יותר</string>
+    <string name="group_error_code_1015">פג תוקף פרטי החשבון</string>
+</resources>

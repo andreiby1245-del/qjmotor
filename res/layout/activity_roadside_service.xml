@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="道路救援" app:right_text="救援记录" />
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/coordinator_body" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="250.0dp">
+            <com.amap.api.maps.MapView android:id="@id/mapView" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <ImageView android:id="@id/image_map_mark" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_location_choose" android:layout_centerInParent="true" />
+            <com.qianjiang.baselib.customview.CustomTextView android:textColor="@color/main_text_enable" android:gravity="center" android:id="@id/text_map_location" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="46.0dp" android:layout_above="@id/image_map_mark" android:layout_centerHorizontal="true" android:paddingHorizontal="14.0dp" app:bgColor="@color/font_bold" app:cornerRadius="12.0dp" app:cornerType="rounderAll" />
+            <ImageView android:id="@id/location" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="46.0dp" android:src="@drawable/ic_map_my" android:layout_alignParentBottom="true" android:layout_marginEnd="16.0dp" android:layout_alignParentEnd="true" />
+            <com.qianjiang.baselib.customview.CustomLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/card_servicing" android:layout_width="wrap_content" android:layout_height="40.0dp" android:layout_marginBottom="46.0dp" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/activity_horizontal_margin" android:paddingHorizontal="12.0dp" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_servicing" />
+                <TextView android:text="您的救援正在进行中" android:layout_marginStart="8.0dp" style="@style/font_color_bold" />
+                <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/ic_gray_arrow_right" android:layout_marginStart="16.0dp" />
+            </com.qianjiang.baselib.customview.CustomLinearLayout>
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="290.0dp" app:behavior_hideable="false" app:behavior_peekHeight="260.0dp" app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior">
+            <androidx.core.widget.NestedScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never">
+                <RelativeLayout android:background="@color/transparent_moto" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@drawable/ic_roadside_service_bg" android:scaleType="fitXY" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginHorizontal="12.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical">
+                                <TextView android:textStyle="bold" android:textColor="@color/_d7000f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="*" />
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="服务项目" style="@style/font_color_bold" />
+                                <ImageView android:id="@id/image_question" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_question" android:layout_marginStart="4.0dp" />
+                            </LinearLayout>
+                            <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="12.0dp" />
+                            <include layout="@layout/com_line" />
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_location" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginVertical="12.0dp">
+                                <TextView android:textStyle="bold" android:textColor="@color/_d7000f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="*" />
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="救援位置" style="@style/font_color_bold" />
+                                <TextView android:textColor="@color/font_bold" android:ellipsize="end" android:gravity="end" android:id="@id/text_location" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="@dimen/activity_horizontal_margin" />
+                                <ImageView android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/ic_gray_arrow_right" />
+                            </LinearLayout>
+                            <include layout="@layout/com_line" />
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginVertical="12.0dp">
+                                <TextView android:textStyle="bold" android:textColor="@color/_d7000f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="*" />
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="车架号" style="@style/font_color_bold" />
+                                <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_medium" android:ellipsize="end" android:gravity="end" android:id="@id/text_vin" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="@dimen/activity_horizontal_margin" />
+                            </LinearLayout>
+                            <include layout="@layout/com_line" />
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginVertical="12.0dp">
+                                <TextView android:textStyle="bold" android:textColor="@color/_d7000f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="*" />
+                                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="手机号" style="@style/font_color_bold" />
+                                <EditText android:textSize="@dimen/font_default" android:textColor="@color/font_bold" android:ellipsize="end" android:gravity="end" android:id="@id/edit_mobile" android:background="@null" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:maxLength="11" android:layout_weight="1.0" android:inputType="phone" android:layout_marginStart="@dimen/activity_horizontal_margin" />
+                            </LinearLayout>
+                        </com.qianjiang.baselib.customview.CustomLinearLayout>
+                    </LinearLayout>
+                </RelativeLayout>
+            </androidx.core.widget.NestedScrollView>
+        </RelativeLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_privacyPolicy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/activity_vertical_margin">
+        <ImageView android:textColor="@color/font_regular" android:id="@id/ic_privacyPolicy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_unchoose_gray" android:layout_marginStart="@dimen/activity_horizontal_margin" />
+        <TextView android:textColor="@color/font_medium" android:id="@id/text_privacyPolicy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="我已阅读并同意《救援服务告知书》" android:layout_marginStart="6.0dp" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_bottom" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_phone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/activity_horizontal_margin">
+            <ImageView android:layout_gravity="center_horizontal" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_service_near_dealer_phone" />
+            <TextView android:layout_marginTop="8.0dp" android:text="救援电话" style="@style/font_color_bold_small" />
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatButton android:enabled="false" android:id="@id/btn_submit" android:text="发起救援服务" android:layout_marginHorizontal="@dimen/activity_horizontal_margin" android:layout_marginVertical="8.0dp" style="@style/form_btn" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/ll_empty" android:background="@color/page_bg_gray" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_service_empty" />
+            <TextView android:layout_marginTop="@dimen/activity_vertical_margin" android:text="您当前服务权益已过期" style="@style/font_color_medium" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

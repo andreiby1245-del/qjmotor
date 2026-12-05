@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/x8"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_alignParentTop="true">
+        <ImageView android:id="@id/iv_gps" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/driver_navigation_icon_satellites_failure" />
+        <TextView android:textSize="@dimen/font_size_x40" android:textColor="#f14444" android:id="@id/tv_satellites" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/y16" android:text="@string/zero" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true">
+        <TextView android:textSize="@dimen/font_size_x40" android:textColor="#9b9b9b" android:id="@id/tv_retain_distance" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/font_size_x40" android:textColor="#9b9b9b" android:id="@id/tv_retain_time" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/x40" android:textStyle="bold" android:textColor="#9b9b9b" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+</RelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<net.easyconn.carman.common.view.MyRadioGroup android:orientation="vertical" android:id="@id/rg" android:background="@drawable/theme_phone_dialog_base_bg" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <net.easyconn.carman.common.view.GenderRadioButton android:textSize="@dimen/text_size_normal" android:textColor="@color/C_Text_Main" android:gravity="center_vertical" android:id="@id/rb_male" android:paddingLeft="@dimen/card_left_right_margin_54" android:paddingRight="@dimen/card_left_right_margin_54" android:layout_width="match_parent" android:layout_height="@dimen/x192" android:button="@drawable/dialog_gender_button" android:text="@string/tpl_boy" />
+    <View android:id="@id/v_line" android:background="@color/one_pixel_divider" android:layout_width="match_parent" android:layout_height="@dimen/x1" />
+    <net.easyconn.carman.common.view.GenderRadioButton android:textSize="@dimen/text_size_normal" android:textColor="@color/C_Text_Main" android:gravity="center_vertical" android:id="@id/rb_female" android:paddingLeft="@dimen/card_left_right_margin_54" android:paddingRight="@dimen/card_left_right_margin_54" android:layout_width="match_parent" android:layout_height="@dimen/x192" android:button="@drawable/dialog_gender_button" android:text="@string/tpl_girl" />
+</net.easyconn.carman.common.view.MyRadioGroup>

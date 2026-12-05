@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="698.0dp" app:cardBackgroundColor="@color/page_bg_white" app:cardElevation="0.0dp" app:cardPreventCornerOverlap="false" app:shapeAppearanceOverlay="@style/TopRoundedAppearance"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.qianjiang.baselib.customview.CustomRelativeLayout android:id="@id/rl_title" android:layout_width="match_parent" android:layout_height="40.0dp" android:paddingHorizontal="@dimen/activity_horizontal_margin" app:bgColor="@color/page_bg_white" app:cornerRadius="24.0dp" app:cornerType="rounderTopAll">
+            <ImageView android:id="@id/image_title_left" android:layout_width="24.0dp" android:layout_height="24.0dp" android:scaleType="fitCenter" android:layout_alignParentBottom="true" />
+            <TextView android:id="@id/text_title_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" />
+            <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_bold" android:id="@id/text_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+            <ImageView android:id="@id/image_title_right" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_gray_circle_close" android:scaleType="fitCenter" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" />
+            <TextView android:id="@id/text_title_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" />
+        </com.qianjiang.baselib.customview.CustomRelativeLayout>
+        <ProgressBar android:id="@id/pb" android:layout_width="match_parent" android:layout_height="@dimen/dp_1" android:progressTint="@color/text_green" style="@android:style/Widget.ProgressBar.Horizontal" />
+        <com.google.android.material.card.MaterialCardView android:id="@id/rl_content" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" app:cardElevation="0.0dp" app:cardPreventCornerOverlap="false">
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <com.qianjiang.ranyoumotorcycle.widget.AutoSizeWebView android:id="@id/webView" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" android:hardwareAccelerated="true" />
+                <ImageView android:id="@id/empty" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_web_empty" android:layout_centerInParent="true" />
+            </RelativeLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/v_root" android:background="@drawable/theme_phone_dialog_base_bg" android:layout_width="match_parent" android:layout_height="200.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="18.0dp" android:textColor="@color/C_Pop_Text_Title" android:gravity="center" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="50.0dp" android:text="权限提醒" android:includeFontPadding="false" />
+        <View android:id="@id/v_title_line" android:background="@color/C_Pop_Line" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_below="@id/tv_title" />
+        <TextView android:textSize="16.0dp" android:textColor="@color/C_Pop_Text_Main" android:gravity="left|center" android:id="@id/tv_notice" android:paddingLeft="16.0dp" android:layout_width="match_parent" android:layout_height="100.0dp" android:text="@string/permission_phone_notice" android:layout_below="@id/tv_title" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/ll_bottom" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_alignParentBottom="true">
+            <TextView android:textSize="18.0dp" android:textColor="@color/C_Pop_Text_Scend" android:gravity="center" android:id="@id/tv_cancel" android:background="@drawable/theme_phone_dialog_base_cancel_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:text="取消" android:layout_weight="1.0" />
+            <View android:id="@id/v_button_line" android:background="@color/C_Pop_Line" android:layout_width="1.0px" android:layout_height="match_parent" />
+            <TextView android:textSize="18.0dp" android:textColor="@color/C_Pop_Text_Focus" android:gravity="center" android:id="@id/tv_setting" android:background="@drawable/theme_phone_dialog_base_ensure_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:text="去设置" android:layout_weight="1.0" />
+        </LinearLayout>
+        <View android:id="@id/v_content_line" android:background="@color/C_Pop_Line" android:layout_width="match_parent" android:layout_height="1.0px" android:layout_above="@id/ll_bottom" />
+    </RelativeLayout>
+</RelativeLayout>

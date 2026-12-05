@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:layout_gravity="right" android:id="@id/ac_login_pwd" android:layout_marginTop="@dimen/common_marginHorizontal" android:text="密码登录" android:layout_marginEnd="@dimen/common_marginHorizontal" style="@style/font_color_bold_big" />
+    <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="68.0dp" android:text="你好，\n欢迎登录钱江智行" android:layout_marginStart="@dimen/dp_38" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="48.0dp" android:layout_marginHorizontal="32.0dp">
+        <EditText android:textColor="@color/font_bold" android:textColorHint="@color/edit_hint" android:gravity="center_vertical" android:id="@id/ac_login_edit" android:background="@null" android:layout_width="0.0dp" android:layout_height="wrap_content" android:hint="请输入手机号" android:lines="1" android:maxLength="11" android:layout_weight="1.0" android:inputType="phone" android:textCursorDrawable="@drawable/shape_cursor_color" android:paddingVertical="12.0dp" />
+        <ImageView android:id="@id/ac_login_edit_clear" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_edit_clean" android:scaleType="centerInside" />
+    </LinearLayout>
+    <View android:background="@color/line" android:layout_width="match_parent" android:layout_height="@dimen/dp_1" android:layout_marginHorizontal="32.0dp" />
+    <Button android:enabled="false" android:id="@id/ac_login_next" android:layout_marginTop="100.0dp" android:text="下一步" android:layout_marginHorizontal="32.0dp" style="@style/form_btn" />
+    <TextView android:textSize="@dimen/font_big" android:textColor="@color/main_btn_enable" android:gravity="center" android:id="@id/ac_login_mobile" android:background="@drawable/shape_border_main_enable_26" android:visibility="gone" android:layout_width="match_parent" android:layout_height="52.0dp" android:layout_marginTop="@dimen/common_marginVertical" android:text="本机号码一键登录" android:layout_marginHorizontal="32.0dp" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_36" android:layout_marginHorizontal="32.0dp">
+        <ImageView android:textColor="@color/font_regular" android:id="@id/ic_privacyPolicy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:src="@drawable/ic_unchoose_gray" />
+        <TextView android:textColor="@color/font_medium" android:id="@id/ac_login_privacyPolicy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="我已阅读并同意钱江智行的《隐私政策》《用户协议》" android:lineSpacingMultiplier="1.2" android:layout_marginStart="6.0dp" />
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="2.0" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/dp_38">
+        <View android:background="@color/font_light" android:layout_width="0.0dp" android:layout_height="0.5dp" android:layout_weight="1.0" />
+        <TextView android:textColor="@color/font_light" android:layout_gravity="center_horizontal" android:text="@string/thrid_login" android:layout_marginHorizontal="@dimen/common_marginHorizontal" style="@style/font_color_medium" />
+        <View android:background="@color/font_light" android:layout_width="0.0dp" android:layout_height="0.5dp" android:layout_weight="1.0" />
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/ac_login_wxLogin" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/icon_login_wechat" android:scaleType="centerInside" android:layout_marginEnd="@dimen/dp_75" />
+        <ImageView android:id="@id/ac_login_qqLogin" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/icon_login_qq" android:scaleType="centerInside" />
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+</LinearLayout>

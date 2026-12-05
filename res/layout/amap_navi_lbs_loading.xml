@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/navi_sdk_route_select_loading_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/navi_sdk_route_select_loading" android:background="@drawable/amap_navi_loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/navi_sdk_route_select_loading_car" android:background="@drawable/amap_navi_loading_car" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/navi_sdk_route_select_loading_refresh_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/navi_sdk_route_select_loading_refresh" android:background="@drawable/amap_navi_loading_refresh" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginRight="5.0dp" />
+            <TextView android:textSize="@dimen/amap_navi_text_size_normal" android:textColor="@color/amap_navi_gray_black" android:id="@id/navi_sdk_route_select_loading_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="网络不畅,请稍后再试" />
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

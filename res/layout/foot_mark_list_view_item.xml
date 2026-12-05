@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingLeft="@dimen/card_left_right_margin_54" android:paddingRight="@dimen/card_left_right_margin_54" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/card_bg_selector" android:padding="@dimen/card_left_right_margin_54" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/x20">
+            <TextView android:id="@id/tv_origin" android:layout_width="wrap_content" android:maxWidth="@dimen/y380" style="@style/foot_mark_list_item_destination_tv" />
+            <TextView android:id="@id/tv_arrow" android:layout_width="wrap_content" android:layout_marginLeft="@dimen/y20" android:layout_marginRight="@dimen/y20" android:text="@string/arrow_icon" style="@style/foot_mark_list_item_destination_tv" />
+            <TextView android:id="@id/tv_destination" android:layout_width="0.0dp" android:layout_weight="1.0" style="@style/foot_mark_list_item_destination_tv" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/iv_icon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/y20" android:src="@drawable/foot_mark_item_icon" />
+            <TextView android:id="@id/tv_start_time" style="@style/foot_mark_list_item_date_tv" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:id="@id/tv_distance" style="@style/foot_mark_list_item_navigation_info_tv" />
+            <TextView android:id="@id/tv_use_time" style="@style/foot_mark_list_item_navigation_info_tv" />
+            <TextView android:id="@id/tv_avg_speed" android:singleLine="true" style="@style/foot_mark_list_item_navigation_info_tv" />
+            <TextView android:id="@id/tv_max_speed" android:visibility="gone" style="@style/foot_mark_list_item_navigation_info_tv" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:layout_gravity="right|center" android:id="@id/iv_more" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/y20" android:layout_marginRight="@dimen/card_left_right_margin_54" android:src="@drawable/system_more" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    <ImageView android:layout_gravity="right|center" android:id="@id/img_delete_foot_mark" android:visibility="invisible" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/y20" android:layout_marginRight="@dimen/card_left_right_margin_54" android:src="@drawable/list_item_delete_selector" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

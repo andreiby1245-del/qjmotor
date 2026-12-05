@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_tyre_info" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="@dimen/x48" android:textColor="#259985" android:id="@id/tv_id" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_centerHorizontal="true" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_tyre" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <TextView android:textSize="@dimen/x54" android:textColor="@color/white_0_6" android:id="@id/tv_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+            <TextView android:textSize="@dimen/x144" android:textStyle="bold" android:textColor="@color/title_text_color" android:id="@id/tv_pressure" android:paddingTop="@dimen/x42" android:paddingBottom="@dimen/x36" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+            <TextView android:textSize="@dimen/x54" android:textColor="@color/title_text_color" android:id="@id/tv_temperature" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+        </LinearLayout>
+        <ImageView android:id="@id/iv_battery" android:visibility="invisible" android:layout_width="@dimen/x100" android:layout_height="@dimen/x54" android:layout_marginRight="@dimen/x225" android:src="@drawable/tpms_device_battery_low" android:layout_alignBottom="@id/ll_tyre" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_tyre_error" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="@dimen/x36" android:textColor="@color/white_0_6" android:id="@id/tv_error_click" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x120" android:text="@string/click_bind_tyre" />
+        <TextView android:textSize="@dimen/x54" android:textColor="#ff2222" android:id="@id/tv_error_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x24" android:layout_marginBottom="@dimen/x72" android:text="@string/tyre_error" />
+        <TextView android:textSize="@dimen/x54" android:textColor="@color/white_0_6" android:id="@id/tv_error_tyre_orientation" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_tyre_wait" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="@dimen/x54" android:textColor="@color/title_text_color" android:id="@id/tv_wait_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x180" android:layout_marginBottom="@dimen/x72" android:text="@string/connecting_tyre" />
+        <TextView android:textSize="@dimen/x54" android:textColor="@color/white_0_6" android:id="@id/tv_wait_tyre_orientation" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</merge>

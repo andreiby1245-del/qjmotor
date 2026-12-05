@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textSize="@dimen/T_3" android:textColor="@color/P_Text_Scend" android:gravity="center_vertical" android:id="@id/tv_header" android:layout_width="match_parent" android:layout_height="40.0dp" android:paddingStart="20.0dp" android:paddingEnd="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

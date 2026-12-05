@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_permission" android:background="@color/C_Main_BG" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_below="@id/tv_title_desc">
+        <LinearLayout android:orientation="horizontal" android:paddingLeft="56.0dp" android:paddingRight="56.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="54.0dp" android:layout_weight="1.0">
+                <ImageView android:id="@id/img_location" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/permission_location" android:scaleType="centerCrop" android:layout_centerVertical="true" />
+                <TextView android:id="@id/tv_location" android:text="@string/loaction_string" android:layout_toRightOf="@id/img_location" style="@style/permission_text_line1" />
+                <TextView android:id="@id/tv_location_des" android:text="@string/loaction_string_desc" android:layout_toRightOf="@id/img_location" android:layout_below="@id/tv_location" style="@style/permission_text_line2" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="54.0dp" android:layout_weight="1.0">
+                <ImageView android:id="@id/img_mic" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/permission_mic" android:scaleType="centerCrop" android:layout_centerVertical="true" />
+                <TextView android:id="@id/tv_mic" android:text="@string/micphone_string" android:layout_toRightOf="@id/img_mic" style="@style/permission_text_line1" />
+                <TextView android:id="@id/tv_mic_des" android:text="@string/micphone_string_desc" android:layout_toRightOf="@id/img_mic" android:layout_below="@id/tv_mic" style="@style/permission_text_line2" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="54.0dp" android:layout_weight="1.0">
+                <ImageView android:id="@id/img_phone" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/permission_phone" android:scaleType="centerCrop" android:layout_centerVertical="true" />
+                <TextView android:id="@id/tv_phone" android:text="@string/phone_string" android:layout_toRightOf="@id/img_phone" style="@style/permission_text_line1" />
+                <TextView android:id="@id/tv_phone_des" android:text="@string/phone_string_desc" android:layout_toRightOf="@id/img_phone" android:layout_below="@id/tv_phone" style="@style/permission_text_line2" />
+            </RelativeLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:paddingLeft="56.0dp" android:paddingRight="56.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_weight="1.0">
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="54.0dp" android:layout_weight="1.0">
+                <ImageView android:id="@id/img_contact" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/permission_contact" android:scaleType="centerCrop" android:layout_centerVertical="true" />
+                <TextView android:id="@id/tv_contact" android:text="@string/contact2" android:layout_toRightOf="@id/img_contact" style="@style/permission_text_line1" />
+                <TextView android:id="@id/tv_contact_des" android:text="@string/contact_string_desc" android:layout_toRightOf="@id/img_contact" android:layout_below="@id/tv_contact" style="@style/permission_text_line2" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="54.0dp" android:layout_weight="1.0">
+                <ImageView android:id="@id/img_storage" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/permission_storage" android:scaleType="centerCrop" android:layout_centerVertical="true" />
+                <TextView android:id="@id/tv_storage" android:text="@string/storage_string" android:layout_toRightOf="@id/img_storage" style="@style/permission_text_line1" />
+                <TextView android:id="@id/tv_storage_des" android:text="@string/storage_string_desc_lhu" android:layout_toRightOf="@id/img_storage" android:layout_below="@id/tv_storage" style="@style/permission_text_line2" />
+            </RelativeLayout>
+            <RelativeLayout android:layout_width="wrap_content" android:layout_height="54.0dp" android:layout_weight="1.0">
+                <ImageView android:id="@id/img_battery" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/permission_battery" android:scaleType="centerCrop" android:layout_centerVertical="true" />
+                <TextView android:id="@id/tv_battery" android:text="@string/battery_string" android:layout_toRightOf="@id/img_battery" style="@style/permission_text_line1" />
+                <TextView android:id="@id/tv_battery_des" android:text="@string/battery_string_desc" android:layout_toRightOf="@id/img_battery" android:layout_below="@id/tv_battery" style="@style/permission_text_line2" />
+            </RelativeLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textSize="20.0dp" android:textColor="@color/white" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="34.0dp" android:layout_marginTop="40.0dp" android:layout_alignParentTop="true" />
+    <TextView android:textSize="12.0dp" android:textColor="@color/white_0_6" android:id="@id/tv_title_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="36.0dp" android:layout_marginTop="4.0dp" android:text="@string/permission_guide_title_desc_by_lhu" android:layout_below="@id/tv_title" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/ll_policy" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:layout_alignParentBottom="true">
+        <TextView android:textSize="12.0dp" android:textColor="@color/C_Text_Focus" android:gravity="center" android:id="@id/tv_agreement" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/user_agreement" />
+        <TextView android:textSize="12.0dp" android:textColor="@color/C_Text_Focus" android:gravity="center" android:id="@id/tv_privacy_policy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/user_privacy_policy" />
+        <TextView android:textSize="12.0dp" android:textColor="@color/C_Text_Focus" android:gravity="center" android:id="@id/tv_statement" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/about_statement" />
+    </LinearLayout>
+    <TextView android:textSize="12.0dp" android:textColor="@color/white" android:gravity="center" android:id="@id/cb_agree" android:paddingTop="16.0dp" android:paddingBottom="12.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/agree_permission" android:drawableLeft="@drawable/agree_uncheck" android:drawablePadding="8.0dp" android:layout_above="@id/ll_policy" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="18.0dp" android:textColor="@color/d_permission_text_start" android:gravity="center" android:id="@id/bt_start" android:layout_width="160.0dp" android:layout_height="40.0dp" android:layout_marginTop="34.0dp" android:text="@string/easy_conn_dialog_ok" android:layout_above="@id/cb_agree" android:layout_centerHorizontal="true" />
+</RelativeLayout>

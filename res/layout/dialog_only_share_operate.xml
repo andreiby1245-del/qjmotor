@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="12.0dp" app:bgColor="@color/dialog_bg_white" app:cornerRadius="24.0dp" app:cornerType="rounderAll">
+        <TextView android:layout_gravity="center_horizontal" android:layout_marginTop="@dimen/common_marginVertical" android:text="分享到" style="@style/font_color_bold_big" />
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/common_marginVertical">
+            <TextView android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/dialog_only_share_friend" android:layout_width="wrap_content" android:text="微信朋友" android:drawablePadding="10.0dp" android:layout_marginStart="32.0dp" app:drawableTopCompat="@drawable/icon_share_friend" style="@style/font_color_regular_small" />
+            <TextView android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/dialog_only_share_moments" android:layout_width="wrap_content" android:text="朋友圈" android:drawablePadding="10.0dp" android:layout_marginStart="32.0dp" app:drawableTopCompat="@drawable/icon_share_moments" style="@style/font_color_regular_small" />
+        </LinearLayout>
+        <com.qianjiang.baselib.customview.CustomTextView android:textColor="@color/font_bold" android:id="@id/text_close" android:text="取消" android:layout_marginHorizontal="24.0dp" app:bgColor="@color/secondary_btn_enable" app:cornerRadius="26.0dp" app:cornerType="rounderAll" style="@style/SecondaryBtnEnable" />
+    </com.qianjiang.baselib.customview.CustomLinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="20.0dp" />
+</LinearLayout>

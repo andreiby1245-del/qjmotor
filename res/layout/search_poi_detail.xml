@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.eryanet.ite.navi.view.ScrollLayout android:id="@id/scroll_search_poi_detail" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:id="@id/rl_poidetail" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.eryanet.ite.navi.view.MySrcollView android:id="@id/poidetail_scrollview" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent">
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_bottom" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <RelativeLayout android:gravity="center_vertical" android:id="@id/rl_info" android:background="@color/white" android:layout_width="match_parent" android:layout_height="100.0dp">
+                        <LinearLayout android:orientation="horizontal" android:id="@id/ll_nograde_all" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7.0dp" android:layout_below="@id/tv_name" android:layout_alignLeft="@id/tv_name">
+                            <TextView android:textSize="14.0sp" android:textColor="@color/graytext" android:id="@id/tv_distance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--公里" />
+                            <View android:layout_gravity="center_vertical" android:background="@color/grayline" android:layout_width="1.0dp" android:layout_height="15.0dp" android:layout_marginLeft="7.0dp" />
+                            <TextView android:textSize="14.0sp" android:textColor="@color/graytext" android:id="@id/tv_address" android:paddingRight="20.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="7.0dp" android:text="-- --" android:singleLine="true" />
+                        </LinearLayout>
+                        <RelativeLayout android:id="@id/rl_grade_all" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/tv_name" android:layout_alignLeft="@id/tv_name">
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_grade_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp">
+                                <TextView android:textSize="@dimen/small_size_14" android:textColor="@color/graytext" android:id="@id/tv_distance_grade" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1.3公里" />
+                                <TextView android:textSize="@dimen/middle_size_16" android:textColor="@color/graytext" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" android:layout_marginBottom="2.0dp" android:text="|" />
+                                <RelativeLayout android:id="@id/rl_star_onlysearch" android:background="@drawable/start_only_search" android:visibility="visible" android:layout_width="65.0dp" android:layout_height="20.0dp" android:layout_marginLeft="10.0dp">
+                                    <TextView android:textSize="@dimen/small_size_11" android:textColor="@color/orange" android:id="@id/tv_star_grade" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="五A景区" android:layout_centerInParent="true" />
+                                </RelativeLayout>
+                            </LinearLayout>
+                            <TextView android:textSize="@dimen/small_size_14" android:textColor="@color/graytext" android:id="@id/tv_address_grade" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:text="东段软件园" android:layout_below="@id/ll_grade_content" />
+                        </RelativeLayout>
+                        <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="@color/black_text" android:id="@id/tv_name" android:paddingRight="80.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:text="-- --" android:singleLine="true" />
+                    </RelativeLayout>
+                    <View android:background="@color/grayline" android:layout_width="match_parent" android:layout_height="1.0dp" />
+                    <LinearLayout android:orientation="horizontal" android:id="@id/ll_collect_navi" android:background="@color/white" android:visibility="visible" android:layout_width="match_parent" android:layout_height="55.0dp">
+                        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_collect" android:background="@drawable/whiteorgray_selector" android:visibility="gone" android:clickable="true" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                            <ImageView android:background="@mipmap/normal_icon_collection_n" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <TextView android:textSize="14.0sp" android:textColor="@color/black_text" android:gravity="center_vertical" android:id="@id/tv_collect" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="4.0dp" android:text="收藏" />
+                        </LinearLayout>
+                        <View android:layout_gravity="center_vertical" android:background="@color/grayline" android:layout_width="1.0dp" android:layout_height="30.0dp" />
+                        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_nearby" android:background="@drawable/whiteorgray_selector" android:clickable="true" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                            <ImageView android:background="@mipmap/icon_nearby" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <TextView android:textSize="14.0sp" android:textColor="@color/black_text" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="4.0dp" android:text="周边" />
+                        </LinearLayout>
+                        <View android:layout_gravity="center_vertical" android:background="@color/grayline" android:layout_width="1.0dp" android:layout_height="30.0dp" />
+                        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_navi" android:background="@drawable/whiteorgray_selector" android:clickable="true" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                            <ImageView android:background="@mipmap/icon_nav" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <TextView android:textSize="14.0sp" android:textColor="@color/black_text" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="4.0dp" android:text="导航" />
+                        </LinearLayout>
+                        <View android:layout_gravity="center_vertical" android:background="@color/grayline" android:layout_width="1.0dp" android:layout_height="30.0dp" />
+                        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_share" android:background="@drawable/whiteorgray_selector" android:visibility="gone" android:clickable="true" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                            <ImageView android:background="@mipmap/normal_icon_collection_n" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <TextView android:textSize="14.0sp" android:textColor="@color/black_text" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="4.0dp" android:text="分享" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <View android:background="@color/grayline" android:layout_width="match_parent" android:layout_height="1.0dp" />
+                    <RelativeLayout android:id="@id/rl_tel" android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="@dimen/middle_size_16" android:textColor="@color/black_text" android:id="@id/tv_tel" android:paddingLeft="20.0dp" android:paddingTop="15.0dp" android:paddingRight="50.0dp" android:paddingBottom="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="电话 :" android:singleLine="true" />
+                        <ImageView android:background="@mipmap/btn_more" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                        <View android:id="@id/view_tel_down" android:background="@color/whitebg" android:layout_width="match_parent" android:layout_height="8.0dp" android:layout_below="@id/tv_tel" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/rl_runningtime" android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="@dimen/middle_size_16" android:textColor="@color/black_text" android:id="@id/tv_ye" android:paddingLeft="20.0dp" android:paddingTop="15.0dp" android:paddingBottom="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="营业时间 :" />
+                        <TextView android:textSize="@dimen/middle_size_16" android:textColor="@color/graytext" android:id="@id/tv_time" android:paddingTop="15.0dp" android:paddingBottom="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="00:00-24:00" android:layout_toRightOf="@id/tv_ye" />
+                        <View android:background="@color/grayline" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_below="@id/tv_time" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/rl_price" android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="@dimen/middle_size_16" android:textColor="@color/black_text" android:id="@id/tv_p" android:paddingLeft="20.0dp" android:paddingTop="15.0dp" android:paddingBottom="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="票价 :" />
+                        <TextView android:textSize="@dimen/middle_size_16" android:textColor="@color/graytext" android:id="@id/tv_price" android:paddingTop="15.0dp" android:paddingBottom="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="00元" android:layout_toRightOf="@id/tv_p" />
+                    </RelativeLayout>
+                    <View android:id="@id/view_weather_top" android:background="@color/whitebg" android:layout_width="match_parent" android:layout_height="8.0dp" />
+                    <LinearLayout android:orientation="horizontal" android:id="@id/ll_weather" android:background="@color/white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_weather" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginLeft="20.0dp" android:layout_centerVertical="true" />
+                        <TextView android:textSize="@dimen/middle_size_16" android:textColor="@color/black_text" android:layout_gravity="center_vertical" android:id="@id/tv_wea" android:paddingTop="15.0dp" android:paddingBottom="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="17.0dp" android:text="--" android:layout_toRightOf="@id/iv_weather" />
+                        <TextView android:textSize="@dimen/middle_size_16" android:textColor="@color/black_text" android:layout_gravity="center_vertical" android:id="@id/tv_tem" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="--" android:layout_toRightOf="@id/tv_wea" />
+                        <TextView android:textSize="@dimen/middle_size_16" android:textColor="@color/black_text" android:layout_gravity="center_vertical" android:id="@id/tv_q" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:text="空气质量" android:layout_toRightOf="@id/tv_wea" />
+                        <TextView android:textSize="@dimen/middle_size_16" android:textColor="@color/black_text" android:layout_gravity="center_vertical" android:id="@id/tv_quality" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:text="--" android:layout_toRightOf="@id/tv_q" />
+                        <TextView android:textSize="@dimen/middle_size_16" android:textColor="@color/black_text" android:layout_gravity="center_vertical" android:id="@id/tv_wind" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dp" android:text="----" android:layout_toRightOf="@id/tv_quality" />
+                    </LinearLayout>
+                    <View android:id="@id/view_weather_bottom" android:background="@color/whitebg" android:layout_width="match_parent" android:layout_height="8.0dp" />
+                    <RelativeLayout android:id="@id/rl_gaikuang" android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="@dimen/middle_size_16" android:textColor="@color/black_text" android:id="@id/tv_gaikuang" android:paddingLeft="20.0dp" android:paddingTop="15.0dp" android:paddingBottom="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="概况 :" />
+                        <ImageView android:background="@mipmap/btn_more" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="20.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                        <View android:background="@color/grayline" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_alignParentBottom="true" />
+                    </RelativeLayout>
+                    <RelativeLayout android:id="@id/rl_pic_gaikuang" android:background="@color/white" android:layout_width="match_parent" android:layout_height="220.0dp">
+                        <ImageView android:id="@id/iv_gaikuang" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="22.0dp" android:layout_marginTop="14.0dp" android:layout_marginRight="22.0dp" android:layout_marginBottom="14.0dp" android:scaleType="centerCrop" android:layout_centerInParent="true" />
+                    </RelativeLayout>
+                    <View android:id="@id/view_nearby" android:background="@color/whitebg" android:layout_width="match_parent" android:layout_height="8.0dp" />
+                    <LinearLayout android:orientation="vertical" android:id="@id/ll_nearby_city_recommond" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <TextView android:textSize="@dimen/middle_size_16" android:textStyle="bold" android:textColor="@color/black_text" android:id="@id/tv_nearby_scenic" android:paddingLeft="20.0dp" android:paddingTop="15.0dp" android:paddingBottom="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="附近景点推荐 " />
+                        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                            <com.eryanet.ite.navi.view.InnerContentListView android:id="@id/list_view_scenic" android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent" android:divider="@color/grayline" android:dividerHeight="1.0dp" android:footerDividersEnabled="false" />
+                        </RelativeLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </com.eryanet.ite.navi.view.MySrcollView>
+        </RelativeLayout>
+    </com.eryanet.ite.navi.view.ScrollLayout>
+    <ImageButton android:id="@id/btn_gothere" android:background="@drawable/goto_there" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:layout_marginBottom="115.0dp" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    <ImageView android:id="@id/iv_logo" android:background="@mipmap/icon_gaode" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginBottom="165.0dp" android:layout_alignParentBottom="true" />
+    <com.eryanet.ite.navi.view.MapScaleView android:id="@id/map_scale_view" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dp" android:layout_marginBottom="165.0dp" android:layout_alignParentBottom="true" />
+    <ImageButton android:id="@id/btn_returnmylocation" android:background="@drawable/myposition_btn" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="12.0dp" android:layout_marginBottom="7.0dp" android:layout_above="@id/iv_logo" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/zoom_layout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="7.0dp" android:layout_above="@id/btn_gothere">
+        <ImageButton android:id="@id/btn_add" android:background="@drawable/add_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="12.0dp" app:layout_constraintHorizontal_bias="1.0" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <ImageButton android:id="@id/btn_reduce" android:background="@drawable/reduce_btn" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginRight="12.0dp" app:layout_constraintHorizontal_bias="1.0" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/btn_add" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</RelativeLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/navi_sdk_lbs_layout_suggestpath_info" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textSize="@dimen/amap_navi_text_size_forbidden_title" android:textColor="@color/amap_navi_black" android:id="@id/navi_sdk_lbs_tv_suggestpath_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:layout_marginTop="6.0dp" android:text="途径阜安西路-望京街-酒仙桥" android:singleLine="true" />
+        <TextView android:textSize="@dimen/amap_navi_text_size_forbidden_detail" android:textColor="@color/amap_navi_darkgrey" android:id="@id/navi_sdk_lbs_tv_suggestpath_detail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:layout_marginTop="3.0dp" android:text="新路线大约节省3分钟" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/navi_sdk_lbs_layout_suggestpath_btn" android:layout_width="match_parent" android:layout_height="match_parent" android:weightSum="2.0">
+            <Button android:textColor="@color/amap_navi_blue" android:id="@id/navi_sdk_lbs_tv_suggestpath_cancle" android:background="?amap_navi_color_bg_btn_emuNavi" android:layout_width="wrap_content" android:layout_height="40.0dp" android:layout_marginLeft="6.0dp" android:layout_marginTop="3.0dp" android:layout_marginRight="10.0dp" android:layout_marginBottom="6.0dp" android:text="取消" android:layout_weight="1.0" />
+            <Button android:textColor="@color/amap_navi_white" android:id="@id/navi_sdk_lbs_tv_suggestpath_ok" android:background="?amap_navi_color_bg_strategy_tab_pressed" android:layout_width="wrap_content" android:layout_height="40.0dp" android:layout_marginLeft="10.0dp" android:layout_marginTop="3.0dp" android:layout_marginRight="6.0dp" android:layout_marginBottom="6.0dp" android:text="换路" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+</merge>

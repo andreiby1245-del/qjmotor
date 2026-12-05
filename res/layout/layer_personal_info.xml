@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/rl_root" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:layout_width="match_parent" android:layout_height="@dimen/all_layout_title_height" layout="@layout/layout_system_common_title" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="74.0dp">
+            <RelativeLayout android:id="@id/item_icon" android:background="@drawable/system_card_bg_selector" android:layout_width="match_parent" android:layout_height="64.0dp">
+                <TextView android:textSize="@dimen/T_2" android:textColor="@color/selector_custom_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/system_personal_details_avatar" android:layout_centerVertical="true" android:layout_marginStart="18.0dp" />
+                <ImageView android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/uc_ic_page" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="7.0dp" />
+                <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="44.0dp" android:layout_alignParentEnd="true">
+                    <ImageView android:id="@id/iv_avatar" android:background="@drawable/system_personalcenter_not_login_normal" android:layout_width="@dimen/x130" android:layout_height="@dimen/x130" />
+                    <ImageView android:id="@id/image_cover" android:visibility="gone" android:layout_width="@dimen/x130" android:layout_height="@dimen/x130" android:src="@drawable/shape_image_cover" />
+                </FrameLayout>
+                <TextView android:textSize="@dimen/font_size_42" android:textColor="@color/selector_custom_grey_text" android:id="@id/tv_discrip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="74.0dp">
+            <RelativeLayout android:id="@id/item_nikename" android:background="@drawable/system_card_bg_selector" android:layout_width="match_parent" android:layout_height="64.0dp">
+                <TextView android:textSize="@dimen/T_2" android:textColor="@color/selector_custom_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/system_personal_details_nick" android:layout_centerVertical="true" android:layout_marginStart="18.0dp" />
+                <ImageView android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/uc_ic_page" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="7.0dp" />
+                <TextView android:textSize="16.0sp" android:textColor="@color/C_Text_Scend" android:id="@id/tv_nikename" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/system_personal_details_not_set_text" android:layout_centerVertical="true" android:layout_marginEnd="44.0dp" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="64.0dp">
+            <RelativeLayout android:id="@id/item_sign" android:background="@drawable/system_card_bg_selector" android:layout_width="match_parent" android:layout_height="64.0dp">
+                <TextView android:textSize="@dimen/T_2" android:textColor="@color/selector_custom_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tpl_key_user_sign" android:layout_centerVertical="true" android:layout_marginStart="18.0dp" />
+                <ImageView android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/uc_ic_page" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="7.0dp" />
+                <TextView android:textSize="16.0sp" android:textColor="@color/C_Text_Scend" android:id="@id/tv_sign" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/system_personal_details_not_set_text" android:layout_centerVertical="true" android:layout_marginEnd="44.0dp" android:layout_alignParentEnd="true" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:background="@color/all_layout_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <Button android:textSize="12.0sp" android:textColor="@color/C_Text_Scend" android:id="@id/btn_destroy_account" android:background="@android:color/transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="36.0dp" android:text="@string/system_personal_destroy_account_short" android:layout_centerInParent="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_item" android:background="@color/all_layout_bg" android:layout_width="match_parent" android:layout_height="74.0dp">
+            <Button android:textSize="@dimen/T_2" android:textColor="#ffffff" android:id="@id/btn_login_out" android:background="@drawable/fragment_system_user_login_btn_logout_bg" android:layout_width="@dimen/x972" android:layout_height="@dimen/x144" android:text="@string/login_out" android:layout_centerInParent="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

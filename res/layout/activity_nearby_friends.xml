@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_nearby_friends_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="周边摩友" app:right_image="@drawable/icon_map_cleanup" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.amap.api.maps.MapView android:id="@id/ac_nearby_friends_mapView" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:id="@id/ac_nearby_friends_radar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/circle_saomiao" android:scaleType="centerInside" />
+        <ImageView android:id="@id/ac_nearby_friends_point" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/circle_saomiao_point" android:scaleType="centerInside" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</androidx.appcompat.widget.LinearLayoutCompat>

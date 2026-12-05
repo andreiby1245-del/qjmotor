@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/item_dynamic_comment_second_ll" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="@dimen/dp_8"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/item_dynamic_comment_second_head" android:layout_width="25.0dp" android:layout_height="25.0dp" android:src="@drawable/icon_head_default" android:scaleType="centerCrop" />
+        <TextView android:ellipsize="end" android:id="@id/item_dynamic_comment_second_name" android:maxLines="1" android:layout_toRightOf="@id/item_dynamic_comment_second_head" android:layout_centerVertical="true" android:layout_marginStart="@dimen/dp_8" style="@style/font_color_regular" />
+        <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_medium" android:gravity="center_vertical" android:id="@id/item_dynamic_comment_second_like" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:drawablePadding="@dimen/dp_4" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:drawableStart="@drawable/icon_community_unlike" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/item_dynamic_comment_second_logo_recycler" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/item_dynamic_comment_second_like" android:layout_toRightOf="@id/item_dynamic_comment_second_name" android:layout_centerVertical="true" android:layout_marginHorizontal="4.0dp" />
+    </RelativeLayout>
+    <TextView android:textColor="@color/font_bold" android:id="@id/item_dynamic_comment_second_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:lineSpacingMultiplier="1.2" android:layout_marginStart="@dimen/dp_32" />
+    <TextView android:id="@id/item_dynamic_comment_second_time" android:layout_marginTop="@dimen/dp_4" android:layout_marginStart="@dimen/dp_32" style="@style/font_color_medium_small" />
+    <TextView android:textColor="@color/font_bold" android:id="@id/item_dynamic_comment_second_load" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="查看更多回复" android:layout_marginStart="@dimen/dp_32" android:paddingVertical="@dimen/dp_8" />
+</LinearLayout>

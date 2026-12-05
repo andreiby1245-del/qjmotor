@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_gravity="center_horizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/t_2" android:gravity="center" android:id="@id/tv_moto" android:background="@drawable/bg_route_type_tab_selector" android:layout_width="64.0dp" android:layout_height="match_parent" android:text="@string/moto" />
+    <TextView android:textSize="@dimen/t_2" android:gravity="center" android:id="@id/tv_ele_bike" android:background="@drawable/bg_route_type_tab_selector" android:layout_width="64.0dp" android:layout_height="match_parent" android:text="@string/ele_bike" />
+    <TextView android:textSize="@dimen/t_2" android:gravity="center" android:id="@id/tv_car" android:background="@drawable/bg_route_type_tab_selector" android:layout_width="64.0dp" android:layout_height="match_parent" android:text="@string/car" />
+    <TextView android:textSize="@dimen/t_2" android:gravity="center" android:id="@id/tv_bicycle" android:background="@drawable/bg_route_type_tab_selector" android:layout_width="64.0dp" android:layout_height="match_parent" android:text="@string/bicycle" />
+</merge>

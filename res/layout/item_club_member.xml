@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="24.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/temp" android:layout_width="match_parent" android:layout_height="@dimen/common_marginVertical" />
+    <TextView android:textSize="@dimen/font_big" android:textStyle="bold" android:textColor="@color/font_bold" android:id="@id/text_title" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="管理员" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="44.0dp" android:layout_marginTop="8.0dp">
+        <ImageView android:id="@id/image_head" android:layout_width="44.0dp" android:layout_height="44.0dp" android:src="@drawable/icon_head_default" android:scaleType="centerCrop" />
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/dp_12">
+            <TextView android:textStyle="bold" android:ellipsize="end" android:id="@id/text_name" android:singleLine="true" style="@style/font_color_bold" />
+            <com.qianjiang.ranyoumotorcycle.widget.RecyclerViewAtViewPager2 android:layout_gravity="center_vertical" android:id="@id/recycler" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:layout_marginEnd="@dimen/common_marginHorizontal" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_light" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/text_state" android:layout_width="60.0dp" android:layout_height="30.0dp" android:text="已关注" />
+    </LinearLayout>
+</LinearLayout>

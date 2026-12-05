@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <ProgressBar android:layout_gravity="center_vertical" android:id="@id/view_loading_progress" android:layout_width="24.0dp" android:layout_height="24.0dp" android:indeterminateDrawable="@drawable/theme_ivi_common_loading_ic_cartoon" />
+            <TextView android:textSize="16.0dp" android:textColor="#fff" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/tv_loading_message" android:paddingLeft="12.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="加载中..." />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_loading_failure" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <TextView android:textSize="22.0dp" android:textColor="#ffffff" android:id="@id/tv_failure_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="21.0dp" android:layout_marginBottom="10.0dp" android:text="@string/load_failure" />
+            <TextView android:textSize="22.0dp" android:textColor="#ffffff" android:gravity="center" android:id="@id/tv_retry" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/check_network_click_retry" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_loading_null" android:visibility="gone" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <TextView android:textSize="22.0dp" android:textColor="#ffffff" android:id="@id/tv_null_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="21.0dp" android:layout_marginBottom="10.0dp" android:text="@string/load_failure" />
+            <TextView android:textSize="22.0dp" android:textColor="#ffffff" android:id="@id/tv_null_message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/data_is_null" />
+        </LinearLayout>
+    </RelativeLayout>
+</merge>

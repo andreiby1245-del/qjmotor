@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_gravity="bottom" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="bottom" android:id="@id/rl_close" android:background="@drawable/routechoose_bottom_white_conner" android:layout_width="match_parent" android:layout_height="270.0dp" android:layout_alignParentBottom="true">
+        <TextView android:textSize="@dimen/big_size_18" android:textStyle="bold" android:textColor="@color/routechoose_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="22.0dp" android:text="沿途搜" android:layout_centerHorizontal="true" />
+        <RelativeLayout android:id="@id/rl_close_bottom" android:paddingLeft="15.0dp" android:paddingTop="17.0dp" android:paddingRight="15.0dp" android:paddingBottom="15.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+            <ImageView android:background="@mipmap/icon_search_shutdown" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </RelativeLayout>
+        <GridView android:id="@id/gv_search" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="15.0dp" android:verticalSpacing="30.0dp" android:numColumns="3" android:layout_below="@id/rl_close_bottom" />
+    </RelativeLayout>
+</LinearLayout>

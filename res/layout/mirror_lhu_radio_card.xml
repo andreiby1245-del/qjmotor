@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/include_mirror_home_card_guide_land" />
+    <RelativeLayout android:id="@id/v_phone_block" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toTopOf="@id/line_port_controller_begin" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textSize="@dimen/t_1" android:textColor="@color/c_t8" android:gravity="center" android:id="@id/tv_phone" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="收音机" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/land_line_title_begin" />
+    <ImageView android:id="@id/iv_radio_icon" android:layout_width="0.0dp" android:layout_height="0.0dp" android:src="@drawable/home_card_icon_lhu_radio" app:layout_constraintBottom_toTopOf="@id/land_line_icon_end" app:layout_constraintDimensionRatio="W,1:1" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/land_line_icon_begin" />
+    <TextView android:textSize="@dimen/t_2" android:textColor="@color/c_t2" android:id="@id/tv_channel" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/iv_radio_icon" />
+    <RelativeLayout android:id="@id/v_play_pause" android:background="@drawable/bg_home_mirror_card_land_bottom_left" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toLeftOf="@id/v_radio_next" app:layout_constraintTop_toBottomOf="@id/line_port_controller_begin">
+        <ImageView android:id="@id/iv_play_pause" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/home_radio_play_lhu" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/v_radio_next" android:background="@drawable/bg_home_mirror_card_land_bottom_right" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/v_play_pause" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/line_port_controller_begin">
+        <ImageView android:id="@id/iv_radio_next_lhu" android:layout_width="30.0dp" android:layout_height="30.0dp" android:src="@drawable/home_radio_next_lhu" android:layout_centerInParent="true" />
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

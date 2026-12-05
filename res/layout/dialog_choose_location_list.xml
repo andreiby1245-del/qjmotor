@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:paddingTop="8.0dp" android:layout_width="match_parent" android:layout_height="698.0dp" app:bgColor="@color/dialog_bg_white" app:cornerRadius="24.0dp" app:cornerType="rounderTopAll"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/rl_title" android:layout_width="match_parent" android:layout_height="32.0dp" android:paddingHorizontal="@dimen/activity_horizontal_margin">
+        <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_bold" android:id="@id/text_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="请选择所在位置" android:layout_centerHorizontal="true" />
+        <ImageView android:id="@id/image_title_right" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_dialog_close" android:scaleType="fitCenter" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.qianjiang.baselib.customview.CustomLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="36.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" android:layout_marginVertical="12.0dp" app:bgColor="@color/weight_bg_gray" app:cornerRadius="18.0dp" app:cornerType="rounderAll">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/icon_gray_search" android:layout_marginStart="@dimen/common_marginHorizontal" />
+            <EditText android:id="@id/ac_choose_location_list_edit" android:layout_height="match_parent" android:hint="搜索地址" android:inputType="text" android:imeOptions="actionSearch" android:layout_marginStart="@dimen/dp_6" style="@style/single_input" />
+        </com.qianjiang.baselib.customview.CustomLinearLayout>
+    </LinearLayout>
+    <com.scwang.smart.refresh.layout.SmartRefreshLayout android:id="@id/ac_choose_location_list_refresh" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/ac_choose_location_list_recycler" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+</com.qianjiang.baselib.customview.CustomLinearLayout>

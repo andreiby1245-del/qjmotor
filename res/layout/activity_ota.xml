@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_gray" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="OTA升级" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/image_bg" android:layout_width="match_parent" android:layout_height="362.0dp" />
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_gravity="center_horizontal" android:id="@id/image_ota_status" android:layout_width="182.0dp" android:layout_height="182.0dp" android:layout_marginTop="142.0dp" android:src="@drawable/ic_ota_new" />
+                <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp">
+                    <TextView android:textSize="@dimen/font_max" android:textColor="@color/font_bold" android:layout_gravity="center_horizontal" android:id="@id/text_ota_status" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <ImageView android:layout_gravity="center_vertical" android:id="@id/image_circle_status" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_progress_circle" android:layout_marginStart="8.0dp" app:tint="@color/font_bold" />
+                </LinearLayout>
+                <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_medium" android:layout_gravity="center_horizontal" android:id="@id/text_ota_size" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" />
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_ota_info" android:background="@drawable/shape_bg_ffffff_radius_12" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_marginHorizontal="12.0dp">
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_ota" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                    <TextView android:textColor="@color/font_regular" android:id="@id/text_ota_desc" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="了解本次升级说明" android:layout_marginStart="16.0dp" android:layout_marginVertical="12.0dp" />
+                </LinearLayout>
+                <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="12.0dp" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                    <TextView android:textSize="@dimen/font_big" android:textStyle="bold" android:textColor="@color/font_bold" android:id="@id/text_attention_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" android:text="车辆升级注意事项" android:layout_marginStart="@dimen/common_marginHorizontal" />
+                    <TextView android:textColor="@color/font_regular" android:id="@id/text_attention" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:text="1.本次升级时仪表处于息屏状态，属正常现象，请耐心等待；\n2.车辆处于网络通畅区域；\n3.车辆处于上电未点火状态，且升级过程中禁止关闭电源或使用车辆，避免升级失败；\n4.升级前，请关闭大灯及其他用电设备，避免电量消耗过快造成升级失败；\n5.升级存在风险，如有任何疑问，请联系附近授权门店或致电官方客服" android:lineSpacingMultiplier="1.3" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+                    <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_regular" android:gravity="center_vertical" android:id="@id/text_update_condition_acc" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12.0dp" android:text="车辆保持上电状态" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+                    <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_regular" android:gravity="center_vertical" android:id="@id/text_update_condition_speed" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="车辆车速及转速=0" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+                    <TextView android:textSize="@dimen/font_big" android:textColor="@color/font_regular" android:gravity="center_vertical" android:id="@id/text_update_condition_voltage" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="12.0dp" android:text="中控电池电压>=11V" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+                </com.qianjiang.baselib.customview.CustomLinearLayout>
+                <ProgressBar android:id="@id/progress" android:visibility="gone" android:layout_width="match_parent" android:layout_height="4.0dp" android:layout_marginTop="40.0dp" android:max="100" android:progressDrawable="@drawable/shape_ota_percent" android:layout_marginHorizontal="32.0dp" style="@android:style/Widget.ProgressBar.Horizontal" />
+                <TextView android:layout_gravity="center_horizontal" android:id="@id/text_progress" android:visibility="gone" android:layout_marginTop="@dimen/common_marginVertical" style="@style/font_color_bold" />
+                <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:id="@id/rl_update_condition" android:padding="@dimen/common_marginHorizontal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                    <TextView android:textStyle="bold" android:id="@id/text_update_condition_title" android:text="检查结果" android:drawablePadding="6.0dp" style="@style/font_color_bold" />
+                    <TextView android:textColor="@color/_d7000f" android:id="@id/text_update_condition" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" android:text="1.车辆未处于上电状态，请先将车辆上电；\n2.车辆车速或转速不等于0，请将车速及转速控制为0；\n3.中控电池电压过低，请先给中控电池充电；" android:lineSpacingMultiplier="1.5" />
+                </com.qianjiang.baselib.customview.CustomLinearLayout>
+            </LinearLayout>
+        </RelativeLayout>
+    </ScrollView>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_image_agree" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginHorizontal">
+        <ImageView android:id="@id/image_agree" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/ic_unchoose_gray" android:layout_marginStart="@dimen/common_marginHorizontal" />
+        <TextView android:textColor="@color/font_regular" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="我已知晓车辆升级注意事项" android:layout_marginStart="5.0dp" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:gravity="center" android:id="@id/text_expected_time" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" />
+        <Button android:id="@id/btn_ota_update" android:visibility="gone" android:layout_margin="@dimen/common_marginHorizontal" android:text="立即下载" style="@style/form_btn" />
+    </LinearLayout>
+</LinearLayout>

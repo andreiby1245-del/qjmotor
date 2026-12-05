@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_gravity="center" android:id="@id/v_root" android:background="@drawable/theme_phone_dialog_base_bg" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textColor="@color/black" android:id="@id/offlinemap_title" android:layout_width="match_parent" android:layout_height="@dimen/prompt_dialog_title_height" android:text="@string/select_offlinemap_path_title" style="@style/prompt_dialog_title_font" />
+    <View android:id="@id/title_sperator" android:background="#bcbcbc" android:layout_width="match_parent" android:layout_height="@dimen/x1" android:layout_below="@id/offlinemap_title" />
+    <RelativeLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_internal" android:visibility="visible" android:layout_width="match_parent" android:layout_height="@dimen/x220" android:layout_below="@id/title_sperator">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x48" android:layout_marginRight="@dimen/x48" android:layout_alignParentLeft="true">
+            <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/black" android:id="@id/internal_path_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/internal_path" />
+            <TextView android:textSize="@dimen/px_text_size_small" android:textColor="@color/black_0_8" android:id="@id/internal_path_description" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <ImageView android:id="@id/img_internal_radio" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <View android:id="@id/internal_external_sperator" android:background="#bcbcbc" android:layout_width="match_parent" android:layout_height="@dimen/x1" android:layout_below="@id/ll_internal" />
+    <RelativeLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_external" android:visibility="visible" android:layout_width="match_parent" android:layout_height="@dimen/x220" android:layout_below="@id/internal_external_sperator">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x48" android:layout_marginRight="@dimen/x48" android:layout_alignParentLeft="true">
+            <TextView android:textSize="@dimen/text_size_normal" android:textColor="@color/black" android:id="@id/external_path_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/ext_path" />
+            <TextView android:textSize="@dimen/px_text_size_small" android:textColor="@color/black_0_8" android:id="@id/external_path_description" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <ImageView android:id="@id/img_external_radio" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <ProgressBar android:id="@id/pb_coping" android:visibility="gone" android:layout_width="@dimen/x200" android:layout_height="@dimen/x200" android:layout_marginTop="@dimen/x120" android:layout_marginBottom="@dimen/x120" android:indeterminateDrawable="@drawable/foot_mark_list_view_head_progress_bar" android:layout_below="@id/ll_external" android:layout_centerInParent="true" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_cancle_ok" android:layout_width="match_parent" android:layout_height="@dimen/prompt_dialog_title_height" android:layout_below="@id/pb_coping">
+        <TextView android:id="@id/tv_cancel" android:background="@drawable/theme_phone_dialog_base_cancel_bg" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/easy_conn_dialog_cancel" android:layout_weight="1.0" style="@style/offlinemap_dialog_cancel_font" />
+        <View android:id="@id/v_line" android:background="@color/one_pixel_divider" android:layout_width="@dimen/x1" android:layout_height="match_parent" android:layout_below="@id/ll_external" />
+        <TextView android:id="@id/tv_enter" android:background="@drawable/theme_phone_dialog_base_ensure_bg" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/easy_conn_dialog_ok" android:layout_weight="1.0" style="@style/offlinemap_dialog_sure_font" />
+    </LinearLayout>
+    <View android:id="@id/sperator_cancel_ok" android:background="@color/one_pixel_divider" android:layout_width="match_parent" android:layout_height="@dimen/x1" android:layout_above="@id/ll_cancle_ok" />
+</RelativeLayout>

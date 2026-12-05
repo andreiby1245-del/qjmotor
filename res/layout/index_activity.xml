@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@color/page_bg_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ac_index_image" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" />
+    <com.qianjiang.baselib.customview.StateButton android:textSize="@dimen/font_small" android:layout_gravity="end" android:id="@id/ac_index_skip" android:padding="@dimen/dp_0" android:layout_width="@dimen/dp_60" android:layout_height="@dimen/dp_30" android:layout_margin="@dimen/common_margin" android:text="跳过" app:normalStrokeColor="@color/adb6c5" app:normalStrokeWidth="@dimen/dp_1" app:normalTextColor="@color/adb6c5" app:pressedTextColor="@color/adb6c5" app:radius="@dimen/dp_10" />
+</FrameLayout>

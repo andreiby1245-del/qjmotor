@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <external-path name="root" path="." />
+    <external-cache-path name="tempPictures" path="TempPictures" />
+    <cache-path name="cachePath" path="/cache" />
+    <cache-path name="cache" path="nim/file/" />
+</paths>

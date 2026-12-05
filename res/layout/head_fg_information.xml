@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/head_fg_information_recycler" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+    <TextView android:textStyle="bold" android:id="@id/head_fg_information_title" android:visibility="gone" android:layout_marginTop="16.0dp" android:text="精品文章" android:layout_marginStart="@dimen/common_marginHorizontal" style="@style/font_color_bold_big" />
+</LinearLayout>

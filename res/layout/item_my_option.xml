@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/item_my_option_icon" android:layout_width="32.0dp" android:layout_height="32.0dp" android:scaleType="centerCrop" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/item_my_option_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_option_my_car_tip" android:layout_alignParentEnd="true" />
+    <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_regular" android:id="@id/item_my_option_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:layout_below="@id/item_my_option_icon" android:layout_centerHorizontal="true" />
+</RelativeLayout>

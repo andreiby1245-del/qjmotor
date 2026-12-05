@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/x36" android:textColor="@color/white_0_5" android:gravity="center_vertical" android:id="@id/tv_title_desc1" android:paddingLeft="@dimen/x54" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x30" android:layout_marginBottom="@dimen/x30" android:text="@string/update_finish_connect_and_retry" />
+    <TextView android:textSize="@dimen/x36" android:textColor="@color/white_0_5" android:gravity="center_vertical" android:id="@id/tv_title_desc2" android:paddingLeft="@dimen/x54" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/x30" android:text="传输成功后,打开应用安装后即可完成更新" android:layout_below="@id/tv_title_desc1" />
+</RelativeLayout>

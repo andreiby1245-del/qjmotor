@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:background="@drawable/shape_bg_ffffff_radius_4" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginVertical="@dimen/common_marginVertical">
+        <ImageView android:id="@id/item_material_link_icon" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_material_pdf" android:scaleType="centerInside" android:layout_marginStart="@dimen/common_marginHorizontal" />
+        <TextView android:textStyle="bold" android:id="@id/item_material_link_name" android:layout_weight="1.0" android:layout_marginStart="8.0dp" style="@style/font_color_bold" />
+        <TextView android:textSize="@dimen/font_small" android:textColor="#00af98" android:id="@id/item_material_link_copy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="复制链接" android:layout_alignParentRight="true" android:layout_marginEnd="@dimen/common_marginHorizontal" />
+    </LinearLayout>
+    <TextView android:id="@id/item_material_link_desc" android:visibility="gone" android:layout_marginBottom="@dimen/common_marginVertical" android:lineSpacingMultiplier="1.2" android:layout_marginHorizontal="@dimen/common_marginHorizontal" style="@style/font_color_bold" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/item_material_link_recycle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/common_marginVertical" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+    <Button android:id="@id/item_material_link_open" android:visibility="gone" android:layout_height="36.0dp" android:layout_marginTop="80.0dp" android:layout_marginBottom="@dimen/common_marginVertical" android:text="直接打开" android:layout_marginHorizontal="@dimen/common_marginHorizontal" style="@style/form_btn" />
+</LinearLayout>

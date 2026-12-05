@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/item_motor_choose_sku_parts_ll" android:layout_width="match_parent" android:layout_height="80.0dp" android:layout_marginTop="@dimen/common_marginVertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/item_motor_choose_sku_parts_item_cover" android:layout_width="80.0dp" android:layout_height="80.0dp" android:scaleType="centerCrop" android:layout_marginStart="@dimen/common_marginHorizontal" />
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginStart="@dimen/common_marginHorizontal">
+        <TextView android:id="@id/item_motor_choose_sku_parts_item_title" style="@style/font_color_bold" />
+        <TextView android:ellipsize="end" android:id="@id/item_motor_choose_sku_parts_item_desc" android:maxLines="2" android:layout_weight="1.0" android:lineSpacingMultiplier="1.1" style="@style/font_color_light_small" />
+        <TextView android:id="@id/item_motor_choose_sku_parts_item_price" style="@style/font_color_bold" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/item_motor_choose_sku_parts_item_checkbox" android:layout_width="48.0dp" android:layout_height="54.0dp" android:src="@drawable/selector_check_state_yellow" android:scaleType="centerInside" />
+</LinearLayout>

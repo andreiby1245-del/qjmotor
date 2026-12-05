@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/motor_tab_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.scwang.smart.refresh.layout.SmartRefreshLayout android:id="@id/fg_car_main_refresh" android:layout_width="match_parent" android:layout_height="match_parent" app:srlEnableLoadMore="false" app:srlEnablePreviewInEditMode="true" app:srlEnableRefresh="true">
+        <com.scwang.smart.refresh.header.ClassicsHeader android:id="@id/fg_car_main_refresh_header" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="30.0dp" app:srlTextFailed="刷新车辆状态失败" app:srlTextFinish="刷新车辆状态成功" app:srlTextRefreshing="正在刷新车辆状态..." app:srlTextRelease="释放立即刷新车辆状态" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <androidx.core.widget.NestedScrollView android:id="@id/fg_car_main_scroll" android:layout_width="match_parent" android:layout_height="match_parent">
+                <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ImageView android:id="@id/fg_car_main_motor_bg" android:layout_width="match_parent" android:layout_height="450.0dp" android:src="@drawable/ic_vehicle_bg" android:scaleType="centerCrop" />
+                    <com.airbnb.lottie.LottieAnimationView android:id="@id/lottie_ele_charging_state" android:visibility="gone" android:layout_width="match_parent" android:layout_height="375.0dp" android:layout_marginTop="32.0dp" app:lottie_fileName="ele_charging_state.json" app:lottie_loop="true" />
+                    <LinearLayout android:orientation="vertical" android:id="@id/fg_car_main_content" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="58.0dp">
+                                <androidx.recyclerview.widget.RecyclerView android:id="@id/fg_car_main_warn_recycler" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_marginTop="20.0dp" android:layout_marginEnd="20.0dp" android:layout_alignParentEnd="true" />
+                                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignTop="@id/fg_car_main_warn_recycler" android:layout_marginStart="@dimen/common_marginHorizontal">
+                                    <LinearLayout android:orientation="horizontal" android:id="@id/fg_car_main_endurance_ll" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                        <TextView android:textSize="32.0sp" android:textColor="@color/font_bold" android:id="@id/text_endurance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" android:fontFamily="@font/harmony_sans_light" />
+                                        <TextView android:textSize="@dimen/font_min" android:textColor="@color/font_medium" android:id="@id/text_endurance_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="km" android:layout_marginStart="2.0dp" />
+                                        <ImageView android:id="@id/image_endurance_tip" android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginTop="16.0dp" android:src="@drawable/ic_tips" android:scaleType="centerCrop" />
+                                    </LinearLayout>
+                                    <LinearLayout android:gravity="center_vertical" android:layout_gravity="end" android:orientation="vertical" android:id="@id/ll_ele_power" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
+                                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                            <TextView android:id="@id/text_ele_power" android:fontFamily="@font/harmony_sans_light" app:drawableStartCompat="@drawable/ic_motor_ele_normal" style="@style/font_color_bold" />
+                                            <TextView android:id="@id/text_ele_charger" android:layout_marginStart="2.0dp" style="@style/font_color_medium_small" />
+                                        </LinearLayout>
+                                        <com.qianjiang.baselib.customview.ParallelogramProgressBar android:id="@id/bar_ele_power" android:layout_width="100.0dp" android:layout_height="4.0dp" android:layout_marginTop="4.0dp" app:progressBgColor="@color/progress_background" app:progressLowColor="@color/_d7000f" app:progressNormalColor="@color/progress_select" app:progressValue="0" app:skewOffset="2.0dp" />
+                                    </LinearLayout>
+                                    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_oil_power" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp">
+                                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                            <TextView android:gravity="center" android:id="@id/text_oil_power_oil" android:visibility="visible" android:layout_height="match_parent" android:drawablePadding="2.0dp" android:fontFamily="@font/harmony_sans_light" app:drawableStartCompat="@drawable/ic_motor_oil_normal" style="@style/font_color_bold_small" />
+                                            <TextView android:gravity="center" android:id="@id/text_oil_power_battery" android:visibility="visible" android:layout_height="match_parent" android:drawablePadding="2.0dp" android:fontFamily="@font/harmony_sans_light" android:layout_marginStart="8.0dp" app:drawableStartCompat="@drawable/ic_motor_battery_normal" style="@style/font_color_bold_small" />
+                                        </LinearLayout>
+                                        <com.qianjiang.baselib.customview.DiamondProgressBar android:id="@id/bar_oil_power" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" app:dpb_paraHeight="4.0dp" app:dpb_paraWidth="15.0dp" app:dpb_selectedColor="@color/progress_select" app:dpb_skewOffset="2.0dp" app:dpb_spacing="1.0dp" app:dpb_unselectedColor="@color/progress_background" />
+                                    </LinearLayout>
+                                </LinearLayout>
+                            </RelativeLayout>
+                            <RelativeLayout android:id="@id/fg_car_main_motor_rl" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp">
+                                <ImageView android:id="@id/fg_car_main_motor_image" android:layout_width="280.0dp" android:layout_height="184.0dp" android:src="@drawable/ic_motor_place" android:scaleType="fitCenter" android:layout_centerHorizontal="true" />
+                                <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_ota" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                                    <TextView android:textSize="@dimen/font_max" android:textStyle="bold" android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="正在更新" />
+                                    <TextView android:text="可能需要等待几分钟" style="@style/font_color_medium_small" />
+                                    <ProgressBar android:id="@id/bar_ota" android:layout_width="280.0dp" android:layout_height="4.0dp" android:layout_marginTop="16.0dp" android:max="100" android:progressDrawable="@drawable/shape_ele_endurance_normal" style="@android:style/Widget.ProgressBar.Horizontal" />
+                                    <TextView android:textColor="@color/font_bold" android:id="@id/text_ota_progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="安装中 56%" />
+                                </LinearLayout>
+                            </RelativeLayout>
+                            <TextView android:textColor="@color/font_bold" android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:id="@id/fg_car_main_lock_tip" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="22.0dp" android:text="您需要按下车辆点火开关启动车辆" android:drawablePadding="8.0dp" android:drawableStart="@drawable/icon_condition_project_fault" />
+                        </LinearLayout>
+                        <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:id="@id/ll_ele_normal" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal_10" app:bgColor="@color/weight_bg_white" app:cornerRadius="16.0dp" app:cornerType="rounderAll">
+                            <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_ele_normal" android:paddingBottom="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="12.0dp" />
+                        </com.qianjiang.baselib.customview.CustomLinearLayout>
+                        <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:id="@id/fg_car_main_map_ll" android:visibility="gone" android:clipChildren="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal_10" app:bgColor="@color/weight_bg_white" app:cornerRadius="16.0dp" app:cornerType="rounderAll">
+                            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp" app:cardCornerRadius="14.0dp" app:cardElevation="0.0dp">
+                                <fragment android:id="@id/map" android:layout_width="match_parent" android:layout_height="100.0dp" class="com.amap.api.maps.SupportMapFragment" />
+                            </androidx.cardview.widget.CardView>
+                            <LinearLayout android:orientation="horizontal" android:id="@id/ll_map_address" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7.0dp" android:layout_marginBottom="12.0dp" android:layout_marginHorizontal="14.0dp">
+                                <TextView android:textSize="@dimen/font_small" android:id="@id/fg_car_main_map_address" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:lineSpacingMultiplier="1.2" />
+                                <TextView android:textSize="@dimen/font_small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="导航" android:drawablePadding="4.0dp" android:drawableStart="@drawable/ic_dealer_navigation" />
+                            </LinearLayout>
+                        </com.qianjiang.baselib.customview.CustomLinearLayout>
+                        <com.qianjiang.baselib.customview.CustomRelativeLayout android:id="@id/fg_car_main_track_ll" android:visibility="gone" android:layout_width="match_parent" android:layout_height="114.0dp" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal_10" android:paddingHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/weight_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+                            <TextView android:layout_marginTop="@dimen/common_marginVertical" android:text="最近行程" style="@style/font_color_bold" />
+                            <TextView android:id="@id/fg_car_main_track_all" android:layout_marginTop="@dimen/common_marginVertical" android:text="全部行程" android:drawableEnd="@drawable/ic_gray_arrow_right" android:layout_alignParentEnd="true" style="@style/font_color_medium" />
+                            <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/fg_car_main_track_all" android:layout_marginVertical="10.0dp">
+                                <TextView android:id="@id/fg_car_main_track_empty" android:visibility="gone" android:text="您近日未骑行，暂无精彩数据哦" android:layout_centerVertical="true" style="@style/font_color_regular_small" />
+                                <LinearLayout android:orientation="horizontal" android:id="@id/fg_car_main_track_excellent_ll" android:layout_width="match_parent" android:layout_height="match_parent">
+                                    <RelativeLayout android:id="@id/fg_car_main_track_oil_rl" android:visibility="visible" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="5.0">
+                                        <TextView android:textSize="32.0sp" android:textColor="@color/font_bold" android:id="@id/fg_car_main_track_oil" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:fontFamily="@font/harmony_sans_medium" />
+                                        <TextView android:textColor="@color/font_medium" android:id="@id/fg_car_main_track_oil_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="L/100km" android:layout_alignBaseline="@id/fg_car_main_track_oil" android:layout_marginStart="2.0dp" android:layout_toEndOf="@id/fg_car_main_track_oil" />
+                                    </RelativeLayout>
+                                    <View android:background="@color/line" android:layout_width="0.5dp" android:layout_height="match_parent" />
+                                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="4.0" android:layout_marginHorizontal="12.0dp">
+                                        <LinearLayout android:gravity="end|center" android:orientation="horizontal" android:id="@id/fg_car_main_track_ll_1" android:layout_width="match_parent" android:layout_height="4.0dp" android:layout_weight="1.0">
+                                            <ImageView android:id="@id/fg_car_main_track_image_1" android:layout_width="20.0dp" android:layout_height="20.0dp" android:scaleType="centerInside" />
+                                            <TextView android:textColor="@color/font_bold" android:id="@id/fg_car_main_track_1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                                        </LinearLayout>
+                                        <LinearLayout android:gravity="end|center" android:orientation="horizontal" android:id="@id/fg_car_main_track_ll_2" android:visibility="visible" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                                            <ImageView android:id="@id/fg_car_main_track_image_2" android:layout_width="20.0dp" android:layout_height="20.0dp" android:scaleType="centerInside" />
+                                            <TextView android:textColor="@color/font_bold" android:id="@id/fg_car_main_track_2" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                                        </LinearLayout>
+                                    </LinearLayout>
+                                </LinearLayout>
+                            </RelativeLayout>
+                        </com.qianjiang.baselib.customview.CustomRelativeLayout>
+                        <com.qianjiang.baselib.customview.CustomLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/fg_car_main_community_ll" android:visibility="gone" android:layout_width="match_parent" android:layout_height="72.0dp" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal_10" android:paddingHorizontal="@dimen/common_marginHorizontal" app:bgColor="@color/weight_bg_white" app:cornerRadius="16.0dp" app:cornerType="rounderAll">
+                            <ImageView android:layout_gravity="center_vertical" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_ele_service_community" />
+                            <TextView android:ellipsize="end" android:id="@id/fg_car_main_community_title" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="@dimen/common_marginHorizontal" style="@style/font_color_bold" />
+                            <TextView android:textStyle="bold" android:textColor="@color/_333333" android:id="@id/fg_car_main_community_number" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <TextView android:text="车友正在讨论" android:layout_marginStart="2.0dp" style="@style/font_color_medium" />
+                            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_gray_arrow_right" android:scaleType="centerInside" />
+                        </com.qianjiang.baselib.customview.CustomLinearLayout>
+                        <LinearLayout android:orientation="vertical" android:id="@id/ll_ele_height" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/common_marginHorizontal_10">
+                            <TextView android:textSize="@dimen/font_big" android:textStyle="bold" android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="12.0dp" android:text="更多功能" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+                            <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_control_height" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="5.0dp" />
+                        </LinearLayout>
+                        <LinearLayout android:orientation="vertical" android:id="@id/ll_ele_service" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:layout_marginBottom="40.0dp" android:layout_marginHorizontal="@dimen/common_marginHorizontal_10">
+                            <TextView android:textSize="@dimen/font_big" android:textStyle="bold" android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="12.0dp" android:text="更多服务" android:layout_marginHorizontal="@dimen/common_marginHorizontal" />
+                            <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_service" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="5.0dp" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <ViewStub android:id="@id/fg_car_main_failure" android:layout="@layout/empty_failure" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="350.0dp" />
+                </RelativeLayout>
+            </androidx.core.widget.NestedScrollView>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <View android:id="@id/fg_car_main_bar" android:background="@color/transparent_moto" android:layout_width="match_parent" android:layout_height="@dimen/status_bar_height" />
+                <LinearLayout android:orientation="horizontal" android:id="@id/fg_car_main_head" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/common_marginHorizontal_new">
+                    <TextView android:textSize="@dimen/font_pro" android:textColor="@color/font_bold" android:ellipsize="end" android:id="@id/fg_car_main_motor_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="钱江智行" android:drawablePadding="@dimen/dp_6" android:fontFamily="@font/harmony_sans_regular" />
+                    <View android:layout_width="0.0dp" android:layout_height="1.0dp" android:layout_weight="1.0" />
+                    <ImageView android:id="@id/image_net_status" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_net_offline" android:scaleType="centerCrop" android:layout_marginEnd="2.0dp" />
+                    <ImageView android:id="@id/image_ble_status" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_blue_disconnect" android:scaleType="centerCrop" android:layout_marginEnd="2.0dp" />
+                    <ImageView android:id="@id/image_motor_msg" android:layout_width="32.0dp" android:layout_height="32.0dp" android:src="@drawable/ic_car_tab_msg" android:scaleType="centerCrop" app:tint="@color/font_bold" />
+                </LinearLayout>
+            </LinearLayout>
+        </RelativeLayout>
+    </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+    <com.qianjiang.ranyoumotorcycle.widget.DragMobilePanelButton android:id="@id/fg_car_panel" android:background="@drawable/ic_mobile_panel" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="80.0dp" android:layout_alignParentBottom="true" android:layout_alignParentEnd="true" />
+</RelativeLayout>

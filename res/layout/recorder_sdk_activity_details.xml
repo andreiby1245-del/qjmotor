@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:background="?recorderSdkBackgroundColor" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.hjq.bar.TitleBar android:id="@id/title_bar" android:background="?recorderSdkBackgroundColor" android:layout_width="match_parent" android:layout_height="@dimen/dp_55" app:leftIcon="?recorderSdkIconLeft" app:leftIconHeight="@dimen/dp_24" app:leftIconWidth="@dimen/dp_24" app:lineVisible="false" app:title="" app:titleColor="?recorderSdktitleColor" app:titleSize="@dimen/sp_16" />
+    <LinearLayout android:id="@id/ll_video" android:layout_width="match_parent" android:layout_height="@dimen/dp_211" android:layout_below="@id/title_bar">
+        <com.example.mylibrary.base.base.widget.VWJZPlayer android:id="@id/jz_video" android:layout_width="match_parent" android:layout_height="@dimen/dp_211" />
+    </LinearLayout>
+    <ImageView android:id="@id/imgDark" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/dp_300" android:src="@drawable/recorder_sdk_icon_sdk_dark" android:scaleType="fitXY" android:layout_alignParentBottom="true" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/dp_40" android:layout_alignParentBottom="true" android:layout_marginHorizontal="@dimen/dp_24">
+        <LinearLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/img_file" android:layout_width="@dimen/dp_48" android:layout_height="@dimen/dp_48" android:src="?recorderSdkIconFile" />
+            <Space android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <ImageView android:id="@id/img_pictures" android:layout_width="@dimen/dp_80" android:layout_height="@dimen/dp_80" android:src="@drawable/recorder_sdk_icon_pictures" />
+            <Space android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <ImageView android:id="@id/img_switch" android:layout_width="@dimen/dp_80" android:layout_height="@dimen/dp_80" android:src="@drawable/recorder_sdk_icon_stop" />
+            <Space android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <ImageView android:id="@id/img_setting" android:layout_width="@dimen/dp_48" android:layout_height="wrap_content" android:src="?recorderSdkIconSetting" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

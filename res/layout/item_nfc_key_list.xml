@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qianjiang.baselib.customview.SwipeMenuLayout android:id="@id/item_nfc_key_swipe_layout" android:layout_width="match_parent" android:layout_height="160.0dp" android:layout_marginVertical="8.0dp" app:isClickMenuAndClose="false" app:isEnableLeftMenu="false" app:isEnableSwipe="true" app:isOpenChoke="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginHorizontal="12.0dp">
+            <ImageView android:background="@drawable/ic_nfc_key_bg" android:layout_width="match_parent" android:layout_height="160.0dp" android:scaleType="centerCrop" />
+            <LinearLayout android:id="@id/ll_nickname" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+                <EditText android:textSize="@dimen/font_big" android:textColor="@color/always_white" android:id="@id/item_nfc_key_list_edit" android:background="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:singleLine="true" android:maxLength="10" android:inputType="text" android:imeOptions="actionDone" android:layout_marginStart="@dimen/common_marginHorizontal" />
+                <ImageView android:layout_gravity="center_vertical" android:id="@id/image_edit" android:layout_width="24.0dp" android:layout_height="match_parent" android:src="@drawable/ic_option_my_feedback" android:scaleType="centerInside" android:layout_marginStart="5.0dp" app:tint="@color/white" />
+            </LinearLayout>
+            <TextView android:textColor="@color/font_regular" android:id="@id/item_nfc_key_list_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_below="@id/ll_nickname" android:layout_marginStart="@dimen/common_marginHorizontal" />
+        </RelativeLayout>
+    </RelativeLayout>
+    <com.qianjiang.baselib.customview.CustomTextView android:textColor="@color/always_white" android:gravity="center" android:id="@id/item_nfc_key_menu" android:background="@color/_d7000f" android:layout_width="62.0dp" android:layout_height="match_parent" android:text="删除" android:layout_marginStart="12.0dp" app:bgColor="@color/_d7000f" app:cornerRadius="12.0dp" app:cornerType="rounderAll" />
+</com.qianjiang.baselib.customview.SwipeMenuLayout>

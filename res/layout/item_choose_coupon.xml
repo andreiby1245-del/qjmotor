@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.qianjiang.baselib.customview.CustomLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="80.0dp" android:layout_marginTop="8.0dp" android:layout_marginHorizontal="12.0dp" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="100.0dp">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/font_small" android:textColor="@color/_d7000f" android:id="@id/item_choose_coupon_money_tag" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="￥" />
+            <TextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="@color/_d7000f" android:id="@id/item_choose_coupon_money" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <TextView android:id="@id/item_choose_coupon_bounds" android:text="无门槛" style="@style/font_color_bold_small" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="8.0dp">
+        <TextView android:textStyle="bold" android:ellipsize="end" android:id="@id/item_choose_coupon_title" android:text="老拉新【代金券】" style="@style/font_color_bold" />
+        <TextView android:textSize="@dimen/font_min" android:ellipsize="end" android:id="@id/item_choose_coupon_time" android:layout_marginTop="2.0dp" android:text="有效期至2023/03/07" style="@style/font_color_medium" />
+    </LinearLayout>
+    <ImageView android:id="@id/item_choose_coupon_choose" android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_unchoose_gray" android:scaleType="centerInside" android:layout_marginEnd="@dimen/common_marginHorizontal" />
+</com.qianjiang.baselib.customview.CustomLinearLayout>

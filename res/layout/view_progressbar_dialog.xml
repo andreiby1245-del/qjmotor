@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/bsdz_bg_dialog" android:paddingTop="20.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="60.0dp" android:minWidth="250.0dp" android:layout_centerInParent="true">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="14.0dp">
+            <TextView android:textSize="16.0sp" android:textColor="@android:color/black" android:gravity="center" android:id="@id/txt_progress" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginRight="15.0dp" android:layout_centerVertical="true" />
+            <TextView android:textSize="16.0sp" android:textColor="@android:color/black" android:gravity="center" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="15.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <ProgressBar android:textSize="16.0sp" android:id="@id/progressBar" android:layout_width="match_parent" android:layout_height="5.0dp" android:layout_marginLeft="15.0dp" android:layout_marginRight="15.0dp" android:layout_marginBottom="6.0dp" android:max="100" android:progressDrawable="@drawable/bsdz_bg_prgress_drawble" style="@style/Widget.AppCompat.ProgressBar.Horizontal" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/red" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dp" android:layout_marginRight="15.0dp" android:layout_marginBottom="20.0dp" android:text="@string/reminder" />
+    </LinearLayout>
+</RelativeLayout>

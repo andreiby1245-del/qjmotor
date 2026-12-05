@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/px_text_size_small" android:textColor="@color/color_text_whiteB" android:gravity="center_vertical" android:id="@id/tv_hint" android:layout_width="match_parent" android:layout_height="@dimen/x80" android:layout_marginLeft="@dimen/x40" />
+    <View android:background="#9b9b9b" android:layout_width="match_parent" android:layout_height="@dimen/x2" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="match_parent" android:layout_height="@dimen/x220" android:layout_marginLeft="@dimen/x40" android:layout_marginRight="@dimen/x40">
+        <EditText android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/edit_text" android:background="@color/transparent" android:longClickable="false" android:layout_width="0.0dp" android:layout_height="match_parent" android:singleLine="true" android:maxLength="20" android:layout_weight="1.0" android:imeOptions="flagNoExtractUi" />
+        <ImageView android:id="@id/iv_delete" android:background="@drawable/controller_history_and_fav_guide_close_nomal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x40" />
+    </LinearLayout>
+    <View android:background="#9b9b9b" android:layout_width="match_parent" android:layout_height="@dimen/x2" />
+    <TextView android:textSize="@dimen/px_text_size_small" android:textColor="@color/color_text_whiteB" android:gravity="center_vertical" android:id="@id/tv_action_hint" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/x80" android:layout_marginLeft="@dimen/x40" />
+</LinearLayout>

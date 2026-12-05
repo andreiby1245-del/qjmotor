@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/item_conform_choose_motor_ll" android:layout_width="match_parent" android:layout_height="104.0dp" android:paddingHorizontal="@dimen/common_marginHorizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/item_conform_choose_motor_icon" android:layout_width="80.0dp" android:layout_height="72.0dp" android:scaleType="centerInside" />
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/common_marginHorizontal">
+        <TextView android:textStyle="bold" android:id="@id/item_conform_choose_motor_name" style="@style/font_color_bold_big" />
+        <TextView android:textStyle="bold" android:id="@id/item_conform_choose_motor_number" android:layout_marginTop="4.0dp" style="@style/font_color_medium_small" />
+        <TextView android:textSize="@dimen/font_small" android:textStyle="bold" android:textColor="#ff3232" android:id="@id/item_conform_choose_motor_error" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="该车辆不满足商品购买条件" />
+    </LinearLayout>
+</LinearLayout>

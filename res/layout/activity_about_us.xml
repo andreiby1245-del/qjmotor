@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_gray" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_about_us_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="关于我们" />
+    <com.makeramen.roundedimageview.RoundedImageView android:layout_gravity="center_horizontal" android:id="@id/ac_about_us_lunch" android:layout_width="@dimen/dp_80" android:layout_height="@dimen/dp_80" android:layout_marginTop="@dimen/dp_40" android:src="@mipmap/icon_launcher" app:riv_corner_radius="@dimen/dp_12" />
+    <TextView android:layout_gravity="center_horizontal" android:id="@id/ac_about_us_name" android:layout_marginTop="@dimen/dp_10" android:text="@string/app_name" style="@style/font_color_bold_big" />
+    <TextView android:layout_gravity="center_horizontal" android:id="@id/ac_about_us_version" android:layout_marginTop="@dimen/dp_2" android:text="0.0.0" style="@style/font_color_regular" />
+    <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/common_marginHorizontal" app:bgColor="@color/region_bg_white" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+        <TextView android:textColor="@color/font_bold" android:id="@id/ac_about_us_agreement" android:padding="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="用户协议" app:drawableEndCompat="@drawable/ic_gray_arrow_right" />
+        <include layout="@layout/com_line_margin" />
+        <TextView android:textColor="@color/font_bold" android:id="@id/ac_about_us_privacy" android:padding="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="隐私条款" app:drawableEndCompat="@drawable/ic_gray_arrow_right" />
+        <include layout="@layout/com_line_margin" />
+        <TextView android:textColor="@color/font_bold" android:id="@id/ac_about_us_update" android:padding="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="版本检测" app:drawableEndCompat="@drawable/ic_gray_arrow_right" />
+    </com.qianjiang.baselib.customview.CustomLinearLayout>
+    <TextView android:textSize="@dimen/font_small" android:gravity="bottom" android:layout_gravity="center_horizontal" android:id="@id/ac_about_us_beian" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/common_marginVertical" android:text="备案号：浙ICP备2022007007号-2A" android:layout_weight="1.0" />
+</LinearLayout>

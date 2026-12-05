@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/item_dealer_list_ll" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/common_marginHorizontal_new"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginVertical="@dimen/common_marginVertical">
+            <TextView android:id="@id/item_dealer_list_name" style="@style/font_color_bold_big" />
+            <TextView android:id="@id/item_dealer_list_address" android:layout_marginTop="4.0dp" android:lineSpacingMultiplier="1.2" style="@style/font_color_medium" />
+            <TextView android:id="@id/item_dealer_list_distance" android:layout_marginTop="4.0dp" android:drawablePadding="4.0dp" android:lineSpacingMultiplier="1.2" app:drawableStartCompat="@drawable/ic_dealer_navigation" style="@style/font_color_medium" />
+        </LinearLayout>
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/item_dealer_list_choose" android:layout_width="16.0dp" android:layout_height="16.0dp" android:src="@drawable/ic_line_choose" android:layout_marginStart="20.0dp" app:tint="@color/font_bold" />
+    </LinearLayout>
+</LinearLayout>

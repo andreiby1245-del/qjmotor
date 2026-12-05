@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <drawable name="amap_navi_transparent">#00000000</drawable>
+    <drawable name="black_0_3">@color/black_0_3</drawable>
+    <drawable name="color_drawable">#0e0e19</drawable>
+    <drawable name="color_trans50">#70ffffff</drawable>
+    <drawable name="map_layer_shadow">@color/black_0_6</drawable>
+    <drawable name="material_ic_keyboard_arrow_next_black_24dp">@drawable/material_ic_keyboard_arrow_right_black_24dp</drawable>
+    <drawable name="material_ic_keyboard_arrow_previous_black_24dp">@drawable/material_ic_keyboard_arrow_left_black_24dp</drawable>
+    <drawable name="notification_template_icon_bg">#3333b5e5</drawable>
+    <drawable name="notification_template_icon_low_bg">#0cffffff</drawable>
+    <drawable name="phone_info_land_bg">#16151b</drawable>
+    <drawable name="playing_item_bg_normal">#141623</drawable>
+    <drawable name="playing_item_bg_pressed">#0c0d16</drawable>
+    <drawable name="splash_bg_60">#000000</drawable>
+    <drawable name="transparent">@color/transparent</drawable>
+    <drawable name="white_bg">#ffffff</drawable>
+</resources>

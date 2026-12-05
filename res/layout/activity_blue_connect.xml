@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_blue_connect_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title=" " app:line_Gone="true" app:right_image="@drawable/ic_question_tip_title" />
+    <TextView android:textSize="@dimen/font_pro" android:textStyle="bold" android:textColor="@color/com_black" android:id="@id/ac_blue_connect_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginHorizontal" android:layout_marginStart="@dimen/common_marginHorizontal" />
+    <TextView android:textSize="@dimen/font_default" android:textStyle="bold" android:textColor="@color/font_light" android:id="@id/ac_blue_connect_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:layout_marginStart="@dimen/common_marginHorizontal" />
+    <TextView android:layout_gravity="center_horizontal" android:id="@id/ac_blue_connect_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="72.0dp" />
+    <com.airbnb.lottie.LottieAnimationView android:layout_gravity="center_horizontal" android:id="@id/ac_blue_connect_image" android:layout_width="220.0dp" android:layout_height="220.0dp" android:layout_marginTop="44.0dp" />
+</LinearLayout>

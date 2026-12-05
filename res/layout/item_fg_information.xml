@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/common_marginHorizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginVertical="12.0dp">
+        <ImageView android:id="@id/item_fg_information_icon" android:layout_width="122.0dp" android:layout_height="92.0dp" android:scaleType="centerCrop" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginStart="@dimen/common_marginHorizontal">
+            <TextView android:textStyle="bold" android:id="@id/item_fg_information_title" style="@style/font_color_bold" />
+            <TextView android:ellipsize="end" android:id="@id/item_fg_information_desc" android:layout_height="0.0dp" android:layout_marginTop="4.0dp" android:maxLines="2" android:layout_weight="1.0" android:lineSpacingMultiplier="1.2" style="@style/font_color_medium_small" />
+            <TextView android:id="@id/item_fg_information_time" style="@style/font_color_medium_small" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

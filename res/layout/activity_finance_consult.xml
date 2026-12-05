@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/page_bg_gray" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_finance_consult_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="钱江摩托金融贷款方案" app:right_text_color="@color/_ff5428" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:padding="@dimen/common_marginVertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/font_pro" android:textColor="@color/font_bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="方案咨询" />
+            <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:padding="@dimen/common_marginVertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" app:bgColor="@color/region_bg_white" app:cornerRadius="8.0dp" app:cornerType="rounderAll">
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/common_marginVertical" android:layout_weight="1.0">
+                    <TextView android:textStyle="bold" android:text="姓名" style="@style/font_color_bold" />
+                    <EditText android:textSize="@dimen/font_default" android:textColor="@color/font_regular" android:textColorHint="@color/edit_hint" android:gravity="end|center" android:id="@id/ac_finance_consult_edit_name" android:background="@null" android:layout_width="match_parent" android:layout_height="22.0dp" android:hint="请输入姓名" android:maxLines="1" android:singleLine="true" android:maxLength="8" android:textCursorDrawable="@drawable/shape_cursor_color" />
+                </LinearLayout>
+                <include layout="@layout/com_line" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginVertical="@dimen/common_marginVertical">
+                    <TextView android:textStyle="bold" android:text="手机号码" style="@style/font_color_bold" />
+                    <androidx.appcompat.widget.AppCompatEditText android:textSize="@dimen/font_default" android:textColor="@color/font_regular" android:textColorHint="@color/edit_hint" android:gravity="end|center" android:id="@id/ac_finance_consult_edit_phone" android:background="@null" android:layout_width="match_parent" android:layout_height="22.0dp" android:hint="请输入手机号码" android:maxLines="1" android:lines="1" android:singleLine="true" android:maxLength="11" android:inputType="phone" android:textCursorDrawable="@drawable/shape_cursor_color" />
+                </LinearLayout>
+                <include layout="@layout/com_line" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" android:layout_weight="1.0">
+                    <TextView android:textStyle="bold" android:text="经销商" style="@style/font_color_bold" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="12.0dp">
+                        <TextView android:textSize="@dimen/font_default" android:textColor="@color/font_light" android:gravity="center_vertical" android:id="@id/ac_finance_consult_dealer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0" app:drawableEndCompat="@drawable/ic_gray_arrow_right" />
+                        <TextView android:textSize="@dimen/font_small" android:textColor="@color/edit_hint" android:id="@id/ac_finance_consult_dealer_address" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingVertical="2.0dp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </com.qianjiang.baselib.customview.CustomLinearLayout>
+            <com.qianjiang.baselib.customview.CustomRelativeLayout android:padding="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" app:bgColor="@color/region_bg_white" app:cornerRadius="8.0dp" app:cornerType="rounderAll">
+                <TextView android:textSize="@dimen/font_pro" android:textColor="@color/font_bold" android:id="@id/ac_finance_consult_result_model" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentStart="true" />
+                <TextView android:textColor="@color/font_bold" android:ellipsize="end" android:id="@id/ac_finance_consult_result_config" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_6" android:layout_below="@id/ac_finance_consult_result_model" android:layout_toStartOf="@id/ac_finance_consult_result_img" android:layout_alignParentStart="true" />
+                <ImageView android:id="@id/ac_finance_consult_result_img" android:layout_width="@dimen/dp_143" android:layout_height="@dimen/dp_80" android:scaleType="centerCrop" android:layout_alignParentEnd="true" />
+                <include android:id="@id/ac_finance_consult_result_detail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_marginVertical" android:layout_below="@id/ac_finance_consult_result_img" layout="@layout/finance_calculator_result" />
+            </com.qianjiang.baselib.customview.CustomRelativeLayout>
+            <com.qianjiang.baselib.customview.CustomTextView android:textColor="@color/main_text_enable" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/ac_finance_consult_next" android:layout_width="164.0dp" android:layout_height="44.0dp" android:text="提交" android:layout_marginVertical="@dimen/common_marginVertical" app:bgColor="@color/main_btn_enable" app:cornerRadius="22.0dp" app:cornerType="rounderAll" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

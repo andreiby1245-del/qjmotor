@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="40.0dp" app:bgColor="@color/dialog_bg_white" app:cornerRadius="15.0dp" app:cornerType="rounderTopAll">
+        <ImageView android:layout_gravity="end" android:id="@id/ic_close" android:layout_width="24.0dp" android:layout_height="24.0dp" android:layout_marginTop="20.0dp" android:src="@drawable/ic_dialog_close" android:scaleType="centerInside" android:layout_marginEnd="20.0dp" />
+        <TextView android:textStyle="bold" android:layout_gravity="center_horizontal" android:id="@id/title" android:layout_marginTop="30.0dp" android:text="请选择" style="@style/font_color_bold_big" />
+        <com.qianjiang.baselib.customview.CustomRelativeLayout android:id="@id/real_tip" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/common_marginHorizontal_new" android:layout_marginVertical="20.0dp" app:bgColor="@color/region_bg_gray" app:cornerRadius="12.0dp" app:cornerType="rounderAll">
+            <TextView android:textStyle="bold" android:id="@id/text_1" android:layout_marginTop="20.0dp" android:text="真实头像待认证" android:layout_marginStart="20.0dp" style="@style/font_color_bold_big" />
+            <com.qianjiang.baselib.customview.CustomTextView android:textSize="@dimen/font_small" android:textColor="@color/always_white" android:gravity="center" android:id="@id/person_real_tag" android:layout_width="wrap_content" android:layout_height="20.0dp" android:text="未认证" android:layout_alignParentEnd="true" android:paddingHorizontal="8.0dp" app:bgColor="@color/weight_bg_gray" app:cornerRadius="10.0dp" app:cornerType="rounderTopRightBottomLeft" />
+            <LinearLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dp" android:layout_marginBottom="20.0dp" android:layout_below="@id/text_1" android:layout_marginHorizontal="20.0dp">
+                <ImageView android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/ic_person_real" />
+                <TextView android:text="完成获得真实头像徽章" style="@style/font_color_medium" />
+                <View android:background="@color/line" android:layout_width="1.0dp" android:layout_height="10.0dp" android:layout_marginHorizontal="10.0dp" />
+                <ImageView android:layout_width="12.0dp" android:layout_height="12.0dp" android:src="@drawable/ic_follow_up" />
+                <TextView android:text="曝光率UP" style="@style/font_color_medium" />
+            </LinearLayout>
+        </com.qianjiang.baselib.customview.CustomRelativeLayout>
+        <TextView android:textColor="@color/font_medium" android:id="@id/text_rule" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="我们将采集您的面部信息并与资料照片进行比对，以此确保您是照片中的本人。详见真人认证协议建议您在光线条件良好" android:lineSpacingMultiplier="1.2" android:layout_marginHorizontal="@dimen/common_marginHorizontal_new" />
+        <TextView android:textColor="@color/main_text_enable" android:gravity="center" android:id="@id/btn_sure" android:background="@drawable/selector_btn_com_sure_small" android:layout_width="match_parent" android:layout_height="44.0dp" android:layout_marginTop="40.0dp" android:layout_marginBottom="20.0dp" android:text="同意并前往真人认证" android:layout_marginHorizontal="@dimen/common_marginHorizontal_new" />
+    </com.qianjiang.baselib.customview.CustomLinearLayout>
+    <com.qianjiang.baselib.customview.CustomRelativeLayout android:layout_width="92.0dp" android:layout_height="92.0dp" android:layout_centerHorizontal="true" app:bgColor="@color/dialog_bg_white" app:cornerRadius="45.0dp" app:cornerType="rounderAll">
+        <ImageView android:id="@id/person_header" android:layout_width="88.0dp" android:layout_height="88.0dp" android:src="@drawable/icon_head_default" android:scaleType="centerCrop" android:layout_centerInParent="true" />
+    </com.qianjiang.baselib.customview.CustomRelativeLayout>
+</RelativeLayout>

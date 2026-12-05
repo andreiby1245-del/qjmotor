@@ -1,0 +1,14 @@
+.class synthetic Lcom/helper/utils/ApiUtils$1;
+.super Ljava/lang/Object;
+.source "ApiUtils.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/helper/utils/ApiUtils;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1008
+    name = null
+.end annotation

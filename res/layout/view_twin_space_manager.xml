@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.view.ManagerAppLayout android:id="@id/manager_app_layout" android:paddingBottom="12.0dp" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHeight_percent="0.96" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintWidth_percent="0.96" />
+    <net.easyconn.carman.view.PalaceGridIndicatorView android:gravity="center_horizontal" android:id="@id/indicator_view" android:layout_width="0.0dp" android:layout_height="12.0dp" app:layout_constraintBottom_toBottomOf="@id/manager_app_layout" app:layout_constraintEnd_toEndOf="@id/manager_app_layout" app:layout_constraintStart_toStartOf="@id/manager_app_layout" />
+</merge>

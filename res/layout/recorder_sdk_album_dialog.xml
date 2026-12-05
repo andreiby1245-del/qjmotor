@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.hjq.shape.layout.ShapeRecyclerView android:layout_gravity="bottom" android:orientation="horizontal" android:id="@id/rv_album_list" android:layoutAnimation="@anim/recorder_sdk_layout_from_bottom" android:layout_width="match_parent" android:layout_height="wrap_content" app:shape="rectangle" app:shape_radius="@dimen/dp_20" app:shape_solidColor="@color/recorder_sdk_white"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

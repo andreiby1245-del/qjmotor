@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/c_bg" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/page_bg" android:background="@color/c_bg" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <net.easyconn.carman.common.base.mirror.LayerStandardTitleView android:id="@id/title_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:contentDescription="@string/_end" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="spread" app:titleName="@string/game" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/parent_container" android:paddingLeft="8.0dp" android:paddingRight="8.0dp" android:layout_width="0.0dp" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/title_view">
+        <RelativeLayout android:id="@id/ec_fight_the_landload_block" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <ImageView android:id="@id/icon_ddz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp" android:src="@drawable/fight_the_landlords" />
+            <TextView android:textSize="@dimen/t_1" android:textColor="@color/c_t12" android:ellipsize="end" android:gravity="center" android:id="@id/text_ddz" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/ec_fight_the_landlords" android:singleLine="true" android:layout_below="@id/icon_ddz" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+        <RelativeLayout android:id="@id/happy_fishing_block" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" app:layout_constraintLeft_toRightOf="@id/ec_fight_the_landload_block" app:layout_constraintTop_toTopOf="parent">
+            <ImageView android:id="@id/icon_hlby" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dp" android:layout_marginRight="8.0dp" android:src="@drawable/happy_fishing" />
+            <TextView android:textSize="@dimen/t_1" android:textColor="@color/c_t12" android:ellipsize="end" android:gravity="center" android:id="@id/text_hlby" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/happy_fishing" android:singleLine="true" android:layout_below="@id/icon_hlby" android:layout_centerHorizontal="true" />
+        </RelativeLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

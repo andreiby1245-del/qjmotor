@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@drawable/card_bg_selector" android:padding="@dimen/x48" android:layout_width="match_parent" android:layout_height="@dimen/x240"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center" android:id="@id/ll_pds_avtor_bg" android:background="@drawable/first_name_shape" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120">
+        <TextView android:textSize="@dimen/text_size_middle" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_pds_avtor" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/x40" android:layout_marginRight="@dimen/x40" android:layout_toRightOf="@id/ll_contact_avtor" android:layout_centerVertical="true">
+        <TextView android:textSize="18.0sp" android:textColor="@color/white" android:layout_gravity="center_vertical" android:id="@id/tv_pds_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/gary" android:layout_gravity="center_vertical" android:id="@id/tv_pds_number" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/t_spacing1" android:text="00:00" />
+    </LinearLayout>
+</LinearLayout>

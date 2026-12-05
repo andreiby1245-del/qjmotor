@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/rl_root" android:background="@color/C_Main_BG" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/L_t">
+            <ImageView android:id="@id/img_back" android:layout_width="@dimen/x120" android:layout_height="@dimen/x120" android:src="@drawable/icon_back_mirror_music" />
+            <LinearLayout android:gravity="center_vertical" android:background="@drawable/shape_search_input_bg" android:focusable="true" android:layout_width="match_parent" android:layout_height="@dimen/x120" android:layout_marginRight="14.0dp">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="14.0dp" android:layout_marginRight="8.0dp" android:src="@drawable/ico_search" />
+                <EditText android:textSize="18.0dp" android:textColor="@color/C_InputBox_Txt" android:textColorHint="@color/C_InputBox_Tips" android:gravity="center_vertical" android:id="@id/et_search" android:background="@null" android:longClickable="false" android:layout_width="0.0dp" android:layout_height="wrap_content" android:hint="@string/search_text" android:layout_weight="1.0" android:inputType="text" android:imeOptions="actionSearch|flagNoExtractUi" android:textCursorDrawable="@drawable/theme_edittext_cursor" />
+                <ImageView android:id="@id/iv_clear" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="6.0dp" android:src="@drawable/selector_edit_clear" />
+                <ImageView android:id="@id/iv_talk" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="6.0dp" android:src="@drawable/selector_qq_talk" />
+            </LinearLayout>
+        </LinearLayout>
+        <View style="@style/common_line" />
+        <RadioGroup android:orientation="horizontal" android:id="@id/rg_album_track" android:background="@color/C_List_Bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/L_4" android:divider="@color/C_List_Line" android:showDividers="middle">
+            <RadioButton android:textSize="@dimen/t_2" android:textColor="@color/fragment_xmly_search_selector" android:gravity="center" android:id="@id/rb_xmly_search_result_album" android:background="@null" android:layout_width="0.0dp" android:layout_height="match_parent" android:button="@null" android:text="@string/search_album" android:layout_weight="1.0" />
+            <RadioButton android:textSize="@dimen/t_2" android:textColor="@color/fragment_xmly_search_selector" android:gravity="center" android:id="@id/rb_xmly_search_result_track" android:background="@null" android:layout_width="0.0dp" android:layout_height="wrap_content" android:button="@null" android:text="@string/search_track" android:layout_weight="1.0" />
+        </RadioGroup>
+        <View android:id="@id/view_radio_underline" android:visibility="gone" style="@style/common_line" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_collection_list" android:visibility="gone" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_voice_list" android:visibility="gone" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_qq_history" android:visibility="gone" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <include layout="@layout/layout_page_empty" />
+    </LinearLayout>
+    <net.easyconn.carman.music.widget.XmlyFloatImageview android:id="@id/fragment_xmly_seach_float" android:layout_width="78.0dp" android:layout_height="78.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_bias="0.9" app:type="0" />
+</androidx.constraintlayout.widget.ConstraintLayout>

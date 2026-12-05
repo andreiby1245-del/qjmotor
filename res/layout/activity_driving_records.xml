@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/page_bg_white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_driving_records_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="行车视频" app:line_Gone="true" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ac_driving_records_tab_ll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/ac_driving_records_title" android:layout_centerHorizontal="true" android:layout_marginVertical="20.0dp">
+        <com.qianjiang.baselib.customview.CustomTextView android:textColor="@color/main_text_enable" android:gravity="center" android:id="@id/ac_driving_records_type_video" android:layout_width="96.0dp" android:layout_height="34.0dp" android:text="视频" app:bgColor="@color/main_btn_enable" app:cornerRadius="8.0dp" app:cornerType="rounderAll" />
+        <com.qianjiang.baselib.customview.CustomTextView android:textColor="@color/font_medium" android:gravity="center" android:id="@id/ac_driving_records_type_image" android:layout_width="96.0dp" android:layout_height="34.0dp" android:text="照片" android:layout_marginStart="10.0dp" app:bgColor="@color/page_bg_white" app:cornerRadius="8.0dp" app:cornerType="rounderAll" />
+    </LinearLayout>
+    <com.scwang.smart.refresh.layout.SmartRefreshLayout android:id="@id/ac_driving_records_refresh" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/ac_driving_records_option_ll" android:layout_below="@id/ac_driving_records_tab_ll" app:srlEnableAutoLoadMore="true" app:srlEnableLoadMore="true" app:srlEnableRefresh="false">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/ac_driving_records_recycler" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginEnd="5.0dp" />
+    </com.scwang.smart.refresh.layout.SmartRefreshLayout>
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ac_driving_records_empty" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_goods_empty" />
+        <TextView android:textColor="@color/font_medium" android:gravity="center" android:id="@id/ac_driving_records_empty_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" android:text="暂无视频\n您可以打开仪表-选择您想要的视频上传至手机" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/ac_driving_records_option_ll" android:background="@color/com_white" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:paddingHorizontal="@dimen/common_marginHorizontal" android:paddingVertical="8.0dp">
+        <TextView android:id="@id/ac_driving_records_option_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <Button android:textColor="@color/white" android:id="@id/ac_driving_records_option_btn" android:background="@drawable/shape_solid_ff3232_radius_2" android:layout_width="114.0dp" android:layout_height="40.0dp" android:text="删除" />
+    </LinearLayout>
+</RelativeLayout>

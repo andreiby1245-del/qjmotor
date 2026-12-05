@@ -1,0 +1,42 @@
+.class public final synthetic Lnet/easyconn/carman/speech/presenter/VoicePresenter$$ExternalSyntheticLambda20;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic f$0:Lnet/easyconn/carman/speech/presenter/VoicePresenter;
+
+.field public final synthetic f$1:Lnet/easyconn/carman/speech/presenter/TTSPlayEntry;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lnet/easyconn/carman/speech/presenter/VoicePresenter;Lnet/easyconn/carman/speech/presenter/TTSPlayEntry;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lnet/easyconn/carman/speech/presenter/VoicePresenter$$ExternalSyntheticLambda20;->f$0:Lnet/easyconn/carman/speech/presenter/VoicePresenter;
+
+    iput-object p2, p0, Lnet/easyconn/carman/speech/presenter/VoicePresenter$$ExternalSyntheticLambda20;->f$1:Lnet/easyconn/carman/speech/presenter/TTSPlayEntry;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 2
+
+    .line 0
+    iget-object v0, p0, Lnet/easyconn/carman/speech/presenter/VoicePresenter$$ExternalSyntheticLambda20;->f$0:Lnet/easyconn/carman/speech/presenter/VoicePresenter;
+
+    iget-object v1, p0, Lnet/easyconn/carman/speech/presenter/VoicePresenter$$ExternalSyntheticLambda20;->f$1:Lnet/easyconn/carman/speech/presenter/TTSPlayEntry;
+
+    invoke-static {v0, v1}, Lnet/easyconn/carman/speech/presenter/VoicePresenter;->$r8$lambda$jwcGoJ_8WVisAM-FRoArzlSEUpQ(Lnet/easyconn/carman/speech/presenter/VoicePresenter;Lnet/easyconn/carman/speech/presenter/TTSPlayEntry;)V
+
+    return-void
+.end method

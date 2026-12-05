@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:theme="@style/Theme.MaterialComponents" android:id="@id/v_card" android:layout_width="match_parent" android:layout_height="wrap_content" android:backgroundTint="@color/c_list_bg" app:cardCornerRadius="@dimen/r_3"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:paddingTop="8.0dp" android:paddingBottom="8.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="12.0dp" android:paddingEnd="0.0dp">
+        <com.google.android.material.textview.MaterialTextView android:textSize="16.0sp" android:textColor="@color/c_t1" android:id="@id/tv_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="投屏分辨率比例" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <Spinner android:textColor="@color/c_t1" android:id="@id/spinner_rv_scale_ratio" android:layout_width="wrap_content" android:layout_height="wrap_content" android:spinnerMode="dropdown" android:layout_marginStart="8.0dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_title" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

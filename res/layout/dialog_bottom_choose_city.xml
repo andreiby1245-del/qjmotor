@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/com_white" android:padding="@dimen/common_marginHorizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textStyle="bold" android:text="请选择地区" android:layout_weight="1.0" style="@style/font_color_bold_big" />
+        <ImageView android:id="@id/dialog_bottom_choose_city_close" android:layout_width="@dimen/dp_24" android:layout_height="@dimen/dp_24" android:src="@drawable/ic_popup_close" />
+    </androidx.appcompat.widget.LinearLayoutCompat>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="280.0dp" android:layout_marginTop="@dimen/common_marginVertical" android:paddingVertical="@dimen/common_marginHorizontal">
+        <com.weigan.loopview.LoopView android:id="@id/dialog_bottom_choose_city_loop_province" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" app:awv_centerTextColor="0xff262626" app:awv_dividerTextColor="0xffffff" app:awv_isLoop="false" app:awv_itemsVisibleCount="9" app:awv_outerTextColor="0xff8c8c8c" app:awv_textsize="16" />
+        <com.weigan.loopview.LoopView android:id="@id/dialog_bottom_choose_city_loop_city" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" app:awv_centerTextColor="0xff262626" app:awv_dividerTextColor="0xffffff" app:awv_isLoop="false" app:awv_itemsVisibleCount="9" app:awv_outerTextColor="0xff8c8c8c" app:awv_textsize="16" />
+    </LinearLayout>
+    <Button android:id="@id/dialog_bottom_choose_city_sure" android:layout_marginTop="@dimen/common_marginVertical" android:text="确定" style="@style/form_btn" />
+</LinearLayout>

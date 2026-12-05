@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_root" android:background="@drawable/theme_phone_dialog_base_bg" android:layout_width="338.0dp" android:layout_height="208.0dp" android:layout_marginLeft="18.0dp" android:layout_marginRight="18.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="18.0dp" android:textColor="@color/color_4F4F4F" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="48.0dp" android:text="内容" />
+    <View android:id="@id/line_title" android:background="@color/one_pixel_divider" android:layout_width="match_parent" android:layout_height="1.0px" />
+    <TextView android:textSize="15.0dp" android:textColor="#4f4f4f" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_content" android:paddingLeft="32.0dp" android:paddingRight="32.0dp" android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_marginTop="10.0dp" android:text="我是正文" android:layout_weight="1.0" />
+    <View android:id="@id/line_content" android:background="@color/one_pixel_divider" android:layout_width="match_parent" android:layout_height="1.0px" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="50.0dp">
+        <TextView android:gravity="center" android:id="@id/tv_cancel" android:background="@drawable/theme_phone_dialog_base_cancel_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/easy_conn_dialog_cancel" android:layout_weight="1.0" style="@style/dialog_ble_base_cancel_action" />
+        <View android:id="@id/line_button" android:background="@color/one_pixel_divider" android:layout_width="1.0px" android:layout_height="match_parent" />
+        <TextView android:gravity="center" android:id="@id/tv_ok" android:background="@drawable/theme_phone_dialog_base_ensure_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/dialog_enter" android:layout_weight="1.0" style="@style/dialog_ble_base_action" />
+    </LinearLayout>
+</LinearLayout>

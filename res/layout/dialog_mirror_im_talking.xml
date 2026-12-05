@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_talking" android:background="@drawable/im_popup_dialog_bg" android:layout_width="@dimen/x560" android:layout_height="@dimen/x500"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

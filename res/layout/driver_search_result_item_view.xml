@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/x240"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_favorite" android:layout_width="@dimen/x180" android:layout_height="match_parent" android:src="@drawable/general_icon_map_poi_layer_no_favorite" android:scaleType="center" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingLeft="@dimen/x8" android:paddingRight="@dimen/x8" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+        <TextView android:textSize="@dimen/font_size_x56" android:textStyle="bold" android:textColor="#4b4b4b" android:ellipsize="end" android:id="@id/tv_address_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" android:lineSpacingExtra="@dimen/x8" />
+        <TextView android:textSize="@dimen/font_size_x36" android:textColor="#8f8f8f" android:ellipsize="end" android:id="@id/tv_district" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x8" android:maxLines="1" />
+    </LinearLayout>
+    <View android:layout_gravity="center" android:id="@id/v_line" android:layout_width="@dimen/x2" android:layout_height="@dimen/x160" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_navigation" android:layout_width="@dimen/x200" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/iv_navigation" android:layout_width="@dimen/x52" android:layout_height="@dimen/x52" android:layout_marginRight="@dimen/x8" />
+            <TextView android:textSize="@dimen/font_size_x40" android:textColor="#4b4b4b" android:gravity="center" android:id="@id/tv_navigation" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/font_size_x36" android:textColor="#8f8f8f" android:ellipsize="end" android:gravity="center" android:id="@id/tv_distance" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/x8" android:text="12.3公里" android:maxLines="1" />
+    </LinearLayout>
+</LinearLayout>

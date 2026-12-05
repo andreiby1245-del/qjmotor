@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_car_map_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:body_background="@color/page_bg_white" app:center_title="车辆位置" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.amap.api.maps.MapView android:id="@id/ac_car_map" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.qianjiang.baselib.customview.CustomLinearLayout android:orientation="vertical" android:id="@id/ac_car_map_ll" android:padding="@dimen/common_marginHorizontal_new" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" app:bgColor="@color/page_bg_white" app:cornerRadius="15.0dp" app:cornerType="rounderTopAll" app:layout_constraintBottom_toBottomOf="parent">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="@dimen/font_pro" android:textStyle="bold" android:id="@id/ac_car_map_nav_title" android:maxWidth="260.0dp" style="@style/font_color_bold_big" />
+                <TextView android:textSize="@dimen/font_default" android:textColor="@color/_D8902B" android:layout_gravity="bottom" android:id="@id/ac_car_map_online_time" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="4.0dp" android:paddingHorizontal="4.0dp" />
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/ac_car_map_nav_recycler" android:layout_width="match_parent" android:layout_height="18.0dp" android:layout_marginTop="4.0dp" />
+            <TextView android:id="@id/ac_car_map_nav_address" android:layout_marginTop="5.0dp" android:lineSpacingMultiplier="1.2" android:layout_marginEnd="@dimen/dp_10" style="@style/font_color_regular" />
+            <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_regular" android:id="@id/ac_car_map_status_ll_time" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" />
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dp">
+                <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_regular" android:id="@id/ac_car_map_nav_dealer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="导航" android:drawableTop="@drawable/ic_map_nav" android:drawablePadding="5.0dp" />
+                <TextView android:textSize="@dimen/font_small" android:textColor="@color/font_regular" android:id="@id/ac_car_map_nav_phone" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="打电话" android:drawableTop="@drawable/ic_map_phone" android:drawablePadding="5.0dp" android:layout_marginStart="20.0dp" android:layout_toEndOf="@id/ac_car_map_nav_dealer" />
+                <TextView android:textSize="@dimen/font_big" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/ac_car_map_nav_go" android:layout_width="72.0dp" android:layout_height="40.0dp" android:text="导航" android:drawablePadding="5.0dp" android:layout_alignParentEnd="true" style="@style/form_btn" />
+                <TextView android:textSize="@dimen/font_big" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/ac_car_map_find" android:visibility="visible" android:layout_width="72.0dp" android:layout_height="40.0dp" android:text="寻车" android:drawablePadding="5.0dp" android:layout_marginEnd="10.0dp" android:layout_toStartOf="@id/ac_car_map_nav_go" style="@style/form_btn_white" />
+            </RelativeLayout>
+        </com.qianjiang.baselib.customview.CustomLinearLayout>
+        <ImageView android:id="@id/ac_car_location_type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:src="@drawable/ic_map_motor" android:layout_marginEnd="6.0dp" app:layout_constraintBottom_toTopOf="@id/ac_car_map_ll" app:layout_constraintRight_toRightOf="parent" />
+        <com.qianjiang.baselib.customview.CustomCheckBox android:id="@id/ac_car_map_4s" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:layout_marginStart="6.0dp" app:checkedImg="@drawable/ic_map_4s_on" app:layout_constraintBottom_toTopOf="@id/ac_car_map_ll" app:layout_constraintLeft_toLeftOf="parent" app:normalImg="@drawable/ic_map_4s_off" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

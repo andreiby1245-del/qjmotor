@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@android:color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/view_state" android:background="#0b78e4" android:layout_width="@dimen/x10" android:layout_height="match_parent" android:layout_alignParentRight="true" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:paddingLeft="@dimen/common_view_middle_margin" android:paddingRight="@dimen/common_view_middle_margin" android:layout_width="match_parent" android:layout_height="match_parent">
+        <CheckedTextView android:textSize="@dimen/x36" android:id="@id/tv_strategy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="躲避拥堵" />
+        <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:paddingTop="@dimen/common_view_min_margin" android:paddingBottom="@dimen/common_view_min_margin" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <CheckedTextView android:textSize="@dimen/x50" android:textStyle="bold" android:layout_gravity="left" android:id="@id/tv_time" android:paddingRight="@dimen/common_view_min_margin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="58分钟" />
+            <CheckedTextView android:textSize="@dimen/x40" android:textStyle="bold" android:id="@id/tv_distance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="120公里" />
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>

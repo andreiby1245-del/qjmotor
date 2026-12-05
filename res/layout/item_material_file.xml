@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/shape_bg_ffffff_radius_4" android:layout_width="match_parent" android:layout_height="64.0dp" android:layout_marginTop="16.0dp" android:paddingStart="@dimen/common_marginHorizontal" android:layout_marginHorizontal="@dimen/common_marginHorizontal"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="24.0dp" android:layout_height="24.0dp" android:src="@drawable/ic_material_pdf" android:scaleType="centerInside" />
+    <TextView android:textStyle="bold" android:id="@id/item_material_file_name" android:layout_weight="1.0" android:layout_marginStart="@dimen/common_marginHorizontal" style="@style/font_color_bold" />
+    <ImageView android:id="@id/item_material_file_more" android:layout_width="50.0dp" android:layout_height="match_parent" android:src="@drawable/ic_more_vertical" android:scaleType="centerInside" />
+</LinearLayout>

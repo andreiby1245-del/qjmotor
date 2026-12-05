@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_root_music" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.common.base.mirror.LayerStandardTitleView android:id="@id/title_view" android:layout_width="match_parent" android:layout_height="wrap_content" app:actionSrc="@drawable/theme_ivi_common_title_ic_search" app:actionVisibility="gone" app:titleName="@string/music_qq_music" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/title_view">
+        <RelativeLayout android:layout_gravity="center" android:id="@id/rl_not_connected" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/iv_logo" android:layout_width="60.0dp" android:layout_height="60.0dp" android:src="@drawable/qqmusic" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="@dimen/t_2" android:textColor="@color/white" android:id="@id/tv_qq_music_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_below="@id/iv_logo" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="@dimen/t_4" android:textColor="@color/text_common" android:id="@id/tv_qq_music_desc_2" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="4.0dp" android:text="@string/music_qq_open_qplay_desc" android:layout_below="@id/tv_qq_music_desc" android:layout_centerHorizontal="true" />
+            <TextView android:textSize="@dimen/t_2" android:textColor="@color/white" android:gravity="center" android:id="@id/btn_sync" android:layout_width="180.0dp" android:layout_height="40.0dp" android:layout_marginTop="14.0dp" android:text="@string/qq_music_sync" android:layout_below="@id/tv_qq_music_desc_2" android:layout_centerHorizontal="true" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_auto_connect" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dp" android:layout_below="@id/btn_sync" android:layout_centerHorizontal="true">
+                <TextView android:textSize="14.0dp" android:textColor="@color/text_common" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/music_qq_sync_qplay_auto_ec" />
+                <CheckBox android:id="@id/cb_auto_connect" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:button="@drawable/selector_music_check_box" />
+            </LinearLayout>
+        </RelativeLayout>
+        <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="vertical" android:id="@id/ll_download" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/t_2" android:textColor="@color/c_t5" android:id="@id/tv_qq_download_des_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/music_qq_download_des_1" />
+            <TextView android:textSize="@dimen/t_2" android:textColor="@color/c_t5" android:id="@id/tv_qq_download_des_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/music_qq_download_des_2" />
+            <TextView android:textSize="@dimen/t_2" android:textColor="@color/white" android:gravity="center" android:id="@id/btn_download" android:visibility="gone" android:layout_width="180.0dp" android:layout_height="40.0dp" android:layout_marginTop="14.0dp" android:text="@string/music_qq_download_txt" />
+        </LinearLayout>
+    </FrameLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/title_view" />
+    <net.easyconn.carman.view.MirrorCommonEmptyView android:id="@id/empty_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/title_view" />
+    <net.easyconn.carman.view.MirrorLoadingView android:id="@id/loading_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/title_view" />
+</RelativeLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@color/all_layout_bg" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@color/theme_home_background_4_0" style="@style/title_view_style">
+        <RelativeLayout android:id="@id/rl_back" android:layout_width="@dimen/all_layout_title_height" android:layout_height="match_parent">
+            <ImageView style="@style/title_back_key_image_view_style" />
+        </RelativeLayout>
+        <TextView android:textSize="@dimen/x54" android:textColor="@color/white" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/im_input_order" android:layout_centerInParent="true" />
+        <View android:background="#26ffffff" android:visibility="visible" android:layout_width="match_parent" android:layout_height="@dimen/x1" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+    <EditText android:textSize="@dimen/x42" android:textColor="@color/white" android:textColorHint="#55ffffff" android:gravity="left|center" android:id="@id/edit_text" android:background="@drawable/im_join_room_edit_bg" android:paddingLeft="@dimen/x48" android:paddingRight="@dimen/x48" android:focusable="true" android:longClickable="false" android:layout_width="match_parent" android:layout_height="@dimen/x144" android:layout_marginLeft="@dimen/x54" android:layout_marginTop="@dimen/x180" android:layout_marginRight="@dimen/x54" android:hint="@string/im_please_input_order" android:singleLine="true" android:maxLength="12" android:inputType="number" android:imeOptions="flagNoExtractUi" />
+    <TextView android:textSize="@dimen/x54" android:textColor="@color/color_text_whiteA" android:gravity="center" android:id="@id/tv_enter" android:background="@drawable/im_join_room_enter_bg" android:layout_width="@dimen/x972" android:layout_height="@dimen/x150" android:layout_marginTop="@dimen/x90" android:text="@string/im_sure" />
+</LinearLayout>

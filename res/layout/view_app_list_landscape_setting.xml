@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="16.0dp" android:textColor="@color/color_2d8ee1" android:gravity="center" android:id="@id/tv_landScape" android:layout_width="wrap_content" android:layout_height="42.0dp" android:text="@string/landscape_setting" android:layout_centerInParent="true" />
+</RelativeLayout>

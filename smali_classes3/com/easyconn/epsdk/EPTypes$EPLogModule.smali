@@ -1,0 +1,31 @@
+.class public Lcom/easyconn/epsdk/EPTypes$EPLogModule;
+.super Ljava/lang/Object;
+.source "r8-map-id-813e4bd802163ca8b4dcdccb10036a979eb6d1b5b7b054fee25a4878ad49afcd"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/easyconn/epsdk/EPTypes;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "EPLogModule"
+.end annotation
+
+
+# static fields
+.field public static final EP_LOG_MODULE_JADBD:I = 0x2
+
+.field public static final EP_LOG_MODULE_SDK:I = 0x1
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

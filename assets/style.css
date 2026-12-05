@@ -1,0 +1,37 @@
+@charset "UTF-8";
+
+html {
+  height: 100%;
+}
+
+body {
+  overflow: scroll;
+  display: table;
+  table-layout: fixed;
+  width: 100%;
+  min-height:100%;
+}
+
+#editor {
+  display: table-cell;
+  outline: 0px solid transparent;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+/* 固定编辑器行间距：无单位倍数，随 setEditorFontSize / setFontSize 等比缩放 */
+#editor,
+#editor * {
+  line-height: 1.5 !important;
+}
+
+/* 保留 normalize.css 中上下标不撑高行盒的行为（!important 会覆盖它，必须补回） */
+#editor sub,
+#editor sup {
+  line-height: 0 !important;
+}
+
+#editor[placeholder]:empty:not(:focus):before {
+  content: attr(placeholder);
+  opacity: .5;
+}

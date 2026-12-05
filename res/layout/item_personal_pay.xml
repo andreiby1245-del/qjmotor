@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="@color/all_layout_bg" android:layout_width="match_parent" android:layout_height="150.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:paddingTop="10.0dp" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="4.0" android:paddingStart="20.0dp">
+        <TextView android:textSize="20.0dp" android:textColor="@color/white" android:id="@id/tv_desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="功能：vip " />
+    </LinearLayout>
+    <Button android:id="@id/btn_buy" android:background="@color/blue" android:layout_width="0.0dp" android:layout_height="match_parent" android:button="@null" android:text="购买" android:layout_weight="1.0" />
+</LinearLayout>

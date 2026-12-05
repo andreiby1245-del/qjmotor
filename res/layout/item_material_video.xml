@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/item_material_video_cover" android:layout_width="match_parent" android:layout_height="220.0dp" android:scaleType="centerCrop" />
+        <ImageView android:id="@id/item_material_video_play" android:background="@drawable/dkplayer_shape_play_bg" android:layout_width="50.0dp" android:layout_height="50.0dp" android:src="@drawable/dkplayer_selector_play_button" android:scaleType="centerInside" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <TextView android:id="@id/item_material_video_name" android:layout_marginTop="12.0dp" style="@style/font_color_bold" />
+    <TextView android:id="@id/item_material_video_time" android:layout_marginTop="4.0dp" style="@style/font_color_light" />
+</LinearLayout>

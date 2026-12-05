@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.qianjiang.ranyoumotorcycle.widget.TitleView android:id="@id/ac_card_key_list_title" android:layout_width="match_parent" android:layout_height="wrap_content" app:center_title="卡片钥匙" app:right_image="@drawable/ic_title_add" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/ac_card_key_list_recycler" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

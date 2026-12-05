@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.easyconn.carman.common.base.mirror.LayerStandardTitleView android:id="@id/title_view" android:layout_width="match_parent" android:layout_height="wrap_content" app:titleName="@string/system_title" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:id="@id/ll_card" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="80.0dp" android:layout_marginLeft="20.0dp" android:layout_marginTop="14.0dp" android:layout_marginRight="20.0dp">
+                <ImageView android:id="@id/iv_icon" android:layout_width="50.0dp" android:layout_height="50.0dp" />
+                <TextView android:textSize="@dimen/t_2" android:ellipsize="end" android:id="@id/tv_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="14.0dp" android:text="@string/system_user_login_text_login" android:maxLines="1" android:layout_weight="1.0" />
+                <ImageView android:id="@id/iv_arrow_card" android:layout_width="12.0dp" android:layout_height="20.0dp" />
+            </LinearLayout>
+            <RelativeLayout android:id="@id/rl_theme_mode" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+                <TextView android:textSize="@dimen/t_2" android:id="@id/tv_theme_mode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting_theme_mode" android:layout_centerVertical="true" />
+                <ImageView android:id="@id/iv_theme_mode" android:layout_width="12.0dp" android:layout_height="20.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rl_wallpaper" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+                <TextView android:textSize="@dimen/t_2" android:id="@id/tv_wallpaper" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting_wallpaper" android:layout_centerVertical="true" />
+                <ImageView android:id="@id/iv_wallpaper" android:layout_width="12.0dp" android:layout_height="20.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rl_sort" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+                <TextView android:textSize="@dimen/t_2" android:id="@id/tv_sort" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting_fix_card" android:layout_centerVertical="true" />
+                <ImageView android:id="@id/iv_arrow_sort" android:layout_width="12.0dp" android:layout_height="20.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rl_info" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+                <TextView android:textSize="@dimen/t_2" android:id="@id/tv_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/common_info_setting" android:layout_centerVertical="true" />
+                <ImageView android:id="@id/iv_arrow_info" android:layout_width="12.0dp" android:layout_height="20.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <FrameLayout android:id="@id/fl_voice_assistant" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+                <TextView android:textSize="@dimen/t_2" android:layout_gravity="center_vertical" android:id="@id/tv_voice_assistant" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/voice_assistant" />
+                <ImageView android:layout_gravity="right|center" android:id="@id/iv_arrow_voice_assistant" android:layout_width="12.0dp" android:layout_height="20.0dp" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/fl_voice_resource" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+                <TextView android:textSize="@dimen/t_2" android:layout_gravity="center_vertical" android:id="@id/tv_voice_resource" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/voice_packets" />
+                <ImageView android:layout_gravity="right|center" android:id="@id/iv_arrow_voice_resource" android:layout_width="12.0dp" android:layout_height="20.0dp" />
+            </FrameLayout>
+            <FrameLayout android:id="@id/fl_volume" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+                <TextView android:textSize="@dimen/t_2" android:layout_gravity="center_vertical" android:id="@id/tv_volume" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tts_control" />
+                <ImageView android:layout_gravity="right|center" android:id="@id/iv_arrow_volume" android:layout_width="12.0dp" android:layout_height="20.0dp" />
+            </FrameLayout>
+            <RelativeLayout android:id="@id/rl_upadte" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="match_parent" android:layout_height="50.0dp">
+                <TextView android:textSize="@dimen/t_2" android:id="@id/tv_upadte" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/setting_check_version" android:layout_centerVertical="true" />
+                <ImageView android:id="@id/iv_arrow_upadte" android:layout_width="12.0dp" android:layout_height="20.0dp" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

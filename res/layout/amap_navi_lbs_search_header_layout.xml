@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="?amap_navi_color_bg_search_header" android:paddingLeft="6.0dp" android:paddingTop="10.0dp" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_vertical" android:id="@id/navi_sdk_rl_iv_back" android:background="?amap_navi_img_back_left_search_header" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dp" />
+    <RelativeLayout android:layout_gravity="center_vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_weight="1.0">
+        <AutoCompleteTextView android:textSize="@dimen/amap_navi_text_size_normal" android:textColor="?amap_navi_color_text_search_header_input" android:textColorHint="?amap_navi_color_hint_search_header_input" android:id="@id/navi_sdk_search_input" android:background="@drawable/amap_navi_shape" android:paddingLeft="30.0dp" android:paddingTop="5.0dp" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="输入起点" android:singleLine="true" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" android:paddingStart="30.0dp" android:layout_alignParentStart="true" />
+        <ImageView android:layout_width="25.0dp" android:layout_height="25.0dp" android:layout_marginLeft="5.0dp" android:src="?amap_navi_img_searchIcon_input" android:scaleType="centerInside" android:layout_centerVertical="true" android:layout_marginStart="8.0dp" />
+        <ImageView android:id="@id/navi_sdk_iv_clean" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:layout_marginRight="5.0dp" android:src="?amap_navi_img_delIcon_input" android:scaleType="centerInside" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_gravity="right|center" android:id="@id/navi_sdk_rl_iv_loc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="8.0dp">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dp" android:src="?amap_navi_img_icon_loc" android:scaleType="centerInside" android:layout_centerVertical="true" />
+        <TextView android:textSize="@dimen/amap_navi_text_size_normal" android:textColor="?amap_navi_color_text_search_header_myloc" android:paddingLeft="26.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="我的位置" android:paddingStart="26.0dp" />
+    </RelativeLayout>
+</LinearLayout>
